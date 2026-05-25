@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd padel-booking && npm run build",
+  "outputDirectory": "padel-booking/build",
+  "installCommand": "cd padel-booking && npm install",
+  "framework": "create-react-app"
+}
