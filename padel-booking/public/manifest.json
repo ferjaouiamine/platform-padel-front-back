@@ -1,0 +1,9 @@
+{
+  "short_name": "Padel Booking",
+  "name": "Padel Booking",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#00236f",
+  "background_color": "#f6fafe"
+}

@@ -1,0 +1,41 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "./kinetic.css";
+@import "./styles/ui-pages.css";
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+/* Bootstrap tweaks — align with “no harsh borders” */
+.card.border-0 {
+  box-shadow: var(--k-ambient-shadow);
+}
+
+.btn-kinetic {
+  border: none;
+  color: #fff;
+  font-weight: 700;
+  border-radius: var(--k-radius-pill);
+  padding: 0.65rem 1.75rem;
+  box-shadow: var(--k-ambient-shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-kinetic:hover {
+  color: #fff;
+  transform: scale(1.02);
+}
+
+.btn-kinetic:active {
+  transform: scale(0.98);
+}
+
+.tracking-tight-custom {
+  letter-spacing: -0.02em;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}

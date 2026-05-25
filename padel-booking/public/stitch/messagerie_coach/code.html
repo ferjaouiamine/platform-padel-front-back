@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Messagerie - The Kinetic Court</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#4edea3",
+                    "tertiary-fixed": "#ffdbcb",
+                    "tertiary-container": "#6e2c00",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2c3134",
+                    "inverse-on-surface": "#edf1f5",
+                    "surface-container-high": "#e4e9ed",
+                    "surface-dim": "#d6dade",
+                    "on-primary-fixed": "#00164e",
+                    "outline": "#757682",
+                    "on-tertiary-fixed": "#341100",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#00714d",
+                    "on-surface": "#171c1f",
+                    "primary-fixed": "#dce1ff",
+                    "on-secondary-fixed-variant": "#005236",
+                    "surface-container": "#eaeef2",
+                    "inverse-primary": "#b6c4ff",
+                    "error": "#ba1a1a",
+                    "background": "#f6fafe",
+                    "surface-container-highest": "#dfe3e7",
+                    "primary-container": "#1e3a8a",
+                    "on-secondary-fixed": "#002113",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "surface-container-low": "#f0f4f8",
+                    "surface-variant": "#dfe3e7",
+                    "on-primary-container": "#90a8ff",
+                    "on-surface-variant": "#444651",
+                    "tertiary-fixed-dim": "#ffb691",
+                    "secondary": "#006c49",
+                    "primary": "#00236f",
+                    "on-background": "#171c1f",
+                    "on-primary-fixed-variant": "#264191",
+                    "surface": "#f6fafe",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#f6fafe",
+                    "outline-variant": "#c5c5d3",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#4b1c00",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#6ffbbe",
+                    "on-tertiary-container": "#f39461",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#4059aa",
+                    "secondary-container": "#6cf8bb",
+                    "on-tertiary-fixed-variant": "#773205"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased overflow-hidden h-screen flex flex-col lg:flex-row">
+<!-- SideNavBar (Desktop) -->
+<aside class="hidden lg:flex flex-col py-6 bg-slate-50 dark:bg-slate-900 h-screen w-64 fixed left-0 top-0 border-r-0 font-inter tracking-tight z-50">
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary shadow-sm flex items-center justify-center">
+<img alt="Photo de profil du coach" class="w-full h-full object-cover" data-alt="Close-up portrait of a professional athletic coach with a confident expression in a bright modern sports environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXwSiBZw3pbrMolRnDstbx7dTfzdq16TaViDSlZzxnk-9uLCKmkA_rWXdjjfMIG3BApkO5Hdk5HVuFWCS6IQr99wyo8HrzhPPWRabXIj5MBvhQzqVCW9RsAXcy0OfMObuNhLSIxAE13i2gAy1txY76fko94oDev9wpduW06sG5C3phkncSxapuniVbR8TYgQcNxNWg9PzET0haTaqVkZRWqo9UUMz4l8XQSufJ_GG48N_E6M6UPz89ZSxE12hTIroqJHHbSnksHSUz"/>
+</div>
+<div>
+<p class="text-xl font-bold text-blue-900 dark:text-white leading-tight">Coach Padel</p>
+<p class="text-xs text-on-surface-variant opacity-70">Expert Technique</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<div class="text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-full mx-2 px-4 py-3 transition-all flex items-center gap-3 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="font-medium text-sm">Profil</span>
+</div>
+<div class="text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-full mx-2 px-4 py-3 transition-all flex items-center gap-3 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="sports_tennis">sports_tennis</span>
+<span class="font-medium text-sm">Mes cours</span>
+</div>
+<div class="text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-full mx-2 px-4 py-3 transition-all flex items-center gap-3 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+<span class="font-medium text-sm">Mes réservations</span>
+</div>
+<div class="text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-full mx-2 px-4 py-3 transition-all flex items-center gap-3 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="event_busy">event_busy</span>
+<span class="font-medium text-sm">Demandes d'absence</span>
+</div>
+</nav>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-full lg:ml-64 relative bg-surface">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-40 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md flex justify-between items-center px-6 py-4 shadow-sm dark:shadow-none border-none">
+<div class="flex items-center gap-4">
+<h1 class="text-lg font-black bg-gradient-to-r from-blue-900 to-emerald-600 bg-clip-text text-transparent font-inter">The Kinetic Court</h1>
+</div>
+<div class="flex items-center gap-3">
+<button class="text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-blue-900 font-bold hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</div>
+</header>
+<!-- Messaging Layout -->
+<section class="flex-1 flex flex-row overflow-hidden pb-16 lg:pb-0">
+<!-- Conversation List (Sidebar-like left panel) -->
+<div class="w-full lg:w-96 flex flex-col border-r-0 bg-surface-container-low/50 overflow-hidden">
+<div class="p-6">
+<h2 class="text-2xl font-black text-on-surface mb-6 tracking-tight">Messages</h2>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-lowest border-none rounded-full py-3 pl-11 pr-4 focus:ring-2 focus:ring-primary/20 text-sm placeholder:text-on-surface-variant/60" placeholder="Rechercher un joueur..." type="text"/>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto hide-scrollbar space-y-1 px-3">
+<!-- Active Conversation -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-lowest shadow-sm cursor-pointer transition-all border-l-4 border-primary">
+<div class="relative flex-shrink-0">
+<img class="w-14 h-14 rounded-full object-cover" data-alt="Portrait of a smiling athletic man in his 30s with short hair in a bright outdoor padel court setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP3QRDuNUkDvmAKULbopElXIKI_2RUzx93Z82z4n-7JgrJXgsFKsbE4Od4trd4IGAR3CYa8wrlMuyFtrAPsPqtO8D-iXRaImCs3D0f9wwrKKKqmnqBNGuwrFlZdRRTY3h-AT7G9gRDZhsGHCogpDfHl9f42WkXNoVmz1wqTMVX-vQbfvY4cgcjPOLCe04G1-tPlW3BJvn1yo3hQYknppQb2a-PfLx0Uk9BpTPvUWN79qxh4eVGU9ySaBIsjBhciI8wm6qdnKRTKpjs"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-secondary rounded-full border-2 border-white"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h3 class="font-bold text-on-surface truncate">Thomas Durand</h3>
+<span class="text-[10px] text-primary font-bold uppercase">10:45</span>
+</div>
+<p class="text-sm text-on-surface font-medium truncate">C'est bon pour moi demain 14h !</p>
+</div>
+</div>
+<!-- Other Conversations -->
+<div class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-high cursor-pointer transition-all">
+<div class="relative flex-shrink-0">
+<img class="w-14 h-14 rounded-full object-cover" data-alt="Professional young woman with tied back hair wearing athletic gear looking focused" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1cSDuJwzB0mK_lsaEOuIylWFLzseDBJoVahzbfnLNMwtvqVuQCUU_c4VFO1NKwVSi6dA2MWblLw40Q8GgmrWc9kV0AX366DASyaQ01n_XZ2zTgKCF1AeRTvxXO6rlfa6ylw59m7n9koeswdhgY9Pt9InhlIGZSvP6pjoscC2W7ZekWmga4fifogLjVuDQfXF82yeZtkbvyRlGENIB8J5pvVY_ksmn2cWfrEpB9v84IOhEy5L3eSKQjwd63-25g-Hp5sZGyiQljPE8"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-outline rounded-full border-2 border-white"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h3 class="font-bold text-on-surface truncate">Sophie Martin</h3>
+<span class="text-[10px] text-on-surface-variant">Hier</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate">Merci pour le cours, j'ai bien progressé.</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-high cursor-pointer transition-all">
+<div class="relative flex-shrink-0">
+<img class="w-14 h-14 rounded-full object-cover" data-alt="Close up of a fit male athlete with subtle sweating during workout in a bright indoor studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH68jmedkKbHuzWmA_FeS9cmyI1AFnw9hyXGzD9Kn6pUK9c2WF38sJJAYQQ85xBiX7Sk6SQaAuZuC6GikM41nGoNspwUe65BIA5H0Pikb3s89pIL0pOzmdx3Anys1AVoSm4UxLk02V6TUZU9ZzIOoHBew2u_Z_KcYZMk-wtktUJD9FQ8ebmd-78Z8bKazK-j4zrNo4NHHxoCZcWDHnssFCJbnfCIK61OG2vuX4fXDcQzG6SsE1Ucp2VjK43YPaFINAVuw3RMkWSyqG"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h3 class="font-bold text-on-surface truncate">Marc Lefebvre</h3>
+<span class="text-[10px] text-on-surface-variant">Mercredi</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate">Tu as vu les créneaux de vendredi ?</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-high cursor-pointer transition-all">
+<div class="relative flex-shrink-0">
+<img class="w-14 h-14 rounded-full object-cover" data-alt="Portrait of a young athletic woman with a ponytail and vibrant sports apparel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAsf5KzHrMdK6JBzpmwaxi_O9utA10rUS6989Vm_nLqitTgOQtJVQCruPYkbpmb2IOuepI8F7wD81YFCZjyaMEBzDgEn57-QNVgNR4ReHnrvq2V4Fza0ifirDq2iv-QQCWVDICAkTxsIdIsc144v_vnZxpy3HIYyUfnVhFAUr8KexDp4L22BndMXnYoCOj1_qY44019aYl4xY99njjqzNwOnkpZHRpzl3-AhaaNn61AutfCnkvwP_w_Hasw-7ULYrHVe79u8ctqTu9"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h3 class="font-bold text-on-surface truncate">Léa Robert</h3>
+<span class="text-[10px] text-on-surface-variant">Lundi</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-on-surface-variant" data-icon="image">image</span>
+<p class="text-sm text-on-surface-variant truncate">Photo envoyée</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Chat Window -->
+<div class="hidden lg:flex flex-1 flex-col bg-surface relative">
+<!-- Chat Header -->
+<div class="px-6 py-4 flex items-center justify-between bg-white/50 backdrop-blur-sm border-b border-surface-container">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-10 h-10 rounded-full object-cover border-2 border-primary/20" data-alt="Athletic man smiling in a clear outdoor setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcPK4mrj0FYqFhibvspSzOCM2qXJ9wwNduEHGpjMx8hnnK39301R3AZ99a2zsPJiCJ7tBxaRXarOp4marZabPFOnpIJzJLcXlJCHsfKd0abM_KIMwyKS4tPStMwU5PRrqrECrBcqwWUEDQ0faPKyXqytesxWb1exyRtTzVZIXaJZp3-3Nx9CUV66-5G7wRWkwIUihJMaqtw36BxfZwCy1RQKKZwEYyZd3vbzAWWpQRIssnRSG4NaA1S8oV9QzaN33fYLFPoKfh5ZYX"/>
+<span class="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-secondary rounded-full border-2 border-white"></span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface leading-tight">Thomas Durand</h4>
+<p class="text-xs text-secondary font-medium uppercase tracking-widest">En ligne</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="videocam">videocam</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="call">call</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Messages Canvas -->
+<div class="flex-1 overflow-y-auto p-8 space-y-6 hide-scrollbar bg-slate-50/50">
+<div class="flex justify-center">
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Aujourd'hui</span>
+</div>
+<!-- Recipient Message -->
+<div class="flex items-end gap-3 max-w-[80%]">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="Man smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP9wFXeHQl4Kn3px7un5wsfwwrVwE6XezMgDTh0b0mAIEWu4jze5vejXk4oXUlrETR5LNQ5yY8QuiFKMNlZYeqk3vdd8iF_hxLbzTPpn8CNHa9YNSfMAy94Z25KhcPgrXGA-tSmHHmimhTdLo_zjd8GcD1ETSvmoToGEa-AM7OJxocq0S__gCOokMUQDOiu2iGRmKyyAIfMTjZM_jHa60rF6lu_BpkM06GY82lU8oZTpz5I0zE2eLQElKqg9Tkt4DUzMfE5jfeQ6tN"/>
+<div class="flex flex-col gap-1">
+<div class="bg-surface-container-highest px-5 py-3 rounded-xl rounded-bl-sm text-sm text-on-surface shadow-sm">
+                                Bonjour Coach ! J'aimerais confirmer pour notre séance de demain. Est-ce toujours bon pour 14h ?
+                            </div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-medium">10:30</span>
+</div>
+</div>
+<!-- User Message (Coach) -->
+<div class="flex flex-col items-end gap-1 ml-auto max-w-[80%]">
+<div class="bg-primary-container px-5 py-3 rounded-xl rounded-br-sm text-sm text-on-primary shadow-lg shadow-primary/10">
+                            Bonjour Thomas ! Oui, 14h c'est parfait. On travaillera ton revers comme convenu.
+                        </div>
+<div class="flex items-center gap-1 mr-2">
+<span class="text-[10px] text-on-surface-variant font-medium">10:32</span>
+<span class="material-symbols-outlined text-xs text-secondary" data-icon="done_all" style="font-variation-settings: 'FILL' 0;">done_all</span>
+</div>
+</div>
+<!-- Recipient Message with Image -->
+<div class="flex items-end gap-3 max-w-[80%]">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="Man smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCcNVEnUigMepiVmVaKTcOudhOr098uA5ILptjOj-MC0yvG0ygrJPIr-lfItUgtbgg4zz3Tj9cTA0b38Y2eLQpWidnIpjZtLFGkg-0QcUC5UqfVbjYBqEmk_R72KAqDDDC8YoU52IwHA-BvdNWmcqi7EZzlwaqo18W85QVJOEK2QvUfZK9HSPplSy7jXKmUYAcZTPPgwj-6LAG3CkjbGgT9SnIdcV6PQXD7RbKiT4jjdVnfwrr3h6msuhZG3sy-s0b-pb1lKzdN94Z"/>
+<div class="flex flex-col gap-1">
+<div class="bg-surface-container-highest p-1 rounded-xl rounded-bl-sm shadow-sm overflow-hidden">
+<img class="w-64 h-48 object-cover rounded-lg" data-alt="Dramatic high-angle action shot of a blue padel court with a tennis ball in mid-air and shadows cast by sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIZ_WVUzGm_QrkGZFUK8rtvw8dpiqBN1YgGaQlIg2FMFUlEAeQZvG26D5OP0ml_qzOV13ktR3sk8RAQZr7ftvAgFNW5nGphoDqvID3zCLrMlyq9Yq05jRJlNLLfdGMbT4xgoC-4yC5n-g4A08eAQdJqbSS0fM5D2zl15lBe9xc9WMZfbiOFRTykdzMyCles0zytUh-zKU5cohQoUTKQjeWtyntDjKwQF_kIh60RBbJiCEgUiJns640KIzkwOtweOqC_j_YKjemjE5d"/>
+<div class="px-4 py-2 text-sm text-on-surface">
+                                    C'est bon pour moi demain 14h ! Regarde, j'ai réservé le court central.
+                                </div>
+</div>
+<span class="text-[10px] text-on-surface-variant ml-2 font-medium">10:45</span>
+</div>
+</div>
+</div>
+<!-- Input Zone -->
+<div class="px-8 py-6 bg-white/80 backdrop-blur-md">
+<div class="flex items-center gap-4 bg-surface-container-low p-2 rounded-full shadow-inner">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-highest text-primary transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-sm text-on-surface placeholder:text-on-surface-variant/50" placeholder="Tapez votre message ici..." type="text"/>
+<div class="flex items-center gap-1 pr-1">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-highest text-on-surface-variant transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="mood">mood</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-blue-900 to-emerald-600 text-white shadow-lg active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-t border-slate-100 dark:border-slate-800 shadow-[0_-10px_30px_rgba(0,35,111,0.08)] z-50 lg:hidden rounded-t-3xl">
+<div class="flex flex-col items-center justify-center text-slate-400">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="text-[10px] uppercase tracking-widest font-bold mt-1">Notifs</span>
+</div>
+<div class="flex flex-col items-center justify-center text-blue-900 dark:text-emerald-400">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="text-[10px] uppercase tracking-widest font-bold mt-1">Chat</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] uppercase tracking-widest font-bold mt-1">Profil</span>
+</div>
+</nav>
+</main>
+</body></html>

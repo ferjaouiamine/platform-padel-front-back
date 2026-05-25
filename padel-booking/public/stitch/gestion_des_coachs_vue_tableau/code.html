@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f6fafe",
+                        "surface-tint": "#4059aa",
+                        "primary-container": "#1e3a8a",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-primary-fixed": "#00164e",
+                        "on-primary-container": "#90a8ff",
+                        "outline": "#757682",
+                        "secondary": "#006c49",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#444651",
+                        "on-tertiary-fixed": "#341100",
+                        "background": "#f6fafe",
+                        "surface-container-highest": "#dfe3e7",
+                        "on-primary-fixed-variant": "#264191",
+                        "secondary-container": "#6cf8bb",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#edf1f5",
+                        "surface-container-low": "#f0f4f8",
+                        "surface-container-high": "#e4e9ed",
+                        "tertiary-fixed-dim": "#ffb691",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#171c1f",
+                        "surface": "#f6fafe",
+                        "primary-fixed": "#dce1ff",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "tertiary-container": "#6e2c00",
+                        "tertiary-fixed": "#ffdbcb",
+                        "tertiary": "#4b1c00",
+                        "on-secondary-fixed": "#002113",
+                        "inverse-primary": "#b6c4ff",
+                        "surface-variant": "#dfe3e7",
+                        "inverse-surface": "#2c3134",
+                        "primary": "#00236f",
+                        "on-background": "#171c1f",
+                        "surface-dim": "#d6dade",
+                        "on-tertiary-fixed-variant": "#773205",
+                        "secondary-fixed": "#6ffbbe",
+                        "outline-variant": "#c5c5d3",
+                        "on-tertiary-container": "#f39461",
+                        "on-secondary-container": "#00714d",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container": "#eaeef2",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#005236"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Side Navigation Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-[#f6fafe] dark:bg-slate-950 flex flex-col py-6 space-y-2 z-40">
+<div class="px-6 mb-8">
+<h1 class="text-lg font-black text-[#00236f] dark:text-white font-headline">The Kinetic Court</h1>
+<p class="text-xs text-slate-500 font-medium uppercase tracking-widest">Admin Panel</p>
+</div>
+<nav class="flex-1 flex flex-col space-y-2">
+<!-- Navigation Items Mapping from JSON -->
+<a class="text-slate-600 dark:text-slate-400 px-4 py-3 mx-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-all flex items-center gap-3 font-inter text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="text-slate-600 dark:text-slate-400 px-4 py-3 mx-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-all flex items-center gap-3 font-inter text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="sports_tennis">sports_tennis</span>
+<span>Terrains</span>
+</a>
+<a class="text-slate-600 dark:text-slate-400 px-4 py-3 mx-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-all flex items-center gap-3 font-inter text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+<span>Réservations</span>
+</a>
+<!-- Active Navigation State for "Coachs" -->
+<a class="bg-gradient-to-r from-[#00236f] to-[#006c49] text-white rounded-full mx-2 px-4 py-3 shadow-lg flex items-center gap-3 font-inter text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="sports_and_outdoors">sports_and_outdoors</span>
+<span>Coachs</span>
+</a>
+<a class="text-slate-600 dark:text-slate-400 px-4 py-3 mx-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-all flex items-center gap-3 font-inter text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="event_busy">event_busy</span>
+<span>Absences</span>
+</a>
+</nav>
+</aside>
+<!-- Top Navigation Bar -->
+<header class="flex justify-between items-center w-[calc(100%-16rem)] ml-64 px-8 py-4 z-50 fixed top-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-[0px_20px_40px_rgba(0,35,111,0.06)]">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold bg-gradient-to-r from-[#00236f] to-[#006c49] bg-clip-text text-transparent font-inter tracking-tight">Gestion des Coachs</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative group">
+<button class="p-2 rounded-full text-slate-500 hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full border-2 border-white"></span>
+</div>
+<div class="flex items-center gap-3">
+<div class="text-right hidden sm:block">
+<p class="text-sm font-bold text-on-surface">Alexandre R.</p>
+<p class="text-xs text-on-surface-variant">Administrateur Principal</p>
+</div>
+<img alt="Admin Profile" class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Professional portrait of a male administrator in a light blue shirt with a clean minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNkdZydek5byZKMVCTTDI-fvPvlrcPK6fJ3JbXNoCsKthUZ0H_kiRcLe25T0ttYv059i_D-vesBTHmKpnll-_TkOW9aK0f-_81zSG7_66jEJ_XnDln8JsATQtJrIJTTpLHOGb_MuQWTgsbyPBl9u8YSnrkEwh-q7aOpURLOyo62JKKrpiY6y0t52R7B-ID7AC4Y_nbBYimJJDgH0B0FYXgSik37WdMfOo-V0RHgL2mBhqX4g8BczS0GeaYYGTubNADhsqXuS-n0U5X"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 pt-24 p-8 min-h-screen bg-surface">
+<!-- Action Header Section -->
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-10 gap-4">
+<div>
+<h2 class="text-3xl font-extrabold text-on-surface tracking-tight font-headline">Équipe de Coaching</h2>
+<p class="text-on-surface-variant font-medium">Gérez vos instructeurs et leurs disponibilités pour le club.</p>
+</div>
+<button class="kinetic-gradient text-white font-bold px-8 py-3 rounded-full flex items-center gap-2 shadow-lg scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+<span>Ajouter un coach</span>
+</button>
+</div>
+<!-- Bento Grid / Management Table Container -->
+<div class="bg-surface-container-lowest rounded-lg shadow-[0px_20px_40px_rgba(0,35,111,0.06)] overflow-hidden">
+<div class="p-1">
+<table class="w-full text-left border-separate border-spacing-y-2 px-4">
+<thead>
+<tr class="text-on-surface-variant font-bold text-sm">
+<th class="px-6 py-4 font-black tracking-widest uppercase text-xs opacity-50">Nom du coach</th>
+<th class="px-6 py-4 font-black tracking-widest uppercase text-xs opacity-50">Spécialité</th>
+<th class="px-6 py-4 font-black tracking-widest uppercase text-xs opacity-50">Expérience</th>
+<th class="px-6 py-4 font-black tracking-widest uppercase text-xs opacity-50">Email</th>
+<th class="px-6 py-4 font-black tracking-widest uppercase text-xs opacity-50 text-right">ACTIONS</th>
+</tr>
+</thead>
+<tbody class="text-sm">
+<!-- Table Row 1 -->
+<tr class="bg-surface hover:bg-surface-container-low transition-colors group">
+<td class="px-6 py-5 first:rounded-l-lg">
+<div class="flex items-center gap-3">
+<img alt="Coach Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Athletic woman in sports gear smiling on a tennis court, bright natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHCbQbFWCVlDM1Rw8XbqB6sLv-mLFkaFJZfbH-6Rcx5uav4JeaGr2wdko8QuSFMDuh3CcEDNmUnNA2-xovBFyScHqoQteiAvfxlE3pMcDBkuavCBZ_VTRDfWWFAjjr8RB4Lu69HkiA2tmEJOyoP9pcxC66RlWLkCtY8iDwHrRfwWwrTeMoeayHm4OqDFMp-c5XyDEqPRzRFIL_fKz0WEwmA3jZ3liUimNNFw2D2b4j0Ue7gUPbhiwsVRHghrIMYM_m9Yw3ogo2kuV4"/>
+<div>
+<p class="font-bold text-on-surface">Elena Rodriguez</p>
+<p class="text-xs text-secondary font-semibold">Coach Certifié</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="bg-primary-container/10 text-primary px-3 py-1 rounded-full text-xs font-bold">Padel Elite</span>
+</td>
+<td class="px-6 py-5">
+<span class="text-on-surface-variant font-medium">8 ans</span>
+</td>
+<td class="px-6 py-5">
+<span class="text-on-surface-variant">elena.r@kinetic-court.com</span>
+</td>
+<td class="px-6 py-5 last:rounded-r-lg text-right">
+<button class="p-2 text-error hover:bg-error-container rounded-full transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</td>
+</tr>
+<!-- Table Row 2 -->
+<tr class="bg-white hover:bg-surface-container-low transition-colors group">
+<td class="px-6 py-5 first:rounded-l-lg">
+<div class="flex items-center gap-3">
+<img alt="Coach Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Professional sports coach with beard standing in a gym, confident posture, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD74ZJs_rP1tl_4tvHvgljnkl0sGUw4EKy2PEh99CBmOMOltQCxJBpBtLt3CVumMEmO2rB3cjANIrWnRMJ9CKQji-QojtXP18B4bwhyuR09ihdhfvP-KeaCARHXRCbQdcox1QM8JbPStL3eq0t951uZAaBgGKIsjx6ztI82jhcX-N3OKNPOCCg_20Tg9QCgAf2L2eZSNj0N9wEEQ-Dv9_u-tr3FhYfjoYeUi-LMUTbg0eCCYdOCS4VYdw_QU8kGAB6G-W6v-Ven7F3w"/>
+<div>
+<p class="font-bold text-on-surface">Marc Lefebvre</p>
+<p class="text-xs text-secondary font-semibold">Entraîneur Senior</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="bg-secondary-container/20 text-secondary px-3 py-1 rounded-full text-xs font-bold">Tactique &amp; Match</span>
+</td>
+<td class="px-6 py-5">
+<span class="text-on-surface-variant font-medium">12 ans</span>
+</td>
+<td class="px-6 py-5">
+<span class="text-on-surface-variant">marc.l@kinetic-court.com</span>
+</td>
+<td class="px-6 py-5 last:rounded-r-lg text-right">
+<button class="p-2 text-error hover:bg-error-container rounded-full transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</td>
+</tr>
+<!-- Table Row 3 -->
+<tr class="bg-surface hover:bg-surface-container-low transition-colors group">
+<td class="px-6 py-5 first:rounded-l-lg">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full kinetic-gradient flex items-center justify-center text-white font-bold">ST</div>
+<div>
+<p class="font-bold text-on-surface">Sophie Tissot</p>
+<p class="text-xs text-secondary font-semibold">Formatrice Juniors</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="bg-primary-container/10 text-primary px-3 py-1 rounded-full text-xs font-bold">Initiation Enfant</span>
+</td>
+<td class="px-6 py-5">
+<span class="text-on-surface-variant font-medium">4 ans</span>
+</td>
+<td class="px-6 py-5">
+<span class="text-on-surface-variant">sophie.t@kinetic-court.com</span>
+</td>
+<td class="px-6 py-5 last:rounded-r-lg text-right">
+<button class="p-2 text-error hover:bg-error-container rounded-full transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</td>
+</tr>
+<!-- Table Row 4 -->
+<tr class="bg-white hover:bg-surface-container-low transition-colors group">
+<td class="px-6 py-5 first:rounded-l-lg">
+<div class="flex items-center gap-3">
+<img alt="Coach Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Close up portrait of a young male tennis coach with focused expression, high contrast outdoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxp9RShikp1AL7o5JGfQ_Y3mstYNx0Vj_IxZcTc9L94gIj4x_ynLFJuO2bNQx3Hl5Ym6ENv_eV9CaKs4paHIKaCuBL2g3D3z-Mtyareybpd2FzSHfS-pXcLxhK-LOP4g3nyks4fOWiv0WVjKx2mzPd9tzr7nZs2gi2PtWbjQnH1j5Sy6TvJG91rjdU93dr-fCM4dtnUAqsongmKyhmlpUnNaIsleRwi_bzrZEMlJAW2KobnU3FRVm4bJSRjPRgX_7fE0qTsM5jhQxb"/>
+<div>
+<p class="font-bold text-on-surface">Julien Bernard</p>
+<p class="text-xs text-secondary font-semibold">Coach Performance</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="bg-secondary-container/20 text-secondary px-3 py-1 rounded-full text-xs font-bold">Prépa Physique</span>
+</td>
+<td class="px-6 py-5">
+<span class="text-on-surface-variant font-medium">6 ans</span>
+</td>
+<td class="px-6 py-5">
+<span class="text-on-surface-variant">julien.b@kinetic-court.com</span>
+</td>
+<td class="px-6 py-5 last:rounded-r-lg text-right">
+<button class="p-2 text-error hover:bg-error-container rounded-full transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination / Footer Logic -->
+<div class="px-8 py-6 bg-surface-container-low/50 flex items-center justify-between">
+<span class="text-sm text-on-surface-variant font-medium">Affichage de 1-4 sur 12 coachs</span>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:bg-white transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold">1</button>
+<button class="w-10 h-10 rounded-full hover:bg-white flex items-center justify-center text-on-surface-variant transition-colors font-medium">2</button>
+<button class="w-10 h-10 rounded-full hover:bg-white flex items-center justify-center text-on-surface-variant transition-colors font-medium">3</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:bg-white transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Metric Cards Overlay (Secondary Information) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+<div class="bg-surface-container-low p-6 rounded-lg">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary p-3 bg-white rounded-full" data-icon="groups">groups</span>
+<span class="text-xs font-bold text-secondary bg-secondary-container/30 px-2 py-1 rounded-full">+12%</span>
+</div>
+<p class="text-on-surface-variant text-sm font-bold uppercase tracking-widest opacity-60">Disponibilité Totale</p>
+<h3 class="text-3xl font-black text-primary mt-1">450h<span class="text-lg font-normal text-on-surface-variant">/sem</span></h3>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary p-3 bg-white rounded-full" data-icon="star">star</span>
+<span class="text-xs font-bold text-secondary bg-secondary-container/30 px-2 py-1 rounded-full">4.9/5</span>
+</div>
+<p class="text-on-surface-variant text-sm font-bold uppercase tracking-widest opacity-60">Note Moyenne</p>
+<h3 class="text-3xl font-black text-primary mt-1">Élite</h3>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary p-3 bg-white rounded-full" data-icon="speed">speed</span>
+<span class="text-xs font-bold text-error bg-error-container/30 px-2 py-1 rounded-full">-2h</span>
+</div>
+<p class="text-on-surface-variant text-sm font-bold uppercase tracking-widest opacity-60">Temps de réponse</p>
+<h3 class="text-3xl font-black text-primary mt-1">1.2h</h3>
+</div>
+</div>
+</main>
+</body></html>

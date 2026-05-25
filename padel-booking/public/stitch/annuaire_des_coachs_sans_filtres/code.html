@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Padel Booking - Nos Coachs Experts</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#002113",
+                    "on-primary-fixed": "#00164e",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#90a8ff",
+                    "on-tertiary-fixed": "#341100",
+                    "primary": "#00236f",
+                    "surface-dim": "#d6dade",
+                    "on-error": "#ffffff",
+                    "on-background": "#171c1f",
+                    "on-secondary-container": "#00714d",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#dfe3e7",
+                    "primary-container": "#1e3a8a",
+                    "secondary-container": "#6cf8bb",
+                    "on-primary-fixed-variant": "#264191",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#4b1c00",
+                    "surface-container-low": "#f0f4f8",
+                    "secondary": "#006c49",
+                    "inverse-primary": "#b6c4ff",
+                    "primary-fixed": "#dce1ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface": "#f6fafe",
+                    "surface-container": "#eaeef2",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f6fafe",
+                    "tertiary-fixed": "#ffdbcb",
+                    "inverse-on-surface": "#edf1f5",
+                    "inverse-surface": "#2c3134",
+                    "tertiary-fixed-dim": "#ffb691",
+                    "on-tertiary-fixed-variant": "#773205",
+                    "on-surface": "#171c1f",
+                    "surface-tint": "#4059aa",
+                    "on-surface-variant": "#444651",
+                    "secondary-fixed": "#6ffbbe",
+                    "on-secondary-fixed-variant": "#005236",
+                    "surface-container-highest": "#dfe3e7",
+                    "secondary-fixed-dim": "#4edea3",
+                    "outline": "#757682",
+                    "outline-variant": "#c5c5d3",
+                    "error": "#ba1a1a",
+                    "on-tertiary-container": "#f39461",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "tertiary-container": "#6e2c00",
+                    "surface-container-high": "#e4e9ed",
+                    "surface-bright": "#f6fafe"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+        .ghost-shadow {
+            box-shadow: 0px 20px 40px rgba(0, 35, 111, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm h-16 flex justify-between items-center px-6">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold bg-gradient-to-r from-blue-900 to-green-600 bg-clip-text text-transparent font-sans tracking-tight">Padel Booking</span>
+<div class="hidden md:flex items-center space-x-6">
+<a class="text-slate-500 hover:bg-slate-100 transition-colors px-3 py-2 rounded-full font-sans text-sm font-medium" href="#">Terrains</a>
+<a class="text-blue-900 font-bold hover:bg-slate-100 transition-colors px-3 py-2 rounded-full font-sans text-sm font-medium" href="#">Coachs</a>
+<a class="text-slate-500 hover:bg-slate-100 transition-colors px-3 py-2 rounded-full font-sans text-sm font-medium" href="#">Tournois</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center bg-surface-container-low rounded-full px-4 py-1.5 gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-40" placeholder="Rechercher..." type="text"/>
+</div>
+<div class="flex items-center gap-3 active:scale-95 duration-200 cursor-pointer">
+<span class="text-sm font-medium text-blue-900">Nom du Joueur</span>
+<img alt="Avatar du joueur" class="w-8 h-8 rounded-full border-2 border-secondary-fixed" data-alt="professional portrait of a middle-aged man with a friendly expression in athletic gear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHEoxSndLWZVTJWux3DiIeA8IEkKNQe_GrHaOErOXnADiChkjgcQIQkzYbyvIvqRrw11sI8P1qJ6r3ZYlqI5wFug-loz6mTiVI1T5Yl8jTg8hyM7jRlNUWgnmpAuhRKTx-crPCqtMIG8DWMCx3D2YrJFm8X-zjpsYCEmssaqBHskN9iyVzP8TvbXbWLXO-4lFjy4waZGmDm0JzFV-b_aiL2_fPYwV8P30vbMS9_2-WMq9gwyoSPvcChaFq_Y1KEp32y0smuUMDldzu"/>
+</div>
+</div>
+</nav>
+<!-- Sidebar (Desktop) -->
+<aside class="hidden lg:flex fixed left-0 top-16 h-[calc(100vh-64px)] w-64 bg-slate-50 dark:bg-slate-950 flex-col py-8 space-y-4">
+<div class="px-6 mb-6">
+<h2 class="text-blue-900 font-bold text-lg">Mon Club</h2>
+<p class="text-slate-500 text-xs">Niveau Intermédiaire</p>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="mx-2 px-4 py-3 text-slate-600 dark:text-slate-400 flex items-center gap-3 hover:bg-blue-50 transition-all rounded-full scale-105" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-sans text-sm font-medium">Profil</span>
+</a>
+<a class="mx-2 px-4 py-3 text-slate-600 dark:text-slate-400 flex items-center gap-3 hover:bg-blue-50 transition-all rounded-full scale-105" href="#">
+<span class="material-symbols-outlined">sports_tennis</span>
+<span class="font-sans text-sm font-medium">Terrains</span>
+</a>
+<a class="mx-2 px-4 py-3 bg-gradient-to-r from-blue-900 to-green-700 text-white flex items-center gap-3 rounded-full scale-105 shadow-md" href="#">
+<span class="material-symbols-outlined">sports</span>
+<span class="font-sans text-sm font-medium">Coachs</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-64 pt-24 pb-32 px-6 lg:px-12 min-h-screen">
+<!-- Header & Editorial Title -->
+<header class="mb-12">
+<h1 class="text-4xl lg:text-6xl font-extrabold text-on-surface tracking-tight mb-4">Nos Coachs Experts</h1>
+<p class="text-on-surface-variant max-w-2xl text-lg">Progressez plus vite avec les meilleurs techniciens du circuit. Choisissez votre spécialité et réservez votre session personnalisée.</p>
+</header>
+<!-- Dynamic Filter Bento -->
+<!-- Coaches Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+<!-- Coach Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ghost-shadow group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Coach Carlos" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="close-up portrait of an athletic male padel coach holding a racket, smiling in a sunlit outdoor court" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcvf6wWfqEsdsmiOD6XMzSo0tSf2sndDDb0v0E4MC4_yIUShDrGTKBcxWb8PUJP7Hs4jkKxKAc_hCNyB4wV4Er9fQIkHgQvCVSAK-jOhxHe5ybUtq2umX7gBfEJNcpgyt9zxkbcQePSrq6wTLa7Y4bmGrNlc9tpJbUFBnD5gEI7HfXT3w7nVEbeqzAck3dW-lIbJ5C5lTa1WljvWkaEWDMhHy2Fjl8UinM_h4NhYl7uWLvZStxlW-GWisTHsbWLgL6po8NctbiFE3M"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.9</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-xs font-bold">12 ans d'exp.</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-on-surface">Carlos Mendez</h3>
+<span class="text-primary font-black text-xl">55€<span class="text-sm font-normal text-on-surface-variant">/h</span></span>
+</div>
+<p class="text-secondary font-semibold text-sm mb-4">Spécialité : Attaque &amp; Smash</p>
+<div class="flex items-center gap-2 mb-6">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] uppercase font-bold">WPT Pro</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] uppercase font-bold">Technique</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="flex flex-col items-center justify-center py-3 bg-surface-container-low rounded-xl hover:bg-primary-container hover:text-white transition-all group/btn">
+<span class="material-symbols-outlined text-xl">chat_bubble</span>
+<span class="text-[9px] mt-1 font-bold uppercase">Discuter</span>
+</button>
+<button class="flex flex-col items-center justify-center py-3 bg-surface-container-low rounded-xl hover:bg-primary-container hover:text-white transition-all">
+<span class="material-symbols-outlined text-xl">grade</span>
+<span class="text-[9px] mt-1 font-bold uppercase">Noter</span>
+</button>
+<button class="col-span-1 flex flex-col items-center justify-center py-3 kinetic-gradient text-white rounded-xl shadow-md active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">visibility</span>
+<span class="text-[9px] mt-1 font-bold uppercase">Cours</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Coach Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ghost-shadow group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Coach Elena" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="professional athletic woman with headband standing on a padel court holding a racket, energetic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0-W8qf0JhXtM5aLXImZRvXyvzgJFUZAOb047XqFseoZONgwcWrU4KGU05hYHM-NllmNkdyuD-BUEiqCNiFHuIMxGt6POAJtMTdoKaNvTedh3beJSfpel9-ywgKN2cO0X90ROSfJcURQQkX-fjA_6U6YiLY-UYEJzI9VxdjtXZRoAUrBgmhxOmwrDryqhjU4QwJKCk6C3DBIoTfUj17Ph64cAHxC-DDrvho9q_RIfuXFl6b7RccA64v5gnf_pj61HRbceW9a9Bab02"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">5.0</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-xs font-bold">8 ans d'exp.</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-on-surface">Elena Rodriguez</h3>
+<span class="text-primary font-black text-xl">45€<span class="text-sm font-normal text-on-surface-variant">/h</span></span>
+</div>
+<p class="text-secondary font-semibold text-sm mb-4">Spécialité : Défense &amp; Placement</p>
+<div class="flex items-center gap-2 mb-6">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] uppercase font-bold">Tactique</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] uppercase font-bold">Lobs</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="flex flex-col items-center justify-center py-3 bg-surface-container-low rounded-xl hover:bg-primary-container hover:text-white transition-all">
+<span class="material-symbols-outlined text-xl">chat_bubble</span>
+<span class="text-[9px] mt-1 font-bold uppercase">Discuter</span>
+</button>
+<button class="flex flex-col items-center justify-center py-3 bg-surface-container-low rounded-xl hover:bg-primary-container hover:text-white transition-all">
+<span class="material-symbols-outlined text-xl">grade</span>
+<span class="text-[9px] mt-1 font-bold uppercase">Noter</span>
+</button>
+<button class="col-span-1 flex flex-col items-center justify-center py-3 kinetic-gradient text-white rounded-xl shadow-md active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">visibility</span>
+<span class="text-[9px] mt-1 font-bold uppercase">Cours</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Coach Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ghost-shadow group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Coach Marc" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="close-up of a focused male padel coach during a lesson, high intensity action shot with vibrant court colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdnA1f7UojQ28IyUaZavaTbvNBzOikY7gE0gK4n-9YFGM7oi-GlEwvZ5eFcwHnm2k709KHbWihQTOkfIcesU88Yf8QqXFtoeZeuYTSM_M1M3wxWeZqJlcOwTseHm8B8LhL_nOLhiQH5KUjn3zHAj2GoAKQldcskVSZJ3QZulTINmhapb0TryjhNrj_uHKvDWuN_Dy-zyBAA0ZVNHvVbiV37Ajwgy1GtyZHv27K-I-JHwCfpj89G_9SunINhGciqtzjmxjGa0AE7hTG"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.7</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-xs font-bold">15 ans d'exp.</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-on-surface">Marc Dupont</h3>
+<span class="text-primary font-black text-xl">65€<span class="text-sm font-normal text-on-surface-variant">/h</span></span>
+</div>
+<p class="text-secondary font-semibold text-sm mb-4">Spécialité : Préparation Physique</p>
+<div class="flex items-center gap-2 mb-6">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] uppercase font-bold">Endurance</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] uppercase font-bold">Force</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="flex flex-col items-center justify-center py-3 bg-surface-container-low rounded-xl hover:bg-primary-container hover:text-white transition-all">
+<span class="material-symbols-outlined text-xl">chat_bubble</span>
+<span class="text-[9px] mt-1 font-bold uppercase">Discuter</span>
+</button>
+<button class="flex flex-col items-center justify-center py-3 bg-surface-container-low rounded-xl hover:bg-primary-container hover:text-white transition-all">
+<span class="material-symbols-outlined text-xl">grade</span>
+<span class="text-[9px] mt-1 font-bold uppercase">Noter</span>
+</button>
+<button class="col-span-1 flex flex-col items-center justify-center py-3 kinetic-gradient text-white rounded-xl shadow-md active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl">visibility</span>
+<span class="text-[9px] mt-1 font-bold uppercase">Cours</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Coach Card 4 -->
+<div class="md:col-span-2 bg-surface-container-low rounded-xl overflow-hidden ghost-shadow group flex flex-col md:flex-row">
+<div class="md:w-1/3 relative h-64 md:h-auto overflow-hidden">
+<img alt="Coach Sofia" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="portrait of a confident female padel player in sportswear, bright morning light on the court" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVxFeD0tQzLZ7xofaq8ncF9OqVqLlcP_ukLPBAhX8g9JGW7D-mIk1UyTiQ8CdqSM80UWWMLOYh4ZvX8Qjw--YdeSO-4dVvzAYZ4nT5QeurSl8EjzrmDRJdMliJk2Lqy8EZbr2NqfH0sWxty9JFLDtGlkldXmYPDZhRBGEcJZzB971ijbkXOTRl5fiFFDpzUlI4QDXYe0ePyc4E1Kp66ooPLpjQ7vFh9ZCpHn47rW5kP18j0dj_X4gK23jdt7oSGQe8UPcJJRISU8k7"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.8</span>
+</div>
+</div>
+<div class="p-8 flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="text-2xl font-bold text-on-surface">Sofia Lemaire</h3>
+<p class="text-secondary font-semibold">Spécialité : Lecture de Jeu &amp; Stratégie</p>
+</div>
+<div class="text-right">
+<span class="text-primary font-black text-2xl">50€<span class="text-sm font-normal text-on-surface-variant">/h</span></span>
+<p class="text-xs text-on-surface-variant mt-1">10 ans d'expérience</p>
+</div>
+</div>
+<p class="text-on-surface-variant text-sm mt-4 line-clamp-2">Ancienne joueuse du circuit national, Sofia vous aide à décrypter le jeu de vos adversaires pour anticiper chaque coup.</p>
+<div class="mt-auto pt-6 flex gap-3">
+<button class="flex-1 kinetic-gradient text-white py-3 rounded-full font-bold flex items-center justify-center gap-2 shadow-lg active:scale-95 transition-transform">
+<span class="material-symbols-outlined">visibility</span>
+                            Voir ses cours
+                        </button>
+<button class="p-3 bg-surface-container-highest text-primary rounded-full hover:bg-blue-100 transition-colors">
+<span class="material-symbols-outlined">chat_bubble</span>
+</button>
+<button class="p-3 bg-surface-container-highest text-primary rounded-full hover:bg-blue-100 transition-colors">
+<span class="material-symbols-outlined">grade</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty Call-to-action Card -->
+</section>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="lg:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl rounded-t-3xl shadow-[0_-10px_30px_rgba(0,35,111,0.06)]">
+<a class="flex flex-col items-center justify-center text-slate-400 p-2 hover:text-blue-700 transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-[10px] uppercase tracking-widest font-bold mt-1">Notifications</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 p-2 hover:text-blue-700 transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] uppercase tracking-widest font-bold mt-1">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 rounded-2xl p-2 active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] uppercase tracking-widest font-bold mt-1">Profil</span>
+</a>
+</nav>
+</body></html>

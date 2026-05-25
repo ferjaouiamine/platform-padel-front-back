@@ -1,0 +1,105 @@
+/* The Kinetic Court — tokens from DESIGN.md / Stitch export */
+:root {
+  --k-primary: #00236f;
+  --k-secondary: #006c49;
+  --k-surface: #f6fafe;
+  --k-surface-container-low: #f0f4f8;
+  --k-surface-container-lowest: #ffffff;
+  --k-surface-container-high: #e4e9ed;
+  --k-surface-container-highest: #dfe3e7;
+  --k-on-surface: #171c1f;
+  --k-on-surface-variant: #444651;
+  --k-outline: #757682;
+  --k-secondary-fixed-dim: #4edea3;
+  --k-secondary-fixed: #6ffbbe;
+  --k-ambient-shadow: 0px 20px 40px rgba(0, 35, 111, 0.06);
+  --k-radius-xl: 2rem;
+  --k-radius-pill: 9999px;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--k-on-surface);
+  background-color: var(--k-surface);
+}
+
+.font-headline {
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+.kinetic-gradient {
+  background: linear-gradient(45deg, var(--k-primary), var(--k-secondary));
+}
+
+.kinetic-text-gradient {
+  background: linear-gradient(45deg, var(--k-primary), var(--k-secondary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    rgba(0, 35, 111, 0.85),
+    rgba(0, 35, 111, 0.4)
+  );
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  vertical-align: middle;
+}
+
+.material-symbols-outlined.filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.shadow-ambient {
+  box-shadow: var(--k-ambient-shadow);
+}
+
+.rounded-k-xl {
+  border-radius: var(--k-radius-xl);
+}
+
+.rounded-k-pill {
+  border-radius: var(--k-radius-pill);
+}
+
+.bg-k-surface {
+  background-color: var(--k-surface);
+}
+.bg-k-surface-low {
+  background-color: var(--k-surface-container-low);
+}
+.bg-k-surface-lowest {
+  background-color: var(--k-surface-container-lowest);
+}
+.text-k-primary {
+  color: var(--k-primary);
+}
+.text-k-secondary {
+  color: var(--k-secondary);
+}
+.text-k-muted {
+  color: var(--k-on-surface-variant);
+}
+
+.form-control-k {
+  background-color: var(--k-surface-container-low);
+  border: none;
+  border-radius: var(--k-radius-pill);
+  padding: 1rem 1.25rem;
+  color: var(--k-on-surface);
+}
+
+.form-control-k:focus {
+  background-color: var(--k-surface-container-lowest);
+  box-shadow: 0 0 0 0.2rem rgba(0, 35, 111, 0.15);
+}
+
+.navbar-glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--k-ambient-shadow);
+}

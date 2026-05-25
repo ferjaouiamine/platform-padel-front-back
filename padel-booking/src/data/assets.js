@@ -1,0 +1,39 @@
+/** Image URLs from Stitch exports */
+export const img = {
+  hero: "https://lh3.googleusercontent.com/aida-public/AB6AXuAFgULZbZ9NV31glMv8kdP7ThzOmgcLYZXTe9Dfps1IKPGD0HxMDIrROW5IhrfVoI0jFdbm8Xa6iOBlA91lU6L7KCHP_WhgZ0uufc6PJIpE8J9Pb0486VylxdKy0Aj6Zd1HfgGTN4rUZbEK9_fWn8AXINWueV-9zRpSBzYaHkvZSFfk0T58s_8wqbhtI_FB0BHt_j9aNQsKwIMC_eUYBaT894PhxOcsbxnm_AQOGwHAtyrwZwmluMWbhc0t35SisK8eExsT-n-OAxTN",
+  courtMain:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuA8nAAI8ruPHr8DZFWRMTS5BjkhsKkw2eJA8bvoSTTDZsUPjLvWmfK-pErymgrjgVGaFvgYDV9Rub35cz4WxOecQFaX6HXEY6y97B4ox-RH0FEBPiUL66rNAHT_Bo2xDwY9LYflDoQOw_6Klnl47MO47tHrrDVKYAuBs3W6gpk9NxNC8AGAM-TpRr2gQuy-hGIWgVe1j67zRoNK2v_z1Kci6lzcvQh8YK4eV_wMy_w3NgnpRZCBtb8MDZcZo_K00LG62plauV2CR2KR",
+  /** Local photos — Nos Terrains d'Exception (Accueil) */
+  terrainException1: `${process.env.PUBLIC_URL}/images/terrains/terrain1.jpeg`,
+  terrainException2: `${process.env.PUBLIC_URL}/images/terrains/terrain2.webp`,
+  terrainException3: `${process.env.PUBLIC_URL}/images/terrains/terrain3.jpeg`,
+  /** Local photos — Nos Coachs Experts (Accueil) */
+  coachPhoto1: `${process.env.PUBLIC_URL}/images/coaches/coach1.jpg`,
+  coachPhoto2: `${process.env.PUBLIC_URL}/images/coaches/coach2.jpg`,
+  coachPhoto3: `${process.env.PUBLIC_URL}/images/coaches/coach3.jpeg`,
+  coachPhoto4: `${process.env.PUBLIC_URL}/images/coaches/coach4.jpeg`,
+  loginSide:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuAjvn-PwO9AC0tktNW5ndI_dHpBn1LHorMD5JD1CJjeUidyIZ63uYRS0hxTNAS53aVGqyk6KYGcoJwFJvBsimpBkS9fE7oRRphMFBRMQWzRxe0AfO5CDk4QRqdBYkpYMT2_1sQsMD67eUuF5qyNeX3dq8F4skRbhA1KEKumufcES-KQFT76UeTAVvbt1in2XsybKymCb2uwphuSlBr32Qpp_WnwLqbr4st4rdsxRwnZ8LKDZHgUIFHDo6FLP3itFIvhFZhKvdcB63hG",
+  registerSide:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBy8XkFE648mS2Zc3iU3YzUpulm0fFOGnIZcLMjBMrGjIcF1-lVit_wtWriVVVbotPgrgManWTklqrX1EycTaFFT4IYeYpFhg9RCNEkibWOQjGtPMdFyOOhwq1b0U4RmOYVxZi3J_Fwo6zIT79Kdg1PmZE2-NdaSS2oSDQpnq2wII1CT9f6INPmRnxNvxmkJIsYpgdMi2WQEiiKWqBhfwxGUZx0ooKoumoqcj-THutf5vmn8RsIP-6xTeuqnH2DQ1qQzSfEfTpWkwOq",
+  adminJean:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBZxVQsQ8rl5OuJyk8Ejh2qjNGiuxuHyCRlH3Q9WTOUfVFY8GA3oWc1si_CU_UhidYbEaTOru38zH-86rgZxwptLTQ5VqFvLmn-BovUl8FTVlTVSlnZKOF8lQQPZaLAVmfGODZeCUlY3HcusYSRXSgr5i_fZZkmfWCLy-lh-xx98CNmMC0mw_cbtCKfeoCBKFMA12tH0kxW8clCt0lYeieLNBt5MVy-BAPOdsH0QlC7N4zzzovPrMaTWUQ1fNhDiTC5y3JsGqPMTl5y",
+  adminResa:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBhdedI3dLoLb3gPeEJUs9L699j5IGSxYBaZo9W4rK9YTG7FHEJVrtIoOpFWK8act8l6zLHetZYNffMX_BL87LQxOan1-hiFJP-ZGuFJtjtsRVjVMWoPWedTvISErCxyppAUBtM6uDHSQAN_JcBUvpeMWuCO_yRnKQ2PW5QNl4WvR9Kizxb8FBS7qnIc8HxXAbX4E8xVoSlgZcgkxRQncop0GHMwh2cEAlweQt3R9dcwdT-q8t0AElsCcHLi0X5pSLAZT2iPZ23nF1t",
+  coachAvatar:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuD3on87v_zpCygoD7hRT6yaRfpF_ZN-JGN2aDb-Snd5wfJKVKs2w2igwJLbn0q8NL_3-Qn4iEUNJARj263IuYCejNHq9auIgxxrouQfrTJvfioBwDUcy9JaVnjWYQRzyl9R7SsL7NlBxdg9zwsiKbiJmevpWRaiZMq6P2Qcu0AIy4EtBiA8z9gUSbiz13HxQC8udkEve-LHHF1XHuCru6j2eQZP-lDAqRYGyaZ5PhK_aGlDxoLXPpJNEvYhEr18F_dWKOmqdiy9fzTP",
+  coachCarlos:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuDcvf6wWfqEsdsmiOD6XMzSo0tSf2sndDDb0v0E4MC4_yIUShDrGTKBcxWb8PUJP7Hs4jkKxKAc_hCNyB4wV4Er9fQIkHgQvCVSAK-jOhxHe5ybUtq2umX7gBfEJNcpgyt9zxkbcQePSrq6wTLa7Y4bmGrNlc9tpJbUFBnD5gEI7HfXT3w7nVEbeqzAck3dW-lIbJ5C5lTa1WljvWkaEWDMhHy2Fjl8UinM_h4NhYl7uWLvZStxlW-GWisTHsbWLgL6po8NctbiFE3M",
+  playerNav:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBHEoxSndLWZVTJWux3DiIeA8IEkKNQe_GrHaOErOXnADiChkjgcQIQkzYbyvIvqRrw11sI8P1qJ6r3ZYlqI5wFug-loz6mTiVI1T5Yl8jTg8hyM7jRlNUWgnmpAuhRKTx-crPCqtMIG8DWMCx3D2YrJFm8X-zjpsYCEmssaqBHskN9iyVzP8TvbXbWLXO-4lFjy4waZGmDm0JzFV-b_aiL2_fPYwV8P30vbMS9_2-WMq9gwyoSPvcChaFq_Y1KEp32y0smuUMDldzu",
+  superAdmin:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBIpyUNSftad8IkkK7TCbKbHJk0XX5MjxkpW1bg_8ByuURh-WNd2cOIkI9ccGnYYSI7Rp8AZvn3mOoivc2yMpPZuw51nx3kPlaS9GsiVnd_MTV0SZ9iwdLNpwIA1qnBY7SdArvBMnQ9YTtSNApdrU1_6dE4srg116YTBEij6KvliCf8bgXfWl5PAaheF0ktVfPyOrekIwPlu7_ha784B9jAF-k5WtXuyb78wa_QfBmEGtZtV6dn4h_AALIINx3Qw7XVw2PiaAS2oE7m",
+  terrainThumb:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBVOiueWXgm192I2eICZZi-hqPS5NYyqnX-RE1S1V7exNJu-MioaFUTdwevouuduO1xlmOTR6yn3zfo6kgMQ-LjTpa3PxMfTVY5z_y_ziDXDGcXtfNMT21ockfYKcJV7LDw8kKPoX1qKDPZhYi0d_pSOQ8sYIYhtBWsnTxWXnj3G6d8T1-adwxXNSg0jtNmMuxcQp9pD8F_LsevcC2WBjOFx2ptfR0zY7U0RRwD0Y7RuuldtQzj4x4k_SAv05DNivBxW69Q6JtNIigx",
+  reserveT1:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuCb1QIbMAfaq2DnM62LaBN2tZ1eERqt-xJLYhtUrjz_mmyYlMTGp9bkwZbmG9dr4On5OygOd1a5RYItdCzrt0KdtNCr2M2zyG29Wdvsy677CH5DFbrbV68iJdpSQ1nh8JlfYizcwB8MZRtlgIEOyKfJjxk35LsmE8ovsULDvxrm3c1UvbPtOj_NzcxSM-bGtgbLKA03gC55CIVsf1Khy9If4FzApvh_l9GZaFq9cfWIDVLu4G5FXFp6mghdwbUKm98T8M1EhtImEU3x",
+  reserveT2:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBiGHK6wscu1U6VOyk9irLFVjd0bYOVCtCV3KUUvA-oBR1bTihuLibD_EKJ5DvRnyMGgCRQJLSNY7SlsYnhxFBVzRtfI1rFmE5v6qHCu646Dlf6sxIULB6AnnDPsCDdKYpWaaso6EdO-PXpQiUeXLnV-tHn-861-gG1adM7psjeDLknmlxZLKKdVAIZuvwzQi-Lbkls6MOwQrjm2F9-B6u3NmxX9glJeHNNFdKml4vh7x4WXg7zpbdlF3X6BFDMIBBPTm3Xj8jUI8PI",
+  profilAvatar:
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuDBFizISg61qYMJxACliCIaGjEFh5bBbXO4QD7U9YoqSBn5pkcYg2e-wYlz3a3fzUKnwvbcIWG38fD9gmgXHO9YjQpsXFwzXw8UmCoi2dsS5hufG7LSmEGrDu5d1B8OViV2_xwiQuZ1W0zftFrHLGoVavFGhD8_Do_U8jMDW75I9XsPJCpDG-asSTjiT3VZpYP1fhMpovIdQLLledfkM44yddG8yQXXYRUqY4iAwIdhqt_DlyXY1ilevbKYdS81slmbrFbN8hX8MvE4",
+};

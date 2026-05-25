@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#4edea3",
+                    "tertiary-fixed": "#ffdbcb",
+                    "tertiary-container": "#6e2c00",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2c3134",
+                    "inverse-on-surface": "#edf1f5",
+                    "surface-container-high": "#e4e9ed",
+                    "surface-dim": "#d6dade",
+                    "on-primary-fixed": "#00164e",
+                    "outline": "#757682",
+                    "on-tertiary-fixed": "#341100",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#00714d",
+                    "on-surface": "#171c1f",
+                    "primary-fixed": "#dce1ff",
+                    "on-secondary-fixed-variant": "#005236",
+                    "surface-container": "#eaeef2",
+                    "inverse-primary": "#b6c4ff",
+                    "error": "#ba1a1a",
+                    "background": "#f6fafe",
+                    "surface-container-highest": "#dfe3e7",
+                    "primary-container": "#1e3a8a",
+                    "on-secondary-fixed": "#002113",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "surface-container-low": "#f0f4f8",
+                    "surface-variant": "#dfe3e7",
+                    "on-primary-container": "#90a8ff",
+                    "on-surface-variant": "#444651",
+                    "tertiary-fixed-dim": "#ffb691",
+                    "secondary": "#006c49",
+                    "primary": "#00236f",
+                    "on-background": "#171c1f",
+                    "on-primary-fixed-variant": "#264191",
+                    "surface": "#f6fafe",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#f6fafe",
+                    "outline-variant": "#c5c5d3",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#4b1c00",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#6ffbbe",
+                    "on-tertiary-container": "#f39461",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#4059aa",
+                    "secondary-container": "#6cf8bb",
+                    "on-tertiary-fixed-variant": "#773205"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- SideNavBar (Desktop) -->
+<aside class="hidden lg:flex flex-col py-6 h-screen w-64 fixed left-0 top-0 border-r-0 bg-slate-50 dark:bg-slate-900 font-inter tracking-tight z-50">
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">sports_tennis</span>
+</div>
+<span class="text-xl font-bold text-blue-900 dark:text-white">Coach Padel</span>
+</div>
+<nav class="flex-grow space-y-1">
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-full mx-2 px-4 py-3 transition-all flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span>Profil</span>
+</a>
+<a class="bg-gradient-to-r from-blue-900 to-emerald-600 text-white rounded-full mx-2 px-4 py-3 flex items-center gap-3 shadow-md" href="#">
+<span class="material-symbols-outlined" data-icon="sports_tennis" style="font-variation-settings: 'FILL' 1;">sports_tennis</span>
+<span>Mes cours</span>
+</a>
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-full mx-2 px-4 py-3 transition-all flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+<span>Mes réservations</span>
+</a>
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-full mx-2 px-4 py-3 transition-all flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="event_busy">event_busy</span>
+<span>Demandes d'absence</span>
+</a>
+</nav>
+</aside>
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-40 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md flex justify-between items-center px-6 py-4 ml-0 lg:ml-64 shadow-sm dark:shadow-none border-none">
+<h1 class="text-lg font-black bg-gradient-to-r from-blue-900 to-emerald-600 bg-clip-text text-transparent">The Kinetic Court</h1>
+<div class="flex items-center gap-4">
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined text-slate-500" data-icon="notifications">notifications</span>
+</button>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined text-slate-500" data-icon="chat">chat</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-slate-200 overflow-hidden border border-outline-variant/30">
+<img alt="Avatar du coach" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6Y5KisIxizBUyWo5dpReEIlJZa2j1webuv5s6ohftFWYrTyzkdsv1lqCBCh20TotBJSwnHcH8Bjyj62ayIf83mKmUV5ey5e8SkANShxFptc5d3QAQZLexoHO2VVlVgxwRsBTu9v9WphMT8-EtHrAK0TFbUNJ99D2nousj6frAmcXicnvpU79MfgMgLHrjjSzHRezuoTKjiAQw5qKkZOdLZIT5pRC9kzJhO9VI4NnQj6Ma6WGfdWM2XQWQgpXEtQK3zOIiN454A2hH"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-0 lg:ml-64 p-6 lg:p-10 min-h-screen">
+<!-- Header Section -->
+<div class="mb-10">
+<h2 class="text-4xl font-black text-on-surface tracking-tighter mb-2">Gestion des Cours</h2>
+<p class="text-on-surface-variant text-lg">Organisez vos sessions et suivez vos élèves.</p>
+</div>
+<!-- Divided Sections Layout -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-10">
+<!-- Left Section: Add Course Form -->
+<section class="xl:col-span-5">
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm border border-outline-variant/20 h-fit sticky top-28">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<h3 class="text-xl font-bold">Ajouter un cours</h3>
+</div>
+<form class="space-y-4">
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Nom du cours</label>
+<input class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm" placeholder="ex: Perfectionnement Revers" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Description</label>
+<textarea class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm" placeholder="Objectifs pédagogiques..." rows="2"></textarea>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Type</label>
+<select class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm">
+<option>Individuel</option>
+<option>Collectif</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Terrain</label>
+<input class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm" placeholder="Court n°4" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Date</label>
+<input class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm" type="date"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Heure</label>
+<input class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm" type="time"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Durée (min)</label>
+<input class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm" placeholder="60" type="number"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Joueurs Max</label>
+<input class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm" placeholder="4" type="number"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Prix (€)</label>
+<input class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm" placeholder="45" type="number"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-1">Niveau requis</label>
+<select class="w-full bg-surface-container border-none rounded-lg p-3 focus:ring-2 focus:ring-secondary text-on-surface text-sm">
+<option>Débutant</option>
+<option>Intermédiaire</option>
+<option>Avancé</option>
+<option>Expert</option>
+</select>
+</div>
+</div>
+<div class="flex justify-end gap-3 pt-6 border-t border-outline-variant/20 mt-4">
+<button class="px-5 py-2.5 font-bold text-on-surface-variant hover:bg-surface-container rounded-full transition-colors text-sm" type="button">Annuler</button>
+<button class="px-6 py-2.5 bg-gradient-to-r from-primary to-secondary text-white font-bold rounded-full shadow-md hover:opacity-90 transition-opacity text-sm" type="submit">Enregistrer</button>
+</div>
+</form>
+</div>
+</section>
+<!-- Right Section: Course List -->
+<section class="xl:col-span-7">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">list_alt</span>
+<h3 class="text-xl font-bold">Liste des cours</h3>
+</div>
+<div class="space-y-4">
+<!-- Course Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/10 hover:border-primary/30 transition-all flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 bg-secondary/10 text-secondary text-[10px] font-bold rounded uppercase">Collectif</span>
+<span class="px-2 py-0.5 bg-primary/10 text-primary text-[10px] font-bold rounded uppercase">Confirmé</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface">Smash &amp; Volée offensive</h4>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-2 text-sm text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>12 Oct 2023</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span>10:30 (90 min)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span>Court n°2</span>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full bg-slate-300 border border-white"></div>
+<div class="w-6 h-6 rounded-full bg-slate-400 border border-white"></div>
+<div class="w-6 h-6 rounded-full bg-slate-200 border border-white flex items-center justify-center text-[10px] font-bold">3/4</div>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">Inscrits</span>
+</div>
+</div>
+<div class="flex md:flex-col items-center gap-2 border-t md:border-t-0 md:border-l border-outline-variant/20 pt-4 md:pt-0 md:pl-6">
+<button class="flex-1 md:flex-none px-4 py-2 text-sm font-bold text-primary hover:bg-primary/5 rounded-full border border-primary/20 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Modifier
+                        </button>
+<button class="flex-1 md:flex-none px-4 py-2 text-sm font-bold text-error hover:bg-error/5 rounded-full border border-error/20 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">delete</span>
+                            Supprimer
+                        </button>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/10 hover:border-primary/30 transition-all flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 bg-blue-100 text-blue-700 text-[10px] font-bold rounded uppercase">Individuel</span>
+<span class="px-2 py-0.5 bg-green-100 text-green-700 text-[10px] font-bold rounded uppercase">Débutant</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface">Initiation Placement</h4>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-2 text-sm text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>14 Oct 2023</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span>14:00 (60 min)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span>Court n°5</span>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-slate-300 border border-white"></div>
+<span class="text-xs text-on-surface-variant font-medium">1/1 Inscrit</span>
+</div>
+</div>
+<div class="flex md:flex-col items-center gap-2 border-t md:border-t-0 md:border-l border-outline-variant/20 pt-4 md:pt-0 md:pl-6">
+<button class="flex-1 md:flex-none px-4 py-2 text-sm font-bold text-primary hover:bg-primary/5 rounded-full border border-primary/20 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Modifier
+                        </button>
+<button class="flex-1 md:flex-none px-4 py-2 text-sm font-bold text-error hover:bg-error/5 rounded-full border border-error/20 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">delete</span>
+                            Supprimer
+                        </button>
+</div>
+</div>
+<!-- Course Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/10 hover:border-primary/30 transition-all flex flex-col md:flex-row md:items-center justify-between gap-4 opacity-75 grayscale-[0.5]">
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 bg-secondary/10 text-secondary text-[10px] font-bold rounded uppercase">Collectif</span>
+<span class="px-2 py-0.5 bg-orange-100 text-orange-700 text-[10px] font-bold rounded uppercase">Intermédiaire</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface">Tactique de double</h4>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-2 text-sm text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>08 Oct 2023</span>
+</div>
+<div class="flex items-center gap-1 text-error">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span>Terminé</span>
+</div>
+</div>
+</div>
+<div class="flex md:flex-col items-center gap-2 border-t md:border-t-0 md:border-l border-outline-variant/20 pt-4 md:pt-0 md:pl-6">
+<button class="flex-1 md:flex-none px-4 py-2 text-sm font-bold text-slate-400 cursor-not-allowed rounded-full border border-slate-200 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Modifier
+                        </button>
+<button class="flex-1 md:flex-none px-4 py-2 text-sm font-bold text-error hover:bg-error/5 rounded-full border border-error/20 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">delete</span>
+                            Supprimer
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Bottom Buffer -->
+<div class="h-24 lg:h-32"></div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl rounded-t-3xl z-50 lg:hidden shadow-[0_-10px_30px_rgba(0,35,111,0.08)] border-t border-slate-100 dark:border-slate-800">
+<a class="flex flex-col items-center justify-center text-slate-400" href="#">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Notifs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400" href="#">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900 dark:text-emerald-400" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Profil</span>
+</a>
+</nav>
+</body></html>

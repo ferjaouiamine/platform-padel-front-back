@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d6dade",
+                    "on-tertiary-fixed-variant": "#773205",
+                    "on-secondary-fixed-variant": "#005236",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb691",
+                    "surface-container-highest": "#dfe3e7",
+                    "on-secondary-container": "#00714d",
+                    "secondary-fixed-dim": "#4edea3",
+                    "inverse-primary": "#b6c4ff",
+                    "on-error": "#ffffff",
+                    "outline": "#757682",
+                    "on-primary-container": "#90a8ff",
+                    "surface-container-high": "#e4e9ed",
+                    "primary": "#00236f",
+                    "on-tertiary-container": "#f39461",
+                    "secondary-container": "#6cf8bb",
+                    "tertiary": "#4b1c00",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "surface-tint": "#4059aa",
+                    "on-background": "#171c1f",
+                    "surface-variant": "#dfe3e7",
+                    "outline-variant": "#c5c5d3",
+                    "on-primary-fixed-variant": "#264191",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#1e3a8a",
+                    "on-error-container": "#93000a",
+                    "background": "#f6fafe",
+                    "primary-fixed": "#dce1ff",
+                    "on-surface-variant": "#444651",
+                    "inverse-on-surface": "#edf1f5",
+                    "secondary-fixed": "#6ffbbe",
+                    "inverse-surface": "#2c3134",
+                    "tertiary-fixed": "#ffdbcb",
+                    "surface-container": "#eaeef2",
+                    "on-primary-fixed": "#00164e",
+                    "tertiary-container": "#6e2c00",
+                    "surface-container-low": "#f0f4f8",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#002113",
+                    "secondary": "#006c49",
+                    "on-tertiary-fixed": "#341100",
+                    "on-surface": "#171c1f",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#f6fafe",
+                    "surface": "#f6fafe"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+        .kinetic-shadow {
+            box-shadow: 0px 20px 40px rgba(0, 35, 111, 0.06);
+        }
+        /* Custom scrollbar for clean UI */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #dfe3e7; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- SideNavBar (Desktop Only) -->
+<aside class="hidden md:flex flex-col h-screen w-64 fixed left-0 top-0 bg-slate-50 dark:bg-slate-900 font-inter tracking-tight py-6">
+<div class="px-8 mb-10">
+<h1 class="text-xl font-bold text-blue-900 dark:text-white">The Kinetic Court</h1>
+<p class="text-xs text-on-surface-variant/60 font-medium tracking-widest mt-1">ESPACE COACH</p>
+</div>
+<nav class="flex-1 space-y-2">
+<!-- Active Tab: Profil -->
+<a class="bg-gradient-to-r from-blue-900 to-green-700 text-white rounded-full mx-2 my-1 px-4 py-3 shadow-lg shadow-blue-900/20 flex items-center space-x-3 transition-transform scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-medium">Profil</span>
+</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 mx-2 my-1 px-4 py-3 transition-colors flex items-center space-x-3 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-full" href="#">
+<span class="material-symbols-outlined" data-icon="sports_tennis">sports_tennis</span>
+<span class="font-medium">Mes cours</span>
+</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 mx-2 my-1 px-4 py-3 transition-colors flex items-center space-x-3 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-full" href="#">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+<span class="font-medium">Mes réservations</span>
+</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 mx-2 my-1 px-4 py-3 transition-colors flex items-center space-x-3 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-full" href="#">
+<span class="material-symbols-outlined" data-icon="event_busy">event_busy</span>
+<span class="font-medium">Demandes d'absence</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="kinetic-gradient w-full text-white py-4 rounded-full font-bold shadow-lg shadow-blue-900/20 flex items-center justify-center space-x-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+<span>Nouvelle Séance</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="md:ml-64 min-h-screen pb-24 md:pb-12">
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 w-full md:w-[calc(100%-16rem)] z-40 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md h-20 px-4 md:px-8 flex justify-between items-center kinetic-shadow">
+<div class="flex items-center space-x-4">
+<button class="md:hidden p-2 rounded-full hover:bg-slate-100">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h2 class="text-lg font-extrabold text-primary tracking-tight">Modifier le Profil</h2>
+</div>
+<div class="flex items-center space-x-2 md:space-x-4">
+<div class="relative hidden sm:block">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline" data-icon="search">search</span>
+<input class="bg-surface-container-low border-none rounded-full pl-12 pr-4 py-2 text-sm w-48 lg:w-64 focus:ring-2 focus:ring-primary/20" placeholder="Rechercher..." type="text"/>
+</div>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full p-2 transition-all active:scale-90 relative">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 bg-secondary rounded-full"></span>
+</button>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full p-2 transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<div class="h-10 w-10 rounded-full overflow-hidden border-2 border-primary/10">
+<img alt="Coach Avatar" class="h-full w-full object-cover" data-alt="Close-up portrait of a professional athletic man in high-quality sports gear with a confident and friendly expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBlzox4yUlN41_HhqLnMGW-M9F9Bx5S0REsIjw0QtMGDW_Gl7_r1_0hHZGBNIGmFwXys4CL8v5MU_TKUK8iEDCvGPv48zlURCtwEyxlu7Ndo58OMxSrzbhQ6FIBSZJ6BCQ11oIYJbLvS08jR2gusuwWY0k5yp6waH1BDYDWa4Gh0zGbC8m1Qs8gSEzniqlzrGoWPnU99lSvntM6AjPWS-ySjUnaRA3ZtZjY-lNJ5j_85ZAjMCKhEvOE2LFWUMdjgQnqHcY_ki1bDsx"/>
+</div>
+</div>
+</header>
+<!-- Profile Edit Form Section -->
+<section class="mt-24 px-4 md:px-12 max-w-5xl mx-auto">
+<div class="bg-surface-container-low rounded-xl p-8 mb-8 borderless overflow-hidden relative">
+<!-- Profile Header Card -->
+<div class="flex flex-col md:flex-row items-center md:items-end space-y-6 md:space-y-0 md:space-x-8 mb-12">
+<div class="relative group">
+<div class="w-40 h-40 rounded-full border-4 border-white shadow-xl overflow-hidden bg-white">
+<img alt="Profile Large" class="w-full h-full object-cover" data-alt="Professional headshot of a Padel coach in his 30s, athletic build, wearing a navy blue polo shirt, blurred tennis court background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA219JNIgsPsh_rr7MOIh1r1HQa3-hpgydE0i754o-QwWoP3aBz0s4sb_yYInZf9Rrzb9DZphLhpjvwolzg60QfJj8cvElEh3T8KUVgb0nVxq0pQi5MDHxkjupAvj4OkO9stHYkaUjDLKqDgzmoqzA0Ys6PcHQnzTeg2DuV7ulPyR0bpxmRG-nVT98W_zcS5qYMCON8pOXUnTsTY__4VQ1NIB5x-GXZ8GEcO0_pNpGqmxLqzrLqjm70OjbP5i9I7I-imhPvvl2Rc4-n"/>
+</div>
+<button class="absolute bottom-1 right-1 kinetic-gradient text-white p-3 rounded-full shadow-lg hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="photo_camera">photo_camera</span>
+</button>
+</div>
+<div class="text-center md:text-left pb-2">
+<h3 class="text-3xl font-extrabold text-primary -tracking-wider mb-1">Marc Lefebvre</h3>
+<p class="text-on-surface-variant font-medium">Coach Senior Pro • Certifié FIP</p>
+</div>
+</div>
+<!-- Form Section -->
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-6">
+<!-- Name -->
+<div class="flex flex-col space-y-2">
+<label class="text-sm font-bold text-primary ml-1 uppercase tracking-widest text-[10px]">Nom Complet</label>
+<input class="bg-white border-none rounded-xl px-6 py-4 kinetic-shadow focus:ring-2 focus:ring-secondary/30 transition-all text-on-surface font-medium" type="text" value="Marc Lefebvre"/>
+</div>
+<!-- Email -->
+<div class="flex flex-col space-y-2">
+<label class="text-sm font-bold text-primary ml-1 uppercase tracking-widest text-[10px]">Adresse Email</label>
+<input class="bg-white border-none rounded-xl px-6 py-4 kinetic-shadow focus:ring-2 focus:ring-secondary/30 transition-all text-on-surface font-medium" type="email" value="marc.lefebvre@kinetic-court.com"/>
+</div>
+<!-- Phone -->
+<div class="flex flex-col space-y-2">
+<label class="text-sm font-bold text-primary ml-1 uppercase tracking-widest text-[10px]">Téléphone</label>
+<input class="bg-white border-none rounded-xl px-6 py-4 kinetic-shadow focus:ring-2 focus:ring-secondary/30 transition-all text-on-surface font-medium" type="tel" value="+33 6 12 34 56 78"/>
+</div>
+<!-- Specialty -->
+<div class="flex flex-col space-y-2">
+<label class="text-sm font-bold text-primary ml-1 uppercase tracking-widest text-[10px]">Spécialité</label>
+<select class="bg-white border-none rounded-xl px-6 py-4 kinetic-shadow focus:ring-2 focus:ring-secondary/30 transition-all text-on-surface font-medium appearance-none">
+<option>Technique de Volée &amp; Smash</option>
+<option>Tactique de défense</option>
+<option selected="">Perfectionnement Haut Niveau</option>
+<option>Initiation Débutants</option>
+</select>
+</div>
+<!-- Experience -->
+<div class="flex flex-col space-y-2">
+<label class="text-sm font-bold text-primary ml-1 uppercase tracking-widest text-[10px]">Expérience (Années)</label>
+<input class="bg-white border-none rounded-xl px-6 py-4 kinetic-shadow focus:ring-2 focus:ring-secondary/30 transition-all text-on-surface font-medium" type="number" value="12"/>
+</div>
+<!-- Rate -->
+<div class="flex flex-col space-y-2">
+<label class="text-sm font-bold text-primary ml-1 uppercase tracking-widest text-[10px]">Tarif Horaire (€)</label>
+<div class="relative">
+<input class="w-full bg-white border-none rounded-xl px-6 py-4 kinetic-shadow focus:ring-2 focus:ring-secondary/30 transition-all text-on-surface font-medium" type="number" value="65"/>
+<span class="absolute right-6 top-1/2 -translate-y-1/2 font-bold text-on-surface-variant">€ / h</span>
+</div>
+</div>
+</div>
+<!-- Bio -->
+<div class="flex flex-col space-y-2 pt-4">
+<label class="text-sm font-bold text-primary ml-1 uppercase tracking-widest text-[10px]">Biographie &amp; Description</label>
+<textarea class="bg-white border-none rounded-xl px-6 py-4 kinetic-shadow focus:ring-2 focus:ring-secondary/30 transition-all text-on-surface font-medium resize-none leading-relaxed" rows="6">Ancien joueur du circuit national, je me consacre aujourd'hui à la transmission de ma passion pour le Padel. Mon approche est basée sur le "Kinetic Flow" : fluidité du mouvement, anticipation tactique et précision technique. J'accompagne les joueurs de tous niveaux, du loisir à la compétition, pour optimiser leur plaisir et leurs performances sur le terrain.</textarea>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row items-center justify-end space-y-4 sm:space-y-0 sm:space-x-6 pt-10">
+<button class="w-full sm:w-auto px-10 py-4 rounded-full font-bold text-primary hover:bg-surface-container-highest transition-colors active:scale-95" type="button">
+                            Annuler
+                        </button>
+<button class="w-full sm:w-auto kinetic-gradient px-12 py-4 rounded-full font-bold text-white shadow-xl shadow-blue-900/10 active:scale-95 transition-transform" type="submit">
+                            Enregistrer les modifications
+                        </button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<!-- Mobile Bottom NavBar (Suppressed on Desktop) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white/90 backdrop-blur-lg h-20 px-6 flex items-center justify-between z-50 kinetic-shadow rounded-t-xl">
+<button class="flex flex-col items-center justify-center space-y-1 text-on-surface-variant/60">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Alertes</span>
+</button>
+<button class="flex flex-col items-center justify-center space-y-1 text-on-surface-variant/60">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Messages</span>
+</button>
+<div class="relative -top-6">
+<button class="kinetic-gradient w-14 h-14 rounded-full flex items-center justify-center text-white shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+<button class="flex flex-col items-center justify-center space-y-1 text-primary">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profil</span>
+</button>
+<button class="flex flex-col items-center justify-center space-y-1 text-on-surface-variant/60">
+<span class="material-symbols-outlined" data-icon="more_horiz">more_horiz</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Plus</span>
+</button>
+</nav>
+</body></html>

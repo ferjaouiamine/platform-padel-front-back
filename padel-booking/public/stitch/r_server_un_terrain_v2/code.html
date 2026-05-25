@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Réserver un Terrain - Padel Booking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#002113",
+                    "on-primary-fixed": "#00164e",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#90a8ff",
+                    "on-tertiary-fixed": "#341100",
+                    "primary": "#00236f",
+                    "surface-dim": "#d6dade",
+                    "on-error": "#ffffff",
+                    "on-background": "#171c1f",
+                    "on-secondary-container": "#00714d",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#dfe3e7",
+                    "primary-container": "#1e3a8a",
+                    "secondary-container": "#6cf8bb",
+                    "on-primary-fixed-variant": "#264191",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#4b1c00",
+                    "surface-container-low": "#f0f4f8",
+                    "secondary": "#006c49",
+                    "inverse-primary": "#b6c4ff",
+                    "primary-fixed": "#dce1ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface": "#f6fafe",
+                    "surface-container": "#eaeef2",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f6fafe",
+                    "tertiary-fixed": "#ffdbcb",
+                    "inverse-on-surface": "#edf1f5",
+                    "inverse-surface": "#2c3134",
+                    "tertiary-fixed-dim": "#ffb691",
+                    "on-tertiary-fixed-variant": "#773205",
+                    "on-surface": "#171c1f",
+                    "surface-tint": "#4059aa",
+                    "on-surface-variant": "#444651",
+                    "secondary-fixed": "#6ffbbe",
+                    "on-secondary-fixed-variant": "#005236",
+                    "surface-container-highest": "#dfe3e7",
+                    "secondary-fixed-dim": "#4edea3",
+                    "outline": "#757682",
+                    "outline-variant": "#c5c5d3",
+                    "error": "#ba1a1a",
+                    "on-tertiary-container": "#f39461",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "tertiary-container": "#6e2c00",
+                    "surface-container-high": "#e4e9ed",
+                    "surface-bright": "#f6fafe"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      body { font-family: 'Inter', sans-serif; }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .kinetic-gradient {
+        background: linear-gradient(45deg, #00236f, #006c49);
+      }
+      .ghost-shadow {
+        box-shadow: 0px 20px 40px rgba(0, 35, 111, 0.06);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-[0px_20px_40px_rgba(0,35,111,0.06)] flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold bg-gradient-to-r from-blue-900 to-emerald-700 bg-clip-text text-transparent font-sans tracking-tight">The Kinetic Court</span>
+<div class="hidden md:flex gap-6 items-center">
+<a class="text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors px-3 py-2 rounded-full text-sm font-medium" href="#">Tableau de bord</a>
+<a class="text-blue-900 font-bold hover:bg-slate-100 transition-colors px-3 py-2 rounded-full text-sm font-medium" href="#">Terrains</a>
+<a class="text-slate-500 hover:bg-slate-100 transition-colors px-3 py-2 rounded-full text-sm font-medium" href="#">Tournois</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center bg-surface-container rounded-full px-4 py-1.5 gap-2">
+<span class="material-symbols-outlined text-outline text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-32" placeholder="Rechercher..." type="text"/>
+</div>
+<div class="flex items-center gap-3 active:scale-95 duration-200 cursor-pointer">
+<span class="text-sm font-medium text-blue-900">Nom du Joueur</span>
+<span class="material-symbols-outlined text-blue-900 dark:text-blue-400">account_circle</span>
+</div>
+</div>
+</nav>
+<!-- SideNavBar -->
+<aside class="hidden lg:flex fixed left-0 top-0 h-screen w-64 bg-slate-50 dark:bg-slate-950 flex-col p-6 gap-4 z-40 pt-24">
+<div class="mb-4">
+<h3 class="text-lg font-black text-blue-900 dark:text-blue-400">The Kinetic Court</h3>
+<p class="text-slate-500 text-xs font-medium">Club de Padel Premium</p>
+</div>
+<nav class="flex flex-col gap-4 font-inter font-medium">
+<a class="flex items-center gap-3 text-slate-600 dark:text-slate-400 px-4 py-2 hover:bg-blue-50 dark:hover:bg-blue-900/20 rounded-full transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span>Profil</span>
+</a>
+<a class="flex items-center gap-3 bg-gradient-to-r from-blue-900 to-emerald-700 text-white rounded-full px-4 py-2 transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="sports_tennis">sports_tennis</span>
+<span>Terrains</span>
+</a>
+<a class="flex items-center gap-3 text-slate-600 dark:text-slate-400 px-4 py-2 hover:bg-blue-50 dark:hover:bg-blue-900/20 rounded-full transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="sports">sports</span>
+<span>Coachs</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content -->
+<main class="lg:ml-64 pt-24 pb-32 px-4 md:px-8 max-w-7xl mx-auto">
+<!-- Header Section -->
+<header class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h1 class="text-4xl md:text-5xl font-extrabold text-on-surface tracking-tight mb-2">Réserver un Terrain</h1>
+<p class="text-on-surface-variant max-w-xl">Sélectionnez le terrain idéal pour votre prochain match. Toutes nos pistes sont certifiées WPT.</p>
+</div>
+<!-- Quick Date Selector -->
+<div class="bg-surface-container-lowest ghost-shadow p-2 rounded-full flex items-center gap-2">
+<button class="w-12 h-12 flex flex-col items-center justify-center rounded-full bg-secondary-container text-on-secondary-container font-bold">
+<span class="text-[10px] uppercase">Auj</span>
+<span class="text-lg">14</span>
+</button>
+<button class="w-12 h-12 flex flex-col items-center justify-center rounded-full hover:bg-surface-container transition-colors text-on-surface-variant font-medium">
+<span class="text-[10px] uppercase">Mar</span>
+<span class="text-lg">15</span>
+</button>
+<button class="w-12 h-12 flex flex-col items-center justify-center rounded-full hover:bg-surface-container transition-colors text-on-surface-variant font-medium">
+<span class="text-[10px] uppercase">Mer</span>
+<span class="text-lg">16</span>
+</button>
+<div class="h-8 w-[1px] bg-outline-variant mx-1"></div>
+<button class="pr-4 pl-2 flex items-center gap-2 text-primary font-semibold text-sm">
+<span class="material-symbols-outlined">calendar_month</span>
+<span>Calendrier</span>
+</button>
+</div>
+</header>
+<!-- Search & Filter Bar -->
+<section class="mb-12 grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="md:col-span-2 bg-surface-container-low rounded-xl px-6 py-4 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div class="flex-1">
+<label class="block text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Localisation</label>
+<select class="bg-transparent border-none p-0 focus:ring-0 w-full font-semibold text-on-surface">
+<option>Toutes les zones (Paris)</option>
+<option>Paris Centre</option>
+<option>Boulogne-Billancourt</option>
+<option>Neuilly-sur-Seine</option>
+</select>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl px-6 py-4 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<div class="flex-1">
+<label class="block text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Heure</label>
+<select class="bg-transparent border-none p-0 focus:ring-0 w-full font-semibold text-on-surface">
+<option>Dès maintenant</option>
+<option>Matin (8h-12h)</option>
+<option>Midi (12h-14h)</option>
+<option>Soirée (18h-22h)</option>
+</select>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl px-6 py-4 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">filter_list</span>
+<div class="flex-1">
+<label class="block text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Type</label>
+<select class="bg-transparent border-none p-0 focus:ring-0 w-full font-semibold text-on-surface">
+<option>Tous types</option>
+<option>Indoor</option>
+<option>Outdoor</option>
+<option>Panoramique</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Terrains Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+<!-- Terrain Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden ghost-shadow group transition-all hover:-translate-y-1">
+<div class="relative h-64">
+<img class="w-full h-full object-cover" data-alt="professional blue padel court with glass walls in a modern bright sports arena with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb1QIbMAfaq2DnM62LaBN2tZ1eERqt-xJLYhtUrjz_mmyYlMTGp9bkwZbmG9dr4On5OygOd1a5RYItdCzrt0KdtNCr2M2zyG29Wdvsy677CH5DFbrbV68iJdpSQ1nh8JlfYizcwB8MZRtlgIEOyKfJjxk35LsmE8ovsULDvxrm3c1UvbPtOj_NzcxSM-bGtgbLKA03gC55CIVsf1Khy9If4FzApvh_l9GZaFq9cfWIDVLu4G5FXFp6mghdwbUKm98T8M1EhtImEU3x"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="text-xs font-bold text-secondary uppercase tracking-wider">Disponible</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-primary text-white px-3 py-1 rounded-lg font-bold text-lg shadow-lg">
+                                        45€<span class="text-xs font-normal opacity-80">/h</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-bold text-on-surface tracking-tight">Terrain Central Panoramique</h3>
+<div class="flex items-center gap-1 text-on-surface-variant text-sm mt-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+<span>Club de Paris XV • Indoor</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-4 mb-6">
+<div class="flex items-center gap-1.5 text-xs text-on-surface-variant font-medium bg-surface-container-low px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-sm">visibility</span>
+<span>Panoramique</span>
+</div>
+<div class="flex items-center gap-1.5 text-xs text-on-surface-variant font-medium bg-surface-container-low px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-sm">ac_unit</span>
+<span>Climatisé</span>
+</div>
+</div>
+<button class="w-full kinetic-gradient text-white py-4 rounded-full font-bold shadow-md hover:shadow-xl transition-all active:scale-95">Réserver maintenant</button>
+</div>
+</article>
+<!-- Terrain Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden ghost-shadow group transition-all hover:-translate-y-1">
+<div class="relative h-64">
+<img class="w-full h-full object-cover" data-alt="outdoor padel court with green turf surrounded by tropical plants under a clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiGHK6wscu1U6VOyk9irLFVjd0bYOVCtCV3KUUvA-oBR1bTihuLibD_EKJ5DvRnyMGgCRQJLSNY7SlsYnhxFBVzRtfI1rFmE5v6qHCu646Dlf6sxIULB6AnnDPsCDdKYpWaaso6EdO-PXpQiUeXLnV-tHn-861-gG1adM7psjeDLknmlxZLKKdVAIZuvwzQi-Lbkls6MOwQrjm2F9-B6u3NmxX9glJeHNNFdKml4vh7x4WXg7zpbdlF3X6BFDMIBBPTm3Xj8jUI8PI"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-error"></div>
+<span class="text-xs font-bold text-error uppercase tracking-wider">Complet</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-primary text-white px-3 py-1 rounded-lg font-bold text-lg shadow-lg">
+                                        38€<span class="text-xs font-normal opacity-80">/h</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-bold text-on-surface tracking-tight">Terrain n°2 - Garden</h3>
+<div class="flex items-center gap-1 text-on-surface-variant text-sm mt-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+<span>Club de Paris XV • Outdoor</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-4 mb-6">
+<div class="flex items-center gap-1.5 text-xs text-on-surface-variant font-medium bg-surface-container-low px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-sm">wb_sunny</span>
+<span>Plein air</span>
+</div>
+<div class="flex items-center gap-1.5 text-xs text-on-surface-variant font-medium bg-surface-container-low px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-sm">grass</span>
+<span>WPT Pro Turf</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-highest text-primary py-4 rounded-full font-bold opacity-60 cursor-not-allowed">Prochain créneau demain</button>
+</div>
+</article>
+<!-- Terrain Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden ghost-shadow group transition-all hover:-translate-y-1">
+<div class="relative h-64">
+<img class="w-full h-full object-cover" data-alt="vibrant blue padel court with bright yellow accents in a high-tech modern indoor sports facility" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4VxgpHvh7vppEsFEqD4tjEZ2kP4xrUfz4jLaUYVO0yjBqfRf9SblEaMb8ErsgU5pzvPdLf2x-x5cJsNqe8Pk4ceblZJaY0ZOcm2PXO5__4QWcT2e0C4EBu3HwQdY0ZngLglN9eWNtxIEKwrIro0WseEbu0nAvKR6-e7Rse_x22x27p60ovoKCT-MVTQI5LoG6k2JieiFA6F0DBAd3gV9L_B7xGiVjcjlkBaeBqTKqkNcSWZn9NfcHw3chonx5RExL5hu9ASwfkcIf"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="text-xs font-bold text-secondary uppercase tracking-wider">Disponible</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-primary text-white px-3 py-1 rounded-lg font-bold text-lg shadow-lg">
+                                        42€<span class="text-xs font-normal opacity-80">/h</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-bold text-on-surface tracking-tight">Terrain n°3 - Tech Blue</h3>
+<div class="flex items-center gap-1 text-on-surface-variant text-sm mt-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+<span>Club de Paris XV • Indoor</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-4 mb-6">
+<div class="flex items-center gap-1.5 text-xs text-on-surface-variant font-medium bg-surface-container-low px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-sm">videocam</span>
+<span>Enregistrement</span>
+</div>
+<div class="flex items-center gap-1.5 text-xs text-on-surface-variant font-medium bg-surface-container-low px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-sm">bolt</span>
+<span>Eclairage LED</span>
+</div>
+</div>
+<button class="w-full kinetic-gradient text-white py-4 rounded-full font-bold shadow-md hover:shadow-xl transition-all active:scale-95">Réserver maintenant</button>
+</div>
+</article>
+</section>
+<!-- Dynamic Calendar View Section -->
+<section class="mt-20">
+<div class="bg-surface-container rounded-xl p-8 md:p-12">
+<div class="flex flex-col md:flex-row gap-12">
+<div class="flex-1">
+<h2 class="text-3xl font-bold text-primary mb-6">Disponibilités de la semaine</h2>
+<div class="grid grid-cols-7 gap-4 mb-8">
+<!-- Week headers -->
+<div class="text-center text-[10px] font-bold text-on-surface-variant uppercase">Lun</div>
+<div class="text-center text-[10px] font-bold text-on-surface-variant uppercase">Mar</div>
+<div class="text-center text-[10px] font-bold text-on-surface-variant uppercase">Mer</div>
+<div class="text-center text-[10px] font-bold text-on-surface-variant uppercase">Jeu</div>
+<div class="text-center text-[10px] font-bold text-on-surface-variant uppercase">Ven</div>
+<div class="text-center text-[10px] font-bold text-on-surface-variant uppercase">Sam</div>
+<div class="text-center text-[10px] font-bold text-on-surface-variant uppercase">Dim</div>
+<!-- Calendar days sample -->
+<div class="aspect-square flex items-center justify-center rounded-full text-on-surface-variant text-sm">13</div>
+<div class="aspect-square flex items-center justify-center rounded-full bg-secondary-container text-on-secondary-container font-bold text-sm shadow-md">14</div>
+<div class="aspect-square flex items-center justify-center rounded-full hover:bg-white transition-colors text-sm cursor-pointer">15</div>
+<div class="aspect-square flex items-center justify-center rounded-full hover:bg-white transition-colors text-sm cursor-pointer">16</div>
+<div class="aspect-square flex items-center justify-center rounded-full hover:bg-white transition-colors text-sm cursor-pointer">17</div>
+<div class="aspect-square flex items-center justify-center rounded-full hover:bg-white transition-colors text-sm cursor-pointer">18</div>
+<div class="aspect-square flex items-center justify-center rounded-full hover:bg-white transition-colors text-sm cursor-pointer">19</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-secondary-container"></div>
+<span class="text-sm text-on-surface-variant">Date sélectionnée</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full border border-outline-variant"></div>
+<span class="text-sm text-on-surface-variant">Disponible</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-80 bg-surface-container-lowest rounded-xl p-6 ghost-shadow">
+<h4 class="font-bold text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">schedule</span>
+                        Créneaux disponibles
+                    </h4>
+<div class="grid grid-cols-2 gap-3">
+<button class="py-2 text-sm font-semibold text-primary border border-primary/20 rounded-lg hover:bg-primary hover:text-white transition-all">08:00</button>
+<button class="py-2 text-sm font-semibold text-primary border border-primary/20 rounded-lg hover:bg-primary hover:text-white transition-all">09:30</button>
+<button class="py-2 text-sm font-semibold text-primary border border-primary/20 rounded-lg hover:bg-primary hover:text-white transition-all bg-primary/5">11:00</button>
+<button class="py-2 text-sm font-semibold text-slate-300 border border-slate-100 rounded-lg cursor-not-allowed" disabled="">12:30</button>
+<button class="py-2 text-sm font-semibold text-primary border border-primary/20 rounded-lg hover:bg-primary hover:text-white transition-all">14:00</button>
+<button class="py-2 text-sm font-semibold text-primary border border-primary/20 rounded-lg hover:bg-primary hover:text-white transition-all">15:30</button>
+<button class="py-2 text-sm font-semibold text-primary border border-primary/20 rounded-lg hover:bg-primary hover:text-white transition-all">17:00</button>
+<button class="py-2 text-sm font-semibold text-primary border border-primary/20 rounded-lg hover:bg-primary hover:text-white transition-all">18:30</button>
+</div>
+<div class="mt-8 pt-6 border-t border-surface-container">
+<div class="flex justify-between items-center mb-4">
+<span class="text-on-surface-variant text-sm">Durée</span>
+<span class="font-bold">90 min</span>
+</div>
+<button class="w-full kinetic-gradient text-white py-3 rounded-full font-bold shadow-lg">Confirmer la séance</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md rounded-t-[2rem] lg:hidden border-t border-slate-100 dark:border-slate-800 shadow-[0px_-10px_30px_rgba(0,35,111,0.04)]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-900 dark:hover:text-blue-400 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="text-[10px] font-medium font-inter uppercase">Notifications</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-900 dark:hover:text-blue-400 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="text-[10px] font-medium font-inter uppercase">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-2xl px-5 py-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="text-[10px] font-medium font-inter uppercase">Profil</span>
+</a>
+</nav>
+</body></html>

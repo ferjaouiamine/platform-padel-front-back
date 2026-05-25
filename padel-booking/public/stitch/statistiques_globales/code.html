@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#00714d",
+                    "surface-container-highest": "#dfe3e7",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#4edea3",
+                    "inverse-primary": "#b6c4ff",
+                    "on-tertiary-fixed-variant": "#773205",
+                    "on-secondary-fixed-variant": "#005236",
+                    "surface-dim": "#d6dade",
+                    "tertiary-fixed-dim": "#ffb691",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#6cf8bb",
+                    "tertiary": "#4b1c00",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "primary": "#00236f",
+                    "on-tertiary-container": "#f39461",
+                    "surface-tint": "#4059aa",
+                    "on-background": "#171c1f",
+                    "outline": "#757682",
+                    "on-primary-container": "#90a8ff",
+                    "surface-container-high": "#e4e9ed",
+                    "secondary-fixed": "#6ffbbe",
+                    "inverse-on-surface": "#edf1f5",
+                    "tertiary-fixed": "#ffdbcb",
+                    "surface-container": "#eaeef2",
+                    "inverse-surface": "#2c3134",
+                    "primary-container": "#1e3a8a",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#dfe3e7",
+                    "outline-variant": "#c5c5d3",
+                    "on-primary-fixed-variant": "#264191",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#dce1ff",
+                    "on-surface-variant": "#444651",
+                    "background": "#f6fafe",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#f6fafe",
+                    "surface": "#f6fafe",
+                    "surface-container-low": "#f0f4f8",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#002113",
+                    "on-primary-fixed": "#00164e",
+                    "tertiary-container": "#6e2c00",
+                    "on-tertiary-fixed": "#341100",
+                    "on-surface": "#171c1f",
+                    "secondary": "#006c49"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- SideNavBar (Authority: JSON) -->
+<aside class="fixed left-0 top-0 h-full z-40 flex flex-col p-4 bg-slate-50 dark:bg-slate-900 h-screen w-64 border-none font-inter tracking-tight">
+<div class="mb-8 px-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full kinetic-gradient flex items-center justify-center text-white font-bold">KC</div>
+<div>
+<h1 class="text-xl font-bold bg-gradient-to-r from-blue-900 to-emerald-600 bg-clip-text text-transparent">Kinetic Court</h1>
+<p class="text-xs text-on-surface-variant">Super Admin</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-full text-slate-500 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all cursor-pointer active:scale-95 hover:scale-[1.02]" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-full text-slate-500 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all cursor-pointer active:scale-95 hover:scale-[1.02]" href="#">
+<span class="material-symbols-outlined" data-icon="admin_panel_settings">admin_panel_settings</span>
+<span>Admin Management</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-full bg-gradient-to-r from-blue-900 to-emerald-600 text-white shadow-lg shadow-blue-900/20 cursor-pointer active:scale-95 hover:scale-[1.02]" href="#">
+<span class="material-symbols-outlined" data-icon="query_stats" style="font-variation-settings: 'FILL' 1;">query_stats</span>
+<span>Global Stats</span>
+</a>
+<div class="pt-6">
+<button class="w-full kinetic-gradient text-white py-3 px-6 rounded-full font-semibold shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform active:scale-95">
+                    New Booking
+                </button>
+</div>
+</nav>
+<div class="mt-auto space-y-2 border-t border-slate-200 pt-4">
+<a class="flex items-center gap-3 px-4 py-3 rounded-full text-slate-500 hover:bg-slate-200/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-full text-error hover:bg-error/5 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar (Authority: JSON) -->
+<header class="fixed top-0 right-0 left-64 z-30 flex items-center justify-between px-8 w-full h-16 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm shadow-blue-900/5 border-none font-inter text-sm font-medium">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-full focus:ring-2 focus:ring-primary/20 placeholder:text-on-surface-variant/50" placeholder="Rechercher des statistiques..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full p-2 transition-colors active:scale-90 relative">
+<span class="material-symbols-outlined text-blue-900 dark:text-blue-400" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-secondary rounded-full"></span>
+</button>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full p-2 transition-colors active:scale-90">
+<span class="material-symbols-outlined text-blue-900 dark:text-blue-400" data-icon="help">help</span>
+</button>
+</div>
+<div class="flex items-center gap-3 pl-4 border-l border-slate-200">
+<div class="text-right">
+<p class="font-bold text-primary dark:text-blue-300">Jean Dupont</p>
+<p class="text-[10px] uppercase tracking-widest text-secondary font-bold">Admin Global</p>
+</div>
+<img alt="Super Admin Profile" class="w-10 h-10 rounded-full object-cover ring-2 ring-secondary/20" data-alt="Close-up portrait of a professional male administrator in a light blue shirt with a clean modern aesthetic and soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5yIpIN4HUczug8nyvU9gHAX7ji9kuqg6Wurf99yIw32EraI8T814ZPDnGE3a--SsZpbCKlJhAPJUAXEp22bjiWywic7jAY_JZ4k3rdpasDATRAd3VrWZS0tiggoUW_qo0c2tYPVMPmxaBF08xta9GesJ1IzBijKgM_NM38LapMMcmrOZGCK4I9OpY6lPvDTbdT4zj6sieKla3wkYeVWMujLntVFRjzu6iLMI1-gba2y9kL2mJ2v7s4MF0m-ElosPQNdzqOsIZ8URA"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-64 pt-20 px-8 pb-12">
+<!-- Header Section -->
+<header class="mb-10">
+<h2 class="text-4xl font-black text-primary tracking-tight mb-2">Statistiques Globales</h2>
+<p class="text-on-surface-variant max-w-2xl text-lg">Analysez la performance de Kinetic Court à travers le monde. Visualisez l'activité de la plateforme, les réservations et la croissance utilisateur.</p>
+</header>
+<!-- Bento Grid for High-Level KPIs -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<div class="col-span-1 p-6 rounded-lg bg-surface-container-lowest shadow-sm border-none group hover:shadow-lg transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 rounded-2xl bg-primary/5 text-primary">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+</div>
+<span class="text-secondary text-sm font-bold flex items-center">+12.5%</span>
+</div>
+<p class="text-on-surface-variant font-medium mb-1">Revenu Total</p>
+<h3 class="text-3xl font-bold text-on-surface tracking-tighter">142,850 €</h3>
+</div>
+<div class="col-span-1 p-6 rounded-lg bg-surface-container-lowest shadow-sm border-none group hover:shadow-lg transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 rounded-2xl bg-secondary/5 text-secondary">
+<span class="material-symbols-outlined" data-icon="stadium">stadium</span>
+</div>
+<span class="text-secondary text-sm font-bold flex items-center">+5.2%</span>
+</div>
+<p class="text-on-surface-variant font-medium mb-1">Réservations</p>
+<h3 class="text-3xl font-bold text-on-surface tracking-tighter">8,432</h3>
+</div>
+<div class="col-span-1 p-6 rounded-lg bg-surface-container-lowest shadow-sm border-none group hover:shadow-lg transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 rounded-2xl bg-tertiary-fixed/10 text-tertiary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+</div>
+<span class="text-secondary text-sm font-bold flex items-center">+18.1%</span>
+</div>
+<p class="text-on-surface-variant font-medium mb-1">Nouveaux Membres</p>
+<h3 class="text-3xl font-bold text-on-surface tracking-tighter">1,204</h3>
+</div>
+<div class="col-span-1 p-6 rounded-lg bg-surface-container-lowest shadow-sm border-none group hover:shadow-lg transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 rounded-2xl bg-error/5 text-error">
+<span class="material-symbols-outlined" data-icon="timer">timer</span>
+</div>
+<span class="text-error text-sm font-bold flex items-center">-2.4%</span>
+</div>
+<p class="text-on-surface-variant font-medium mb-1">Taux d'Annulation</p>
+<h3 class="text-3xl font-bold text-on-surface tracking-tighter">3.1%</h3>
+</div>
+</div>
+<!-- Charts Layout: Main Activity & Growth -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+<!-- Activity Chart (Large) -->
+<div class="lg:col-span-2 bg-surface-container-lowest p-8 rounded-lg shadow-sm">
+<div class="flex justify-between items-center mb-8">
+<div>
+<h4 class="text-xl font-bold text-primary">Activité de la Plateforme</h4>
+<p class="text-sm text-on-surface-variant">Volume de réservations par heure (dernières 24h)</p>
+</div>
+<select class="bg-surface-container-low border-none rounded-full px-4 py-2 text-sm font-medium focus:ring-0">
+<option>Aujourd'hui</option>
+<option>7 derniers jours</option>
+</select>
+</div>
+<!-- Visualizing a Bar Chart with Tailwind -->
+<div class="h-64 flex items-end justify-between gap-2 px-2">
+<div class="w-full bg-surface-container rounded-t-full h-[20%] group relative">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-primary text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">12</div>
+</div>
+<div class="w-full bg-surface-container rounded-t-full h-[35%]"></div>
+<div class="w-full bg-surface-container rounded-t-full h-[45%]"></div>
+<div class="w-full kinetic-gradient rounded-t-full h-[85%] group relative">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-primary text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">94</div>
+</div>
+<div class="w-full bg-surface-container rounded-t-full h-[70%]"></div>
+<div class="w-full bg-surface-container rounded-t-full h-[60%]"></div>
+<div class="w-full bg-surface-container rounded-t-full h-[95%]"></div>
+<div class="w-full bg-surface-container rounded-t-full h-[80%]"></div>
+<div class="w-full kinetic-gradient rounded-t-full h-[100%]"></div>
+<div class="w-full bg-surface-container rounded-t-full h-[65%]"></div>
+<div class="w-full bg-surface-container rounded-t-full h-[40%]"></div>
+<div class="w-full bg-surface-container rounded-t-full h-[30%]"></div>
+</div>
+<div class="flex justify-between mt-4 text-[10px] text-on-surface-variant font-bold uppercase tracking-widest px-1">
+<span>08:00</span>
+<span>12:00</span>
+<span>16:00</span>
+<span>20:00</span>
+<span>00:00</span>
+</div>
+</div>
+<!-- Distribution Chart (Small) -->
+<div class="bg-surface-container-lowest p-8 rounded-lg shadow-sm flex flex-col">
+<h4 class="text-xl font-bold text-primary mb-6">Type de Réservation</h4>
+<div class="flex-1 flex flex-col justify-center gap-6">
+<div>
+<div class="flex justify-between text-sm mb-2 font-bold">
+<span>Simple (1h)</span>
+<span class="text-primary">64%</span>
+</div>
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[64%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-2 font-bold">
+<span>Pack Club</span>
+<span class="text-secondary">28%</span>
+</div>
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full w-[28%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-2 font-bold">
+<span>Tournois</span>
+<span class="text-tertiary-fixed-dim">8%</span>
+</div>
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-fixed-dim rounded-full w-[8%]"></div>
+</div>
+</div>
+</div>
+<div class="mt-8 p-4 rounded-xl bg-surface-container-low text-xs text-on-surface-variant italic">
+                    "Les réservations de tournois ont augmenté de 15% par rapport au mois dernier."
+                </div>
+</div>
+</div>
+<!-- Lower Section: User Growth & Global Activity Table -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- User Growth Area Chart Placeholder -->
+<div class="bg-surface-container-lowest p-8 rounded-lg shadow-sm overflow-hidden relative">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h4 class="text-xl font-bold text-primary">Croissance Utilisateur</h4>
+<p class="text-sm text-on-surface-variant">Nouveaux comptes vs Actifs</p>
+</div>
+<div class="flex gap-4">
+<div class="flex items-center gap-2 text-xs font-bold">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Nouveaux
+                        </div>
+<div class="flex items-center gap-2 text-xs font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Actifs
+                        </div>
+</div>
+</div>
+<!-- Svg Area Graph Visual -->
+<div class="relative h-48 w-full mt-4">
+<svg class="w-full h-full preserve-3d" preserveaspectratio="none" viewbox="0 0 400 100">
+<path d="M0,80 Q50,70 100,50 T200,60 T300,20 T400,30 L400,100 L0,100 Z" fill="url(#grad1)" fill-opacity="0.2"></path>
+<path d="M0,80 Q50,70 100,50 T200,60 T300,20 T400,30" fill="none" stroke="#00236f" stroke-linecap="round" stroke-width="2"></path>
+<defs>
+<lineargradient id="grad1" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:#00236f;stop-opacity:1"></stop>
+<stop offset="100%" style="stop-color:#00236f;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+<div class="grid grid-cols-6 mt-2 text-[10px] font-bold text-on-surface-variant uppercase text-center">
+<span>Jan</span><span>Fév</span><span>Mar</span><span>Avr</span><span>Mai</span><span>Jun</span>
+</div>
+</div>
+<!-- Activity Table -->
+<div class="bg-surface-container-lowest rounded-lg shadow-sm overflow-hidden">
+<div class="p-8 pb-4">
+<h4 class="text-xl font-bold text-primary">Dernières Opérations</h4>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-container-low text-[10px] uppercase font-black text-on-surface-variant tracking-widest">
+<tr>
+<th class="px-8 py-4">Utilisateur</th>
+<th class="px-6 py-4">Club</th>
+<th class="px-6 py-4">Date</th>
+<th class="px-8 py-4 text-right">Statut</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-slate-200"></div>
+<span class="font-bold text-sm">Marc L.</span>
+</div>
+</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">Padel Horizon</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">Il y a 2 min</td>
+<td class="px-8 py-5 text-right">
+<span class="px-3 py-1 rounded-full bg-secondary/10 text-secondary text-[10px] font-bold">RÉUSSI</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-slate-200"></div>
+<span class="font-bold text-sm">Sophie G.</span>
+</div>
+</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">The Court Paris</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">Il y a 14 min</td>
+<td class="px-8 py-5 text-right">
+<span class="px-3 py-1 rounded-full bg-secondary/10 text-secondary text-[10px] font-bold">RÉUSSI</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-slate-200"></div>
+<span class="font-bold text-sm">Julien V.</span>
+</div>
+</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">Azur Padel</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">Il y a 45 min</td>
+<td class="px-8 py-5 text-right">
+<span class="px-3 py-1 rounded-full bg-error/10 text-error text-[10px] font-bold">ÉCHEC</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</body></html>

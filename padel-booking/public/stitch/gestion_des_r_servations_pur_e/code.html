@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Kinetic Court - Gestion des Réservations</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#757682",
+                        "on-tertiary-fixed": "#341100",
+                        "on-primary-fixed": "#00164e",
+                        "surface-dim": "#d6dade",
+                        "surface-container-high": "#e4e9ed",
+                        "inverse-on-surface": "#edf1f5",
+                        "tertiary-fixed": "#ffdbcb",
+                        "tertiary-container": "#6e2c00",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2c3134",
+                        "secondary-fixed-dim": "#4edea3",
+                        "surface-container-highest": "#dfe3e7",
+                        "primary-container": "#1e3a8a",
+                        "error": "#ba1a1a",
+                        "background": "#f6fafe",
+                        "surface-container": "#eaeef2",
+                        "inverse-primary": "#b6c4ff",
+                        "on-secondary-fixed-variant": "#005236",
+                        "primary-fixed": "#dce1ff",
+                        "on-surface": "#171c1f",
+                        "on-secondary-container": "#00714d",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f6fafe",
+                        "outline-variant": "#c5c5d3",
+                        "on-primary": "#ffffff",
+                        "surface": "#f6fafe",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#264191",
+                        "tertiary-fixed-dim": "#ffb691",
+                        "secondary": "#006c49",
+                        "primary": "#00236f",
+                        "on-background": "#171c1f",
+                        "on-surface-variant": "#444651",
+                        "on-primary-container": "#90a8ff",
+                        "surface-variant": "#dfe3e7",
+                        "surface-container-low": "#f0f4f8",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "on-secondary-fixed": "#002113",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#6cf8bb",
+                        "on-tertiary-fixed-variant": "#773205",
+                        "surface-tint": "#4059aa",
+                        "secondary-fixed": "#6ffbbe",
+                        "on-tertiary-container": "#f39461",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#4b1c00",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f6fafe;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full flex flex-col p-4 bg-slate-50 dark:bg-slate-900 h-screen w-64 border-r-0 z-50">
+<div class="mb-10 px-4">
+<h1 class="text-xl font-bold bg-gradient-to-r from-blue-900 to-emerald-600 bg-clip-text text-transparent">The Kinetic Court</h1>
+<p class="text-xs font-inter tracking-tight text-slate-500">Admin Portal</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90 font-inter tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90 font-inter tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="sports_tennis">sports_tennis</span>
+<span>Terrains</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-gradient-to-r from-blue-900 to-emerald-600 text-white rounded-full shadow-lg shadow-blue-900/20 transition-all duration-300 scale-95 active:scale-90 font-inter tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="event_available" style="font-variation-settings: 'FILL' 1;">event_available</span>
+<span>Réservations</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90 font-inter tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span>Coachs</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90 font-inter tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="event_busy">event_busy</span>
+<span>Demandes d'absence</span>
+</a>
+</nav>
+</aside>
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-64 h-16 flex justify-between items-center px-8 z-40 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md shadow-[0px_20px_40px_rgba(0,35,111,0.06)] font-inter font-medium">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-96">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-full focus:ring-2 focus:ring-primary/20 text-sm" placeholder="Rechercher une réservation..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="relative text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<div class="flex items-center gap-3 pl-6 border-l border-outline-variant/30">
+<div class="text-right">
+<p class="text-sm font-bold text-primary">Admin User</p>
+<p class="text-xs text-on-surface-variant">Manager</p>
+</div>
+<img alt="Admin User Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="professional portrait of a middle-aged male manager in a clean white background with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhdedI3dLoLb3gPeEJUs9L699j5IGSxYBaZo9W4rK9YTG7FHEJVrtIoOpFWK8act8l6zLHetZYNffMX_BL87LQxOan1-hiFJP-ZGuFJtjtsRVjVMWoPWedTvISErCxyppAUBtM6uDHSQAN_JcBUvpeMWuCO_yRnKQ2PW5QNl4WvR9Kizxb8FBS7qnIc8HxXAbX4E8xVoSlgZcgkxRQncop0GHMwh2cEAlweQt3R9dcwdT-q8t0AElsCcHLi0X5pSLAZT2iPZ23nF1t"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-64 mt-16 p-8 min-h-screen bg-surface">
+<!-- Header Section -->
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-3xl font-extrabold text-primary tracking-tight mb-1">Réservations</h2>
+<p class="text-on-surface-variant">Gérez les demandes de court et optimisez l'occupation.</p>
+</div>
+<button class="kinetic-gradient text-white px-8 py-3 rounded-full font-bold flex items-center gap-2 shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                Nouvelle Réservation
+            </button>
+</div>
+<!-- Bento Grid Summary Cards -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-[0px_20px_40px_rgba(0,35,111,0.04)]">
+<div class="flex justify-between items-start mb-4">
+<span class="p-2 bg-blue-100 text-blue-900 rounded-xl">
+<span class="material-symbols-outlined" data-icon="pending_actions">pending_actions</span>
+</span>
+<span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded-full">+12%</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Demandes en attente</p>
+<h3 class="text-3xl font-black text-primary mt-1">24</h3>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-[0px_20px_40px_rgba(0,35,111,0.04)]">
+<div class="flex justify-between items-start mb-4">
+<span class="p-2 bg-emerald-100 text-emerald-900 rounded-xl">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+</span>
+<span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded-full">+5%</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Acceptées aujourd'hui</p>
+<h3 class="text-3xl font-black text-primary mt-1">142</h3>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-[0px_20px_40px_rgba(0,35,111,0.04)]">
+<div class="flex justify-between items-start mb-4">
+<span class="p-2 bg-amber-100 text-amber-900 rounded-xl">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Taux d'occupation</p>
+<h3 class="text-3xl font-black text-primary mt-1">88%</h3>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-[0px_20px_40px_rgba(0,35,111,0.04)]">
+<div class="flex justify-between items-start mb-4">
+<span class="p-2 bg-red-100 text-red-900 rounded-xl">
+<span class="material-symbols-outlined" data-icon="cancel">cancel</span>
+</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Annulations</p>
+<h3 class="text-3xl font-black text-primary mt-1">7</h3>
+</div>
+</div>
+<!-- Filters & Table Section -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-[0px_20px_40px_rgba(0,35,111,0.04)]">
+<div class="p-6 border-b border-surface-container-low flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex gap-2 p-1 bg-surface-container-low rounded-full w-fit">
+<button class="px-6 py-2 rounded-full text-sm font-bold bg-white text-primary shadow-sm">Toutes</button>
+<button class="px-6 py-2 rounded-full text-sm font-bold text-on-surface-variant hover:text-primary transition-colors">En attente</button>
+<button class="px-6 py-2 rounded-full text-sm font-bold text-on-surface-variant hover:text-primary transition-colors">Acceptées</button>
+<button class="px-6 py-2 rounded-full text-sm font-bold text-on-surface-variant hover:text-primary transition-colors">Refusées</button>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 px-4 py-2 text-sm font-bold text-on-surface-variant border border-outline-variant/30 rounded-full hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="filter_list">filter_list</span>
+                        Plus de filtres
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 text-sm font-bold text-on-surface-variant border border-outline-variant/30 rounded-full hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+                        Exporter
+                    </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low/50">
+<th class="px-8 py-5 text-xs font-black uppercase tracking-widest text-on-surface-variant">Joueur</th>
+<th class="px-6 py-5 text-xs font-black uppercase tracking-widest text-on-surface-variant">Terrain</th>
+<th class="px-6 py-5 text-xs font-black uppercase tracking-widest text-on-surface-variant">Date &amp; Heure</th>
+<th class="px-6 py-5 text-xs font-black uppercase tracking-widest text-on-surface-variant">Statut</th>
+<th class="px-8 py-5 text-xs font-black uppercase tracking-widest text-on-surface-variant text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<img alt="Player avatar" class="w-10 h-10 rounded-full object-cover" data-alt="portrait of a smiling young man in athletic wear with soft morning sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcsJsuI1KgOC6omeAZOB3ct6I7c8eXZgTUsERTTULFetCwCv2qsfpmILWCtIUhlyRkvnhbfdXve72Hdl_Vwfpb1V0DxW-hNeHDBxjUJ-FrbIis7D_UPxb4IfgiGW6Fps9eIItmxgO4JCdHo2-u46N53e7D_7RRvcCrr4MYyTP-gTPaEGzc2KZproHRYryf1dxTeOkPitS3rWNYsjwQXT7wKceFNNVE_wIsm5LymHkQKi6sQhd0p_STTAvOVpBYWRvwr7FnYM5YKzpG"/>
+<div>
+<p class="font-bold text-primary">Lucas Bernard</p>
+<p class="text-xs text-on-surface-variant">Membre Gold</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-primary/5 text-primary text-sm font-bold rounded-full">Court Panoramique #1</span>
+</td>
+<td class="px-6 py-6 text-sm">
+<p class="font-bold text-on-surface">24 Oct, 2023</p>
+<p class="text-on-surface-variant">18:00 - 19:30</p>
+</td>
+<td class="px-6 py-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-100 text-amber-800 text-xs font-black rounded-full uppercase tracking-tighter">
+<span class="w-1.5 h-1.5 bg-amber-600 rounded-full"></span>
+                                    En attente
+                                </span>
+</td>
+<td class="px-8 py-6 text-right">
+<div class="flex justify-end gap-2">
+<button class="bg-secondary text-white text-xs font-bold px-4 py-2 rounded-full hover:shadow-lg hover:shadow-secondary/20 transition-all active:scale-95">Accepter</button>
+<button class="text-error border border-error/20 text-xs font-bold px-4 py-2 rounded-full hover:bg-error/5 transition-all active:scale-95">Refuser</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<img alt="Player avatar" class="w-10 h-10 rounded-full object-cover" data-alt="vibrant portrait of a professional woman athlete with a confident expression in a bright gym setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXfUF-uZmZ3NO5GZ5lllHKWhZYvVsFp_lOhub4YDF4OQX3-VYuIfjYPHO_F4IX7SXPvD4AcsF34As-dSSycZBQJkUGnI9sUM9WA42_3RwaQDfCEJPwPmjCsZk2vl73Voro-t94DIRusC84QXg6v_SrmIeDSKUDZXP3QKniXACFiNDW7p-r2OBiTlWtjR7iuBWcTeAOrjct_W6sh0WvORMWVWwp2jJa0HhAhOgHl40ZWatFz-0rxn5BMT3Vtajif_88szRXnd992UJM"/>
+<div>
+<p class="font-bold text-primary">Sophie Martin</p>
+<p class="text-xs text-on-surface-variant">Nouveau Joueur</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-primary/5 text-primary text-sm font-bold rounded-full">Court Standard #4</span>
+</td>
+<td class="px-6 py-6 text-sm">
+<p class="font-bold text-on-surface">24 Oct, 2023</p>
+<p class="text-on-surface-variant">19:30 - 21:00</p>
+</td>
+<td class="px-6 py-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-black rounded-full uppercase tracking-tighter">
+<span class="w-1.5 h-1.5 bg-emerald-600 rounded-full"></span>
+                                    Acceptée
+                                </span>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<img alt="Player avatar" class="w-10 h-10 rounded-full object-cover" data-alt="headshot of a smiling man wearing glasses and a blue polo shirt against a neutral grey wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJUAzupSzcJMBrYjLdEVpqD3q0zswK_es-JGxea6A9gk840UWvf9Tc_mDBCc1y8TR1LZ-iVngCFzC9Ma0oiVLysLIJDXvsuAJrDw_j9mw2Cpy1MqDD_qHx35nGX4ZfN4ySi0YmrPoB8-x547r32ze13w205dWY_X9_eEunVb4dMnLEdGVN1Bq7y2PSCQFb3wIRJus1qsEIXEfF7VUQlZiG4S2X7j18YdBpFxP_L4N1dr5GOh4P7hA7vysF8lhaFbNHohL-6G0m-36k"/>
+<div>
+<p class="font-bold text-primary">Julien Petit</p>
+<p class="text-xs text-on-surface-variant">Membre Silver</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-primary/5 text-primary text-sm font-bold rounded-full">Court Panoramique #2</span>
+</td>
+<td class="px-6 py-6 text-sm">
+<p class="font-bold text-on-surface">25 Oct, 2023</p>
+<p class="text-on-surface-variant">09:00 - 10:30</p>
+</td>
+<td class="px-6 py-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-100 text-amber-800 text-xs font-black rounded-full uppercase tracking-tighter">
+<span class="w-1.5 h-1.5 bg-amber-600 rounded-full"></span>
+                                    En attente
+                                </span>
+</td>
+<td class="px-8 py-6 text-right">
+<div class="flex justify-end gap-2">
+<button class="bg-secondary text-white text-xs font-bold px-4 py-2 rounded-full hover:shadow-lg hover:shadow-secondary/20 transition-all active:scale-95">Accepter</button>
+<button class="text-error border border-error/20 text-xs font-bold px-4 py-2 rounded-full hover:bg-error/5 transition-all active:scale-95">Refuser</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<img alt="Player avatar" class="w-10 h-10 rounded-full object-cover" data-alt="casual portrait of a young woman with natural light and a soft urban background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnl5Q9MUrclJI6kQgP7myy2cVF1oGWAXDnSBd_TRpfz9PQJ0Ciy3QTzhUcgB0lKrftfKakb0mXEGn0O3jIqFYMzpSV5H4Lq1m6dq_YIgCRYz5aaheO26NnBPYkS7lHLcS48CCcF6n6Egg2pmI_lXUSaZviUPR1z5DL6uHSBJ-Co4HcVwIcq-thToQ4nDd2ZkkDVuaK8TlUy0nc-l1ZVZrBFpvOrnXWpEOJP9MbLQz4lWFmW-_PNDVH4N9lulSf54JIZyzJQqF4qDDW"/>
+<div>
+<p class="font-bold text-primary">Emma Leroy</p>
+<p class="text-xs text-on-surface-variant">Membre Platinum</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6">
+<span class="px-3 py-1 bg-primary/5 text-primary text-sm font-bold rounded-full">Court Standard #3</span>
+</td>
+<td class="px-6 py-6 text-sm">
+<p class="font-bold text-on-surface">25 Oct, 2023</p>
+<p class="text-on-surface-variant">14:00 - 15:30</p>
+</td>
+<td class="px-6 py-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-red-100 text-red-800 text-xs font-black rounded-full uppercase tracking-tighter">
+<span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+                                    Refusée
+                                </span>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="px-8 py-6 bg-surface-container-low/20 flex items-center justify-between">
+<p class="text-sm text-on-surface-variant font-medium">Affichage de 1-4 sur 42 réservations</p>
+<div class="flex gap-2">
+<button class="p-2 rounded-full hover:bg-surface-container-low disabled:opacity-30" disabled="">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-primary text-white font-bold shadow-md">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface font-bold transition-colors">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface font-bold transition-colors">3</button>
+<button class="p-2 rounded-full hover:bg-surface-container-low">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

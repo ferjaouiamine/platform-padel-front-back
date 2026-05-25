@@ -1,0 +1,128 @@
+/* Layout helpers for Stitch → Bootstrap conversion */
+.text-gradient-brand {
+  background: linear-gradient(90deg, #00236f, #006c49);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glass-header-bar {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--k-ambient-shadow);
+}
+
+.sidebar-fixed-w {
+  width: 16rem;
+  flex-shrink: 0;
+}
+
+.admin-content-offset {
+  margin-left: 0;
+}
+
+@media (min-width: 992px) {
+  .admin-content-offset {
+    margin-left: 16rem;
+  }
+}
+
+.modal-backdrop-k {
+  background: rgba(0, 35, 111, 0.2);
+  backdrop-filter: blur(8px);
+}
+
+.blur-backdrop-sm {
+  filter: blur(6px);
+  pointer-events: none;
+  user-select: none;
+}
+
+.tracking-tight-k {
+  letter-spacing: -0.02em;
+}
+
+.min-h-0 {
+  min-height: 0;
+}
+
+.chart-bar-wrap {
+  height: 16rem;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  padding: 0 0.5rem;
+}
+
+.chart-bar {
+  flex: 1;
+  border-radius: 999px 999px 0 0;
+  background: #e2e8f0;
+  position: relative;
+  overflow: hidden;
+}
+
+.chart-bar-fill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0.45;
+  background: linear-gradient(45deg, var(--k-primary), var(--k-secondary));
+}
+
+.chart-bar-fill.active {
+  opacity: 1;
+}
+
+/*
+ * Photos coach : pas d’enfants multiples sous .ratio Bootstrap (évite calques pleine taille).
+ * Cadrage carré en liste / accueil ; portrait 3:4 en fiche détail.
+ */
+.coach-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: var(--k-surface-container-low);
+}
+
+.coach-card-media__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* portraits : visage plutôt dans le tiers supérieur-moyen */
+  object-position: center 22%;
+}
+
+/* Premier coach accueil : fichier un peu « serré » en haut */
+.coach-card-media--focus-head .coach-card-media__img {
+  object-position: center 12%;
+}
+
+.coach-card-media__badge {
+  z-index: 2;
+}
+
+/* Fiche coach : colonne portrait */
+.coach-detail-media {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: var(--k-radius-xl);
+  background-color: var(--k-surface-container-low);
+}
+
+.coach-detail-media__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}

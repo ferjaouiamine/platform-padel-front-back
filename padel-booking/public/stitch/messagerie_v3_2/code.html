@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Messages | The Kinetic Court</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #dfe3e7;
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#dfe3e7",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "outline": "#757682",
+                        "surface-container-high": "#e4e9ed",
+                        "outline-variant": "#c5c5d3",
+                        "primary": "#00236f",
+                        "surface-tint": "#4059aa",
+                        "on-primary-fixed": "#00164e",
+                        "secondary-container": "#6cf8bb",
+                        "on-tertiary-fixed-variant": "#773205",
+                        "primary-container": "#1e3a8a",
+                        "on-tertiary-container": "#f39461",
+                        "on-surface": "#171c1f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#d6dade",
+                        "on-tertiary-fixed": "#341100",
+                        "on-primary-container": "#90a8ff",
+                        "on-secondary-fixed-variant": "#005236",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-secondary-container": "#00714d",
+                        "tertiary-fixed-dim": "#ffb691",
+                        "tertiary-container": "#6e2c00",
+                        "error": "#ba1a1a",
+                        "on-background": "#171c1f",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffdbcb",
+                        "surface": "#f6fafe",
+                        "primary-fixed": "#dce1ff",
+                        "secondary": "#006c49",
+                        "surface-container": "#eaeef2",
+                        "background": "#f6fafe",
+                        "surface-container-low": "#f0f4f8",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#2c3134",
+                        "tertiary": "#4b1c00",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#edf1f5",
+                        "secondary-fixed": "#6ffbbe",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#dfe3e7",
+                        "surface-bright": "#f6fafe",
+                        "on-surface-variant": "#444651",
+                        "on-primary-fixed-variant": "#264191",
+                        "on-secondary-fixed": "#002113",
+                        "inverse-primary": "#b6c4ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface h-screen flex overflow-hidden">
+<!-- Sidebar Navigation (Updated from COMPONENTS_33) -->
+<aside class="h-screen w-64 hidden lg:flex flex-col bg-slate-50 dark:bg-slate-950 py-6">
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-bold text-lg">K</div>
+<div>
+<h1 class="text-blue-900 dark:text-blue-400 font-black text-lg tracking-tight leading-none">The Kinetic Court</h1>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest font-semibold">Club de Padel Premium</p>
+</div>
+</div>
+<nav class="flex flex-col gap-4 p-6 font-inter font-medium">
+<a class="text-slate-600 dark:text-slate-400 px-4 py-2 hover:bg-blue-50 dark:hover:bg-blue-900/20 rounded-full transition-all duration-300 ease-in-out flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span>Profil</span>
+</a>
+<a class="text-slate-600 dark:text-slate-400 px-4 py-2 hover:bg-blue-50 dark:hover:bg-blue-900/20 rounded-full transition-all duration-300 ease-in-out flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="sports_tennis">sports_tennis</span>
+<span>Terrains</span>
+</a>
+<a class="bg-gradient-to-r from-blue-900 to-emerald-700 text-white rounded-full px-4 py-2 shadow-lg transition-all duration-300 ease-in-out flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="sports" style="font-variation-settings: 'FILL' 1;">sports</span>
+<span>Coachs</span>
+</a>
+</nav>
+</aside>
+<!-- Main Chat Canvas -->
+<main class="flex-1 flex overflow-hidden bg-surface-container-low">
+<!-- Conversation List Sidebar -->
+<section class="w-full md:w-80 lg:w-96 flex flex-col bg-surface border-r border-transparent">
+<!-- Search & Filter Header -->
+<div class="p-6 pb-4">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-extrabold tracking-tighter text-primary">Messages</h2>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="edit_square">edit_square</span>
+</button>
+</div>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-surface-container-high border-none rounded-full text-sm focus:ring-2 focus:ring-secondary transition-all" placeholder="Rechercher..." type="text"/>
+</div>
+</div>
+<!-- Active Chats List -->
+<div class="flex-1 overflow-y-auto px-4 space-y-1">
+<!-- Active Item -->
+<div class="p-4 bg-surface-container-lowest rounded-xl flex gap-4 cursor-pointer shadow-[0px_4px_12px_rgba(0,35,111,0.04)] border-l-4 border-secondary transition-all">
+<div class="relative flex-shrink-0">
+<img alt="Coach Marco" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw22B82slOAJIS2YBTHcLdzbUhpgQuQtl9MZVHJ5u1pXJJ1Tdw9PVl_18xOMyZKyyuNh2Fu_1zTdxq4V8UpSdgtPgG8RHua3nzFx5PwZT1TxXG5UVNbwxjwFODoHBmwspBmwelM_w_ZYOks5JaUne9Yt8J2cp4Tb0i07iCQsBTxTXniUpxLdeKNexvWMcVcHX9DhZ72oHqyBRW9sEp8Bw5M8cOuuyit6TIdGB5O59FsFDs3yhHoeNZivV5uWUDgg0xZdtVnruK0SQt"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 bg-secondary border-2 border-surface rounded-full"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h3 class="font-bold text-on-surface truncate">Coach Marco</h3>
+<span class="text-[10px] font-semibold text-secondary uppercase">2m ago</span>
+</div>
+<p class="text-sm text-on-surface font-medium truncate">Le terrain est confirmé pour 18h. À tout de suite !</p>
+</div>
+</div>
+<!-- Inactive Item -->
+<div class="p-4 hover:bg-surface-container-high rounded-xl flex gap-4 cursor-pointer transition-all">
+<div class="relative flex-shrink-0">
+<img alt="Coach Elena" class="w-12 h-12 rounded-full object-cover grayscale opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv4dlDIl6MdsaA-4ntm04j_h50qWzyUUr8sImAoHTLn6isX6SDUuURurSYWkri7-9Os7UEXG1HKnBUiupHwXbZN4ZsG-98i2rdPfgJP7xnIRLNEk_e-gx2EkUPQFj5C4qrj9ho7hXjjKPEYcrOIRMkwdJR3Tw7oNLOFkzu3opWQzRaaTfJr--HWY58KZMVriQ07s-Wz8BNqR6E6dOo7Nn8URcSCo09Dr2juRVatC5I_wzk7DgwGnNj0-w8a9vvzRhly1VeJshONo5F"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h3 class="font-semibold text-on-surface-variant truncate">Coach Elena</h3>
+<span class="text-[10px] text-outline font-medium">10:45 AM</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate">Super séance aujourd'hui, continue de travailler ton smash.</p>
+</div>
+</div>
+<!-- Inactive Item -->
+<div class="p-4 hover:bg-surface-container-high rounded-xl flex gap-4 cursor-pointer transition-all">
+<div class="relative flex-shrink-0">
+<img alt="Coach David" class="w-12 h-12 rounded-full object-cover grayscale opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcMQub-dSPlTgHFajTWdq_TJEfHYu_z3W7qLk__3N1toSJvcloHyy1gmCYAPK51T27XjMnx35PdoZ__KUmHe0zBNWxSXp8TpAWAip8goIJadB6EbUHJFbTnqqV8zAJTBFNrk2zZnDeqZtmvsw64hz1_casxHN9SE2rGQuafKIqhZ6OxpSPZ14bQJ4WHJ7q3UoWNmNOqfXfxEpnKQiNT36buRk-Y0WUvEl71fhLaEAnHRreteEpGSrknL-PKvlY2lNgGR9razuAE2_L"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h3 class="font-semibold text-on-surface-variant truncate">Coach David</h3>
+<span class="text-[10px] text-outline font-medium">Hier</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate">Je t'ai envoyé la vidéo de l'analyse technique.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Chat Window -->
+<section class="hidden md:flex flex-1 flex-col relative">
+<!-- Chat Header -->
+<header class="h-20 flex items-center justify-between px-8 bg-surface-container-lowest/80 backdrop-blur-md z-10">
+<div class="flex items-center gap-4">
+<img alt="Coach Marco" class="w-11 h-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_qasgsDRzZOP6pIXh0TwY4tMKho7PfKxHaRggVDgPjedEJFhnvjheAi0bnCJHN-Vbv6RiA7qFVzQ6dTP3xGtQ-Q2CF880JmrKHD6lYuJqrmXmq0b-7TMA7b-eFOdho_5A2XYhnjpLSUyH0qg145G3FCBR57UnhwCQxZ2S3J5zD1Dny7akds8d8usaKsQkJCpePm2IjuJy0EChd08xOHWjgZ7tv2_GJpPyAgT5ciJysbNOOHisg1f3G7JKfXG9If_3TZ2kCZCAvzJD"/>
+<div>
+<h2 class="font-bold text-on-surface leading-tight">Coach Marco</h2>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 bg-secondary rounded-full"></span>
+<span class="text-[11px] font-medium text-on-surface-variant uppercase tracking-wider">En ligne</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined" data-icon="videocam">videocam</span>
+</button>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</button>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Message Area -->
+<div class="flex-1 overflow-y-auto p-8 space-y-6">
+<div class="flex justify-center">
+<span class="px-4 py-1 rounded-full bg-surface-container-high text-[10px] font-bold uppercase tracking-widest text-outline">Aujourd'hui</span>
+</div>
+<!-- Recipient Message -->
+<div class="flex items-end gap-3 max-w-[80%]">
+<img alt="Coach Marco" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW4wMn8X9FLkQHjY8RRP9m7E48wYmfw4jBBmOmigOvVen-OQP0mBhqkCLElHMLqyL4sxqNKvoAKVYk8QN7cEE8L95w6z4G2cB3vSffjbMsWR76Xolwrp7BP-ghWV5cAevhbQh_mCPJf2fM3b4E9K0weIx3-FlhrMNDCGCuyBSUG2R4pKSW5zMRFRAG12K48MW3nAn2PYOegz7nVIl2A9-pK1kgDb3ma6rnLyrvWj7JapqVXCPKPpWU8gN19Xkls7XUNv-pVMoFUEYh"/>
+<div class="space-y-1">
+<div class="bg-surface-container-highest px-5 py-3 rounded-xl rounded-bl-sm text-sm text-on-surface-variant">
+                            Bonjour ! J'ai remarqué que tu travaillais ta position de service lors du dernier tournoi. On se concentre là-dessus aujourd'hui ?
+                        </div>
+<span class="text-[10px] text-outline font-medium px-1">14:14</span>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex flex-col items-end gap-3 ml-auto max-w-[80%]">
+<div class="space-y-1 text-right">
+<div class="bg-primary-container px-5 py-3 rounded-xl rounded-br-sm text-sm text-white shadow-md">
+                            Oui, tout à fait ! Mon slice est encore un peu instable. 🎾
+                        </div>
+<div class="bg-primary-container px-5 py-3 rounded-xl rounded-br-sm text-sm text-white shadow-md">
+                            Le Terrain 4 est-il disponible ?
+                        </div>
+<div class="flex items-center justify-end gap-1 px-1">
+<span class="text-[10px] text-outline font-medium">14:16</span>
+<span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Recipient Message -->
+<div class="flex items-end gap-3 max-w-[80%]">
+<img alt="Coach Marco" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDNEz_oxy_WlAOz6N1UMoRTZrzYJG9QFQ-V8J6KwzMlfgpcCIvVGojifSTDRnVyIPQEVKavhsLKMTAddI2asOZBHbExWRKiUo6EWatnaXOSW6hZqi_R-Qke6dyeQztVmcq1GsrYKqVCG66x-gPPCBttKY1KAvTh1eR2pv2UwxuoPH0vM4FP9Fu65zRCxw1p836w_cGUQNPflB9FJdLtkzVG_fhrKiSkYyi6AlmPmgrsiaVxgLftdbnutWmXeYf5PuOV_9rWHHP_6pr"/>
+<div class="space-y-1">
+<div class="bg-surface-container-highest px-5 py-3 rounded-xl rounded-bl-sm text-sm text-on-surface-variant">
+                            Le terrain est confirmé pour 18h. À tout à l'heure !
+                        </div>
+<span class="text-[10px] text-outline font-medium px-1">14:17</span>
+</div>
+</div>
+<!-- Contextual Booking Card -->
+<div class="flex items-end gap-3 max-w-[80%]">
+<div class="w-8 flex-shrink-0"></div>
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/30 shadow-sm flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</div>
+<div class="flex-1">
+<h4 class="text-xs font-bold uppercase tracking-tight text-primary">Session Confirmée</h4>
+<p class="text-sm font-semibold">Aujourd'hui, 18:00 - Terrain 4</p>
+</div>
+<button class="text-secondary text-sm font-bold underline underline-offset-4">Détails</button>
+</div>
+</div>
+</div>
+<!-- Input Area -->
+<footer class="p-6 bg-surface-container-low">
+<div class="max-w-4xl mx-auto bg-surface-container-lowest rounded-full p-2 flex items-center gap-2 shadow-lg shadow-primary/5">
+<button class="w-10 h-10 rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-sm px-2" placeholder="Écrire un message..." type="text"/>
+<button class="w-10 h-10 rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="sentiment_satisfied">sentiment_satisfied</span>
+</button>
+<button class="w-11 h-11 rounded-full kinetic-gradient text-white flex items-center justify-center shadow-md hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="send" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</footer>
+</section>
+<!-- Empty State (Mobile) -->
+<div class="hidden flex-1 md:hidden flex flex-col items-center justify-center p-12 text-center bg-surface">
+<div class="w-24 h-24 rounded-full bg-surface-container-high flex items-center justify-center text-outline mb-6">
+<span class="material-symbols-outlined text-4xl" data-icon="forum">forum</span>
+</div>
+<h3 class="text-xl font-bold text-on-surface mb-2">Sélectionnez une conversation</h3>
+<p class="text-on-surface-variant text-sm max-w-xs">Choisissez un coach ou un groupe pour discuter de votre prochaine session.</p>
+</div>
+</main>
+<!-- Mobile Navigation (Updated from COMPONENTS_33) -->
+<nav class="lg:hidden fixed bottom-0 left-0 right-0 w-full z-50 rounded-t-[2rem] bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-100 dark:border-slate-800 shadow-[0px_-10px_30px_rgba(0,35,111,0.04)] flex justify-around items-center px-4 pt-3 pb-4">
+<button class="flex items-center justify-center text-slate-400 dark:text-slate-500 w-12 h-12 rounded-full active:scale-90 transition-transform hover:text-blue-900 dark:hover:text-blue-400">
+<span class="material-symbols-outlined text-2xl" data-icon="notifications">notifications</span>
+</button>
+<button class="flex items-center justify-center bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 w-14 h-14 rounded-2xl active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="chat" style="font-variation-settings: 'FILL' 1;">chat</span>
+</button>
+<button class="flex items-center justify-center text-slate-400 dark:text-slate-500 w-12 h-12 rounded-full active:scale-90 transition-transform hover:text-blue-900 dark:hover:text-blue-400">
+<span class="material-symbols-outlined text-2xl" data-icon="account_circle">account_circle</span>
+</button>
+</nav>
+</body></html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login | The Kinetic Court</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#90a8ff",
+                        "tertiary-fixed": "#ffdbcb",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#773205",
+                        "on-surface": "#171c1f",
+                        "on-tertiary-container": "#f39461",
+                        "on-primary": "#ffffff",
+                        "on-background": "#171c1f",
+                        "error-container": "#ffdad6",
+                        "background": "#f6fafe",
+                        "outline-variant": "#c5c5d3",
+                        "primary": "#00236f",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#6ffbbe",
+                        "inverse-primary": "#b6c4ff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#002113",
+                        "inverse-surface": "#2c3134",
+                        "secondary": "#006c49",
+                        "on-primary-fixed-variant": "#264191",
+                        "surface": "#f6fafe",
+                        "primary-fixed": "#dce1ff",
+                        "surface-dim": "#d6dade",
+                        "secondary-container": "#6cf8bb",
+                        "on-tertiary-fixed": "#341100",
+                        "surface-variant": "#dfe3e7",
+                        "surface-container-high": "#e4e9ed",
+                        "surface-container-low": "#f0f4f8",
+                        "inverse-on-surface": "#edf1f5",
+                        "tertiary-container": "#6e2c00",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "tertiary-fixed-dim": "#ffb691",
+                        "primary-container": "#1e3a8a",
+                        "on-surface-variant": "#444651",
+                        "surface-container": "#eaeef2",
+                        "on-secondary-fixed-variant": "#005236",
+                        "surface-tint": "#4059aa",
+                        "tertiary": "#4b1c00",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#00714d",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f6fafe",
+                        "on-primary-fixed": "#00164e",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#757682",
+                        "surface-container-highest": "#dfe3e7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex items-center justify-center p-0 md:p-6 lg:p-12">
+<main class="w-full max-w-7xl grid grid-cols-1 lg:grid-cols-2 bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_20px_40px_rgba(0,35,111,0.06)] borderless">
+<!-- Left Side: Visual Anchor -->
+<section class="relative hidden lg:block overflow-hidden">
+<div class="absolute inset-0 z-10 bg-gradient-to-br from-primary/60 to-secondary/80 mix-blend-multiply"></div>
+<img class="absolute inset-0 w-full h-full object-cover scale-105" data-alt="Wide angle view of a pristine indoor padel court with blue turf, glass walls, and bright architectural lighting in a premium sports club" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjvn-PwO9AC0tktNW5ndI_dHpBn1LHorMD5JD1CJjeUidyIZ63uYRS0hxTNAS53aVGqyk6KYGcoJwFJvBsimpBkS9fE7oRRphMFBRMQWzRxe0AfO5CDk4QRqdBYkpYMT2_1sQsMD67eUuF5qyNeX3dq8F4skRbhA1KEKumufcES-KQFT76UeTAVvbt1in2XsybKymCb2uwphuSlBr32Qpp_WnwLqbr4st4rdsxRwnZ8LKDZHgUIFHDo6FLP3itFIvhFZhKvdcB63hG"/>
+<div class="absolute inset-0 z-20 p-16 flex flex-col justify-end text-white">
+<div class="space-y-4">
+<span class="text-secondary-fixed-dim font-bold tracking-widest uppercase text-xs">Premium Padel Experience</span>
+<h1 class="text-5xl font-extrabold tracking-tighter leading-tight">Master the <br/>Padel Booking.</h1>
+<p class="text-white/80 text-lg max-w-md font-medium leading-relaxed">Join the most prestigious padel community and book world-class courts with mathematical precision.</p>
+</div>
+</div>
+</section>
+<!-- Right Side: Interaction Canvas -->
+<section class="flex items-center justify-center p-8 md:p-16 lg:p-24 bg-surface-container-lowest">
+<div class="w-full max-w-md space-y-10">
+<!-- Brand Anchor -->
+<div class="flex flex-col items-center lg:items-start space-y-2">
+<div class="h-10 w-10 kinetic-gradient rounded-full flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">sports_tennis</span>
+</div>
+<h2 class="text-3xl font-extrabold tracking-tighter text-primary">The Kinetic Court</h2>
+<p class="text-on-surface-variant font-medium">Content &amp; Identity: Authentification</p>
+</div>
+<!-- Form Section -->
+<form action="#" class="space-y-6">
+<div class="space-y-4">
+<div class="space-y-2">
+<label class="text-sm font-semibold text-on-surface-variant ml-1" for="email">Email</label>
+<input class="w-full px-5 py-4 bg-surface-container-low border-none rounded-full focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline transition-all" id="email" placeholder="nom@exemple.com" type="email"/>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center px-1">
+<label class="text-sm font-semibold text-on-surface-variant" for="password">Password</label>
+<a class="text-sm font-bold text-secondary hover:text-primary transition-colors" href="#">Forgot password?</a>
+</div>
+<input class="w-full px-5 py-4 bg-surface-container-low border-none rounded-full focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline transition-all" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<button class="w-full kinetic-gradient text-white font-bold py-4 rounded-full shadow-lg hover:scale-[1.02] active:scale-95 transition-all duration-200" type="submit">
+                        Se connecter
+                    </button>
+</form>
+<!-- Divider -->
+<div class="relative flex items-center py-2">
+<div class="flex-grow border-t border-surface-container-highest"></div>
+<span class="flex-shrink mx-4 text-xs font-bold text-outline uppercase tracking-widest">Ou continuer avec</span>
+<div class="flex-grow border-t border-surface-container-highest"></div>
+</div>
+<!-- Social Logins -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 px-6 py-3 bg-surface-container-low rounded-full hover:bg-surface-container-high transition-colors group">
+<svg class="w-5 h-5 group-hover:scale-110 transition-transform" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+<span class="text-sm font-bold text-on-surface">Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 px-6 py-3 bg-surface-container-low rounded-full hover:bg-surface-container-high transition-colors group">
+<svg class="w-5 h-5 group-hover:scale-110 transition-transform" viewbox="0 0 24 24">
+<path d="M17.05 20.28c-.96.95-2.04 1.72-3.23 1.72-1.16 0-1.54-.71-2.94-.71s-1.83.69-2.94.69c-1.13 0-2.31-.81-3.28-1.78-2-1.99-3.41-5.63-3.41-8.91 0-5.18 3.38-7.91 6.58-7.91 1.69 0 2.83.92 3.69.92.83 0 2.22-.92 4.14-.92 1.62 0 3.01.81 3.91 2.12-3.41 1.41-2.86 6.31.54 7.63-.78 1.94-1.84 3.86-3.1 5.16zM12.03 5.07c.36-2.45 2.21-4.07 4.1-4.07.21 0 .42.02.61.05-.09 2.53-2.06 4.39-4.11 4.39-.23 0-.44-.02-.6-.05v-.32z" fill="currentColor"></path>
+</svg>
+<span class="text-sm font-bold text-on-surface">Apple</span>
+</button>
+</div>
+<!-- Footer Link -->
+<div class="text-center">
+<p class="text-on-surface-variant font-medium">
+                        Pas encore de compte ? 
+                        <a class="text-secondary font-bold hover:underline underline-offset-4 ml-1" href="#">S'inscrire</a>
+</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Support Link Floating -->
+<div class="fixed bottom-8 right-8 hidden md:block">
+<button class="flex items-center gap-2 px-4 py-2 bg-white/50 backdrop-blur-md rounded-full text-primary font-semibold text-sm shadow-sm hover:bg-white transition-all">
+<span class="material-symbols-outlined text-lg" data-icon="help_outline">help_outline</span>
+            Besoin d'aide ?
+        </button>
+</div>
+</body></html>

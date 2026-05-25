@@ -1,0 +1,45 @@
+{
+  "name": "padel-booking",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "chart.js": "^4.5.1",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "react-scripts": "5.0.1",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "node --no-deprecation ./node_modules/react-scripts/bin/react-scripts.js start",
+    "build": "node --no-deprecation ./node_modules/react-scripts/bin/react-scripts.js build",
+    "test": "node --no-deprecation ./node_modules/react-scripts/bin/react-scripts.js test",
+    "eject": "react-scripts eject",
+    "sync-stitch": "bash -c 'BASE=../stitch_padel_booking_platform DEST=public/stitch && rm -rf \"$DEST\" && mkdir -p \"$DEST\" && for d in \"$BASE\"/*/; do name=$(basename \"$d\"); if [ -f \"${d}code.html\" ]; then mkdir -p \"$DEST/$name\" && cp \"${d}code.html\" \"$DEST/$name/code.html\"; fi; done && echo \"Synced $(find \"$DEST\" -name code.html | wc -l | tr -d \" \") screens\"'"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

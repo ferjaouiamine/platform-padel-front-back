@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Padel Booking - Détails du Coach</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#002113",
+                        "on-primary-fixed": "#00164e",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#90a8ff",
+                        "on-tertiary-fixed": "#341100",
+                        "primary": "#00236f",
+                        "surface-dim": "#d6dade",
+                        "on-error": "#ffffff",
+                        "on-background": "#171c1f",
+                        "on-secondary-container": "#00714d",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#dfe3e7",
+                        "primary-container": "#1e3a8a",
+                        "secondary-container": "#6cf8bb",
+                        "on-primary-fixed-variant": "#264191",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#4b1c00",
+                        "surface-container-low": "#f0f4f8",
+                        "secondary": "#006c49",
+                        "inverse-primary": "#b6c4ff",
+                        "primary-fixed": "#dce1ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface": "#f6fafe",
+                        "surface-container": "#eaeef2",
+                        "on-tertiary": "#ffffff",
+                        "background": "#f6fafe",
+                        "tertiary-fixed": "#ffdbcb",
+                        "inverse-on-surface": "#edf1f5",
+                        "inverse-surface": "#2c3134",
+                        "tertiary-fixed-dim": "#ffb691",
+                        "on-tertiary-fixed-variant": "#773205",
+                        "on-surface": "#171c1f",
+                        "surface-tint": "#4059aa",
+                        "on-surface-variant": "#444651",
+                        "secondary-fixed": "#6ffbbe",
+                        "on-secondary-fixed-variant": "#005236",
+                        "surface-container-highest": "#dfe3e7",
+                        "secondary-fixed-dim": "#4edea3",
+                        "outline": "#757682",
+                        "outline-variant": "#c5c5d3",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#f39461",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "tertiary-container": "#6e2c00",
+                        "surface-container-high": "#e4e9ed",
+                        "surface-bright": "#f6fafe"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+        .ghost-shadow {
+            box-shadow: 0px 20px 40px rgba(0, 35, 111, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm h-16 flex justify-between items-center px-6 w-full">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold bg-gradient-to-r from-blue-900 to-green-600 bg-clip-text text-transparent tracking-tight">Padel Booking</span>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-500 hover:bg-slate-100 transition-colors px-3 py-1 rounded-full" href="#">Profil</a>
+<a class="text-slate-500 hover:bg-slate-100 transition-colors px-3 py-1 rounded-full" href="#">Terrains</a>
+<a class="text-blue-900 font-bold hover:bg-slate-100 transition-colors px-3 py-1 rounded-full" href="#">Coachs</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-sm font-medium text-blue-900 hidden sm:block">Nom du Joueur</span>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="Avatar du joueur" class="w-full h-full object-cover" data-alt="Portrait of a male padel player with a friendly smile, outdoor court background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2rqgL9tlEAms4yInJDBBeevpR1djDzgWL8igOnt_rSnk2dFTRb7VnLuYjZ6QnLiZ2cfqrUl1eF1-GO7kBetYTwBqa7wIbrIxnJMAB0_DqgFKEUF8_qjyK_I33CL111gEIwvdbNXLTMdTsHjozB9x2CsFX4QpwotAixzcekNfS40bR3X9sZ2eMKhkJyqDesZ03j6B-rNDHYGMNSjmT5JNZYUmYch7_cInZ8GBtej-9UoIiDh34iWyTGLgKlPFliePIZu-jIzhNuCmg"/>
+</div>
+</div>
+</nav>
+<!-- SideNavBar (Desktop) -->
+<aside class="hidden lg:flex fixed left-0 top-0 h-full w-64 flex-col py-8 space-y-4 bg-slate-50 dark:bg-slate-950 mt-16">
+<div class="px-6 mb-8">
+<h2 class="text-blue-900 font-bold text-lg">Mon Club</h2>
+<p class="text-slate-500 text-xs">Niveau Intermédiaire</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 text-slate-600 mx-2 px-4 py-3 hover:bg-blue-50 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-medium text-sm">Profil</span>
+</a>
+<a class="flex items-center gap-3 text-slate-600 mx-2 px-4 py-3 hover:bg-blue-50 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="sports_tennis">sports_tennis</span>
+<span class="font-medium text-sm">Terrains</span>
+</a>
+<a class="flex items-center gap-3 bg-gradient-to-r from-blue-900 to-green-700 text-white rounded-full mx-2 px-4 py-3 scale-105 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="sports">sports</span>
+<span class="font-medium text-sm">Coachs</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="kinetic-gradient text-white w-full py-4 rounded-full font-bold text-sm shadow-lg active:scale-95 transition-transform">
+                Réserver un court
+            </button>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="lg:ml-64 pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Header / Back Button -->
+<div class="mb-8 flex items-center gap-4">
+<button class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary ghost-shadow active:scale-90 transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-3xl font-extrabold text-on-surface tracking-tight">Profil du Coach</h1>
+</div>
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-8">
+<!-- Coach Info Column -->
+<div class="xl:col-span-5 space-y-8">
+<!-- Profile Card -->
+<div class="bg-surface-container-lowest rounded-xl p-2 overflow-hidden ghost-shadow">
+<div class="aspect-[4/5] rounded-lg overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="Professional padel coach standing on a blue court, holding a racket, intense but friendly expression, bright daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDjOaEcH1GTUtPdeUZIHisf68YAO-8m84rbKmVTA-EMqEk4fDKEJNcIEi_bdsYQR1tK_Utt4rpeINbatY05Q-QDaF4cbED3-Jo9fkLath1oqxClj370vqGNrn-hMbm9Qer_ZEQkWFBjVKZ1ltVTY-CbrGzRfs5J2_yT08vljrg1trOjeisYAXPBVTFqaTVMY8QBboX6ES_dVbTP5gQ4VkkphI26yX-QhEINjw2xfv5SfhxMpkF4ZAGdgDeseMzruKYcyOdeloa7mc6"/>
+<div class="absolute bottom-6 left-6 right-6 p-6 bg-white/20 backdrop-blur-xl rounded-lg border border-white/30 text-white">
+<h2 class="text-2xl font-bold">Julien Moreau</h2>
+<p class="text-sm font-medium opacity-90">Coach Expert FFT - Padel Pro Circuit</p>
+</div>
+</div>
+</div>
+<!-- Stats Bento -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-6 rounded-lg">
+<span class="material-symbols-outlined text-secondary mb-2" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<div class="text-2xl font-bold text-on-surface">4.9/5</div>
+<div class="text-xs text-on-surface-variant font-medium uppercase tracking-wider">Note globale</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="history">history</span>
+<div class="text-2xl font-bold text-on-surface">12 ans</div>
+<div class="text-xs text-on-surface-variant font-medium uppercase tracking-wider">Expérience</div>
+</div>
+</div>
+<!-- Biography -->
+<div class="bg-surface-container-lowest p-8 rounded-lg ghost-shadow">
+<h3 class="text-xl font-bold text-on-surface mb-4">Biographie</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                        Ancien joueur professionnel sur le circuit national, Julien apporte une expertise tactique inégalée. Spécialiste du placement et de la transition défense-attaque, il accompagne les joueurs de tous niveaux pour perfectionner leur lecture de jeu et leur technique de "bandeja".
+                    </p>
+<div class="mt-8">
+<h4 class="text-sm font-bold text-primary uppercase tracking-widest mb-4">Spécialités</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold">Tactique de jeu</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold">Volées &amp; Smashs</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold">Préparation physique</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold">Analyse vidéo</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sessions Column -->
+<div class="xl:col-span-7 space-y-6">
+<div class="flex items-center justify-between mb-2">
+<h3 class="text-2xl font-bold text-on-surface">Cours disponibles</h3>
+<div class="flex gap-2">
+<button class="p-2 bg-surface-container-high rounded-full hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+</button>
+<button class="p-2 bg-surface-container-high rounded-full hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+</div>
+</div>
+<!-- Session Cards -->
+<div class="space-y-4">
+<!-- Session 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg ghost-shadow flex flex-col md:flex-row gap-6 items-center">
+<div class="flex-shrink-0 w-full md:w-24 h-24 bg-surface-container rounded-lg flex flex-col items-center justify-center text-primary">
+<span class="text-2xl font-black">14</span>
+<span class="text-xs font-bold uppercase tracking-tighter">OCT.</span>
+</div>
+<div class="flex-1 text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="schedule">schedule</span>
+<span class="text-sm font-bold text-on-surface">18:00 - 19:30</span>
+<span class="mx-2 text-outline-variant">|</span>
+<span class="text-sm font-medium text-on-surface-variant">Terrain 4 (Vitrée)</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface mb-2">Perfectionnement Smash &amp; Bandeja</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1">Améliorez votre puissance et votre précision sur les balles hautes.</p>
+</div>
+<div class="w-full md:w-auto text-center">
+<div class="text-xl font-black text-primary mb-3">45€ <span class="text-xs font-medium text-outline">/ pers</span></div>
+<button class="kinetic-gradient text-white px-8 py-3 rounded-full font-bold text-sm shadow-md hover:scale-105 transition-transform w-full md:w-auto">
+                                Réserver
+                            </button>
+</div>
+</div>
+<!-- Session 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg ghost-shadow flex flex-col md:flex-row gap-6 items-center">
+<div class="flex-shrink-0 w-full md:w-24 h-24 bg-surface-container rounded-lg flex flex-col items-center justify-center text-primary">
+<span class="text-2xl font-black">15</span>
+<span class="text-xs font-bold uppercase tracking-tighter">OCT.</span>
+</div>
+<div class="flex-1 text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="schedule">schedule</span>
+<span class="text-sm font-bold text-on-surface">09:30 - 11:00</span>
+<span class="mx-2 text-outline-variant">|</span>
+<span class="text-sm font-medium text-on-surface-variant">Terrain 1 (Central)</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface mb-2">Initiation Tactique en Double</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1">Apprenez à mieux communiquer et à couvrir le terrain avec votre partenaire.</p>
+</div>
+<div class="w-full md:w-auto text-center">
+<div class="text-xl font-black text-primary mb-3">40€ <span class="text-xs font-medium text-outline">/ pers</span></div>
+<button class="kinetic-gradient text-white px-8 py-3 rounded-full font-bold text-sm shadow-md hover:scale-105 transition-transform w-full md:w-auto">
+                                Réserver
+                            </button>
+</div>
+</div>
+<!-- Session 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg ghost-shadow flex flex-col md:flex-row gap-6 items-center opacity-75">
+<div class="flex-shrink-0 w-full md:w-24 h-24 bg-surface-container rounded-lg flex flex-col items-center justify-center text-outline">
+<span class="text-2xl font-black">15</span>
+<span class="text-xs font-bold uppercase tracking-tighter">OCT.</span>
+</div>
+<div class="flex-1 text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-2 mb-1">
+<span class="material-symbols-outlined text-outline text-sm" data-icon="schedule">schedule</span>
+<span class="text-sm font-bold text-on-surface">12:30 - 14:00</span>
+<span class="mx-2 text-outline-variant">|</span>
+<span class="text-sm font-medium text-on-surface-variant">Terrain 2</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface mb-2">Entraînement Cardio Padel</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1">Série d'exercices intensifs pour booster votre endurance sur le court.</p>
+</div>
+<div class="w-full md:w-auto text-center">
+<div class="py-2 px-6 bg-surface-container-highest text-outline font-bold text-xs rounded-full uppercase tracking-widest mb-2">Complet</div>
+<div class="text-lg font-bold text-outline">35€</div>
+</div>
+</div>
+<!-- Session 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg ghost-shadow flex flex-col md:flex-row gap-6 items-center">
+<div class="flex-shrink-0 w-full md:w-24 h-24 bg-surface-container rounded-lg flex flex-col items-center justify-center text-primary">
+<span class="text-2xl font-black">17</span>
+<span class="text-xs font-bold uppercase tracking-tighter">OCT.</span>
+</div>
+<div class="flex-1 text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="schedule">schedule</span>
+<span class="text-sm font-bold text-on-surface">19:00 - 20:30</span>
+<span class="mx-2 text-outline-variant">|</span>
+<span class="text-sm font-medium text-on-surface-variant">Terrain 5</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface mb-2">Sorties de Vitre Avancées</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1">Maîtrisez l'un des coups les plus techniques du padel.</p>
+</div>
+<div class="w-full md:w-auto text-center">
+<div class="text-xl font-black text-primary mb-3">50€ <span class="text-xs font-medium text-outline">/ pers</span></div>
+<button class="kinetic-gradient text-white px-8 py-3 rounded-full font-bold text-sm shadow-md hover:scale-105 transition-transform w-full md:w-auto">
+                                Réserver
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="lg:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl rounded-t-3xl shadow-[0_-10px_30px_rgba(0,35,111,0.06)]">
+<a class="flex flex-col items-center justify-center text-slate-400 p-2 hover:text-blue-700 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Notifications</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 p-2 hover:text-blue-700 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 rounded-2xl p-2 active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Profil</span>
+</a>
+</nav>
+</body></html>

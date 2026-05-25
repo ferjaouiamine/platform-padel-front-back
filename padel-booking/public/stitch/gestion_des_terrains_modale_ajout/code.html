@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Kinetic Court - Administration des Terrains</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#6cf8bb",
+                        "on-surface-variant": "#444651",
+                        "on-secondary-container": "#00714d",
+                        "outline": "#757682",
+                        "tertiary-fixed-dim": "#ffb691",
+                        "surface-tint": "#4059aa",
+                        "on-background": "#171c1f",
+                        "on-primary-fixed-variant": "#264191",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "surface-dim": "#d6dade",
+                        "on-primary-container": "#90a8ff",
+                        "on-surface": "#171c1f",
+                        "primary-container": "#1e3a8a",
+                        "surface-container-low": "#f0f4f8",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#dfe3e7",
+                        "on-tertiary-fixed-variant": "#773205",
+                        "on-tertiary-fixed": "#341100",
+                        "background": "#f6fafe",
+                        "secondary-fixed": "#6ffbbe",
+                        "surface-container-high": "#e4e9ed",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#00164e",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#6e2c00",
+                        "primary-fixed": "#dce1ff",
+                        "primary": "#00236f",
+                        "inverse-on-surface": "#edf1f5",
+                        "secondary-fixed-dim": "#4edea3",
+                        "outline-variant": "#c5c5d3",
+                        "secondary": "#006c49",
+                        "surface-variant": "#dfe3e7",
+                        "tertiary": "#4b1c00",
+                        "surface-container": "#eaeef2",
+                        "surface-bright": "#f6fafe",
+                        "on-tertiary-container": "#f39461",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#b6c4ff",
+                        "on-secondary-fixed": "#002113",
+                        "inverse-surface": "#2c3134",
+                        "tertiary-fixed": "#ffdbcb",
+                        "on-primary": "#ffffff",
+                        "surface": "#f6fafe"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+        .ghost-shadow {
+            box-shadow: 0px 20px 40px rgba(0, 35, 111, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-slate-50 flex flex-col p-6 gap-4 z-20">
+<div class="mb-8 px-2">
+<span class="text-xl font-bold bg-gradient-to-r from-blue-900 to-emerald-600 bg-clip-text text-transparent">The Kinetic Court</span>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mt-1">Club Administration</p>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-200/50 rounded-full transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-sm font-medium">Profil</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-gradient-to-r from-blue-900 to-emerald-600 text-white rounded-full shadow-lg shadow-blue-900/20 transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<span class="material-symbols-outlined">sports_tennis</span>
+<span class="text-sm font-medium">Terrains</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-200/50 rounded-full transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<span class="material-symbols-outlined">event_available</span>
+<span class="text-sm font-medium">Réservations</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-200/50 rounded-full transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<span class="material-symbols-outlined">sports_handball</span>
+<span class="text-sm font-medium">Coachs</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-200/50 rounded-full transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<span class="material-symbols-outlined">event_busy</span>
+<span class="text-sm font-medium">Absences</span>
+</a>
+</nav>
+<div class="mt-auto pt-6">
+<button class="w-full kinetic-gradient text-white rounded-full py-4 px-6 font-bold text-sm shadow-lg shadow-blue-900/20 hover:scale-105 active:scale-95 transition-all">
+                Nouvelle Réservation
+            </button>
+</div>
+</aside>
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 flex items-center justify-between px-8 bg-white/80 backdrop-blur-xl z-10">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-full text-sm focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Rechercher un terrain..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-slate-600 hover:text-emerald-500 transition-opacity">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-slate-600 hover:text-emerald-500 transition-opacity">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="h-10 w-10 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="Admin Avatar" class="w-full h-full object-cover" data-alt="professional headshot of a smiling club administrator in a clean modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByPtr7bl6a3QDOGtBeXEimSKdMzh7xhaQ2EORT-SHi8BdJMdg6njnrIOJ4JxWzRbqW1GELRU76OinzRqljfv0f5L9purqWo5Ei9P784q5yF_dzhzeu0AseRIuWVqKac1wBTj7d_7jlbzfGwnXkF-1f5adIdsx7j-EUcAqAEgRH0anMtEgstGR7ZyHzOi56_M1rc0HDjVQy58imTD_QmLogDFhSxNipwzV_wK26BR8-_xUx_0xFZuwNq7gKClcf8kgHh9GLNN_r5mll"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas (Blurred Background) -->
+<main class="ml-64 pt-16 min-h-screen filter blur-sm transition-all duration-500 bg-surface">
+<div class="p-10">
+<div class="flex items-end justify-between mb-10">
+<div>
+<h1 class="text-4xl font-black text-primary tracking-tight">Gestion des Terrains</h1>
+<p class="text-on-surface-variant font-medium mt-2">Gérez les disponibilités et les configurations de vos espaces sportifs.</p>
+</div>
+<button class="kinetic-gradient text-white px-8 py-3 rounded-full font-bold shadow-lg shadow-blue-900/10 hover:scale-105 active:scale-95 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">add</span>
+                    Ajouter un terrain
+                </button>
+</div>
+<!-- Dashboard Stats Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-shadow">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-1">Total Terrains</p>
+<p class="text-3xl font-black text-primary">12</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-shadow">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-1">Disponibles</p>
+<p class="text-3xl font-black text-secondary">8</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-shadow border-l-4 border-error">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-1">En Maintenance</p>
+<p class="text-3xl font-black text-error">2</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl ghost-shadow">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-1">Taux d'occupation</p>
+<p class="text-3xl font-black text-primary">78%</p>
+</div>
+</div>
+<!-- Terrains Table -->
+<div class="bg-surface-container-lowest rounded-xl ghost-shadow overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low">
+<tr>
+<th class="px-8 py-5 text-xs font-bold text-on-surface-variant uppercase tracking-widest">Terrain</th>
+<th class="px-8 py-5 text-xs font-bold text-on-surface-variant uppercase tracking-widest">Type / Localisation</th>
+<th class="px-8 py-5 text-xs font-bold text-on-surface-variant uppercase tracking-widest">Prix / Heure</th>
+<th class="px-8 py-5 text-xs font-bold text-on-surface-variant uppercase tracking-widest">Statut</th>
+<th class="px-8 py-5 text-xs font-bold text-on-surface-variant uppercase tracking-widest text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-12 rounded-lg bg-slate-200 overflow-hidden">
+<img alt="Terrain 1" class="w-full h-full object-cover" data-alt="modern indoor padel court with blue turf and glass walls under bright professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVOiueWXgm192I2eICZZi-hqPS5NYyqnX-RE1S1V7exNJu-MioaFUTdwevouuduO1xlmOTR6yn3zfo6kgMQ-LjTpa3PxMfTVY5z_y_ziDXDGcXtfNMT21ockfYKcJV7LDw8kKPoX1qKDPZhYi0d_pSOQ8sYIYhtBWsnTxWXnj3G6d8T1-adwxXNSg0jtNmMuxcQp9pD8F_LsevcC2WBjOFx2ptfR0zY7U0RRwD0Y7RuuldtQzj4x4k_SAv05DNivBxW69Q6JtNIigx"/>
+</div>
+<span class="font-bold text-on-surface">Court Central</span>
+</div>
+</td>
+<td class="px-8 py-6 text-on-surface-variant font-medium">Intérieur - Zone Nord</td>
+<td class="px-8 py-6 font-black text-primary">45,00 €</td>
+<td class="px-8 py-6">
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-black uppercase px-3 py-1 rounded-full">Disponible</span>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="text-outline hover:text-primary transition-colors"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-12 rounded-lg bg-slate-200 overflow-hidden">
+<img alt="Terrain 2" class="w-full h-full object-cover" data-alt="outdoor padel court surrounded by green trees during a bright sunny day with clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLidzg2ccmAATpbVqIuLVDzz_4d_v3MXmuhiOX7Rp_xgpyAqVACya296gkRBxsAz2DOJL52l1Xl7RceboM9iB5br6aGk0au9Xj26rvGgOz6fno8F1rLkmKh36uo4G9rITD7noyr7DDriADblv61oAfgrTJAFnTF6mxhUY-4vOweU2cxQvP0tHdx0GM94DaJxvOntN_7KGFRyLlDP7lqkoIfA3_fzWNXQPj_hUqrX6iTIo7LNJVr60roT_j-wvcsrXMy_-tPzm8rbW_"/>
+</div>
+<span class="font-bold text-on-surface">Panoramic Outdoor</span>
+</div>
+</td>
+<td class="px-8 py-6 text-on-surface-variant font-medium">Extérieur - Toit terrasse</td>
+<td class="px-8 py-6 font-black text-primary">35,00 €</td>
+<td class="px-8 py-6">
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-black uppercase px-3 py-1 rounded-full">Disponible</span>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="text-outline hover:text-primary transition-colors"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-12 rounded-lg bg-slate-200 overflow-hidden">
+<img alt="Terrain 3" class="w-full h-full object-cover" data-alt="professional tennis court surface close up with white lines on blue floor in high definition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZrBKQPLcccGZSIFm1MYBcexEAcLJhyARNBbKsywinZjGkUY8hhfNOVPIGZ6g7CVYPD1-cPI1sNyMZaE3QpTPmnZwdpWhvCujsVYqkI3kr9bE45haFk67CQsKhU92fAqrB0JJfxpDtMuo3uOM-YBT7shipbL3PZxRdsNnzSHgNp1TKmu4KBmZg7b53MtysNS_F8HC7StJ0USYIYc6oDu66ySpqpXdMjvqkLY8v5aeL4DDIuMehz43MQ1_b1k_-567YXXQVJ_miH1UU"/>
+</div>
+<span class="font-bold text-on-surface">Court #3 - Performance</span>
+</div>
+</td>
+<td class="px-8 py-6 text-on-surface-variant font-medium">Intérieur - Zone Sud</td>
+<td class="px-8 py-6 font-black text-primary">40,00 €</td>
+<td class="px-8 py-6">
+<span class="bg-error-container text-on-error-container text-[10px] font-black uppercase px-3 py-1 rounded-full">Maintenance</span>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="text-outline hover:text-primary transition-colors"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+<!-- Modal Overlay -->
+<div class="fixed inset-0 bg-primary/20 backdrop-blur-md z-40 flex items-center justify-center p-6">
+<!-- Modal Card -->
+<div class="bg-surface-container-lowest w-full max-w-2xl rounded-xl ghost-shadow overflow-hidden flex flex-col scale-100 transition-transform duration-300">
+<!-- Modal Header -->
+<div class="px-10 py-8 kinetic-gradient text-white flex justify-between items-center">
+<div>
+<h2 class="text-2xl font-black tracking-tight">Ajouter un nouveau terrain</h2>
+<p class="text-secondary-fixed text-sm font-medium mt-1">Configurez les détails techniques de l'espace.</p>
+</div>
+<button class="hover:rotate-90 transition-transform duration-300">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+</div>
+<!-- Modal Content (Form) -->
+<div class="p-10 space-y-8">
+<div class="grid grid-cols-2 gap-8">
+<!-- Nom du terrain -->
+<div class="space-y-2">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-widest px-1">Nom du terrain</label>
+<input class="w-full px-5 py-4 bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary/20 transition-all font-medium text-on-surface" placeholder="ex: Court Platinum" type="text"/>
+</div>
+<!-- Localisation -->
+<div class="space-y-2">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-widest px-1">Localisation</label>
+<select class="w-full px-5 py-4 bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary/20 transition-all font-medium text-on-surface">
+<option>Intérieur - Zone Nord</option>
+<option>Intérieur - Zone Sud</option>
+<option>Extérieur - Toit terrasse</option>
+<option>Annexe Foret</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8 items-center">
+<!-- Prix par heure -->
+<div class="space-y-2">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-widest px-1">Prix par heure (€)</label>
+<div class="relative">
+<input class="w-full pl-5 pr-12 py-4 bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary/20 transition-all font-black text-primary" placeholder="40.00" type="number"/>
+<span class="absolute right-5 top-1/2 -translate-y-1/2 text-on-surface-variant font-bold">€</span>
+</div>
+</div>
+<!-- Disponibilité (Switch) -->
+<div class="space-y-2">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-widest px-1">Statut initial</label>
+<div class="flex items-center justify-between bg-surface-container-low px-5 py-4 rounded-xl">
+<span class="text-sm font-bold text-on-surface-variant">Activer le terrain</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-7 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[4px] after:start-[4px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Upload zone -->
+<div class="space-y-2">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-widest px-1">Photo du terrain</label>
+<div class="border-2 border-dashed border-outline-variant rounded-xl p-10 flex flex-col items-center justify-center gap-3 bg-surface hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">cloud_upload</span>
+</div>
+<p class="text-sm font-bold text-on-surface">Cliquez pour téléverser ou glissez une image</p>
+<p class="text-[10px] font-medium text-outline text-center uppercase tracking-wider">JPG, PNG ou WEBP (Max 5MB)</p>
+</div>
+</div>
+</div>
+<!-- Modal Actions -->
+<div class="px-10 py-8 bg-surface-container-low flex justify-end items-center gap-4">
+<button class="px-8 py-3 rounded-full font-bold text-primary hover:bg-surface-container-highest transition-colors">
+                    Annuler
+                </button>
+<button class="kinetic-gradient text-white px-10 py-3 rounded-full font-bold shadow-lg shadow-blue-900/10 hover:scale-105 active:scale-95 transition-all">
+                    Enregistrer le terrain
+                </button>
+</div>
+</div>
+</div>
+</body></html>

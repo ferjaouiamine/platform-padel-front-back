@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Padel Booking | L'Excellence du Padel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f6fafe",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#ffdbcb",
+                    "on-tertiary-fixed-variant": "#773205",
+                    "tertiary-container": "#6e2c00",
+                    "inverse-surface": "#2c3134",
+                    "surface-bright": "#f6fafe",
+                    "secondary-fixed-dim": "#4edea3",
+                    "primary": "#00236f",
+                    "on-secondary-fixed-variant": "#005236",
+                    "surface": "#f6fafe",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#90a8ff",
+                    "secondary": "#006c49",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "surface-container-low": "#f0f4f8",
+                    "surface-container-high": "#e4e9ed",
+                    "on-secondary-fixed": "#002113",
+                    "tertiary": "#4b1c00",
+                    "on-surface": "#171c1f",
+                    "inverse-on-surface": "#edf1f5",
+                    "surface-container": "#eaeef2",
+                    "on-tertiary": "#ffffff",
+                    "outline": "#757682",
+                    "on-surface-variant": "#444651",
+                    "tertiary-fixed-dim": "#ffb691",
+                    "on-tertiary-container": "#f39461",
+                    "on-primary-fixed": "#00164e",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#6cf8bb",
+                    "secondary-fixed": "#6ffbbe",
+                    "on-primary-fixed-variant": "#264191",
+                    "outline-variant": "#c5c5d3",
+                    "surface-container-highest": "#dfe3e7",
+                    "on-error": "#ffffff",
+                    "on-background": "#171c1f",
+                    "surface-variant": "#dfe3e7",
+                    "on-secondary-container": "#00714d",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#b6c4ff",
+                    "primary-fixed": "#dce1ff",
+                    "primary-container": "#1e3a8a",
+                    "surface-tint": "#4059aa",
+                    "on-tertiary-fixed": "#341100",
+                    "surface-dim": "#d6dade"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans", "Inter", "sans-serif"],
+                    "body": ["Inter", "sans-serif"],
+                    "label": ["Inter", "sans-serif"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        vertical-align: middle;
+      }
+      .kinetic-gradient {
+        background: linear-gradient(45deg, #00236f, #006c49);
+      }
+      .kinetic-text-gradient {
+        background: linear-gradient(45deg, #00236f, #006c49);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .hero-overlay {
+        background: linear-gradient(rgba(0, 35, 111, 0.85), rgba(0, 35, 111, 0.4));
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md shadow-[0px_20px_40px_rgba(0,35,111,0.06)] h-20">
+<div class="flex justify-between items-center px-8 h-full max-w-7xl mx-auto w-full">
+<div class="text-xl font-bold tracking-tighter text-blue-900 dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">sports_tennis</span>
+                Padel Booking
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-blue-900 dark:text-emerald-400 font-bold border-b-2 border-emerald-500 py-1 transition-all" href="#">Terrains</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-900 font-medium transition-all" href="#">Coachs</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-900 font-medium transition-all" href="#">Services</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-900 font-medium transition-all" href="#">À propos</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-primary font-semibold px-4 py-2 hover:bg-surface-container-low rounded-full transition-all">Connexion</button>
+<button class="kinetic-gradient text-white px-8 py-2.5 rounded-full font-bold shadow-lg hover:scale-105 active:scale-95 transition-all">Réserver</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-20">
+<div class="absolute inset-0 z-0 overflow-hidden">
+<img alt="Court de padel" class="w-full h-full object-cover" data-alt="Modern indoor padel court with blue turf and glass walls, illuminated by cinematic professional stadium lighting during evening hours" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFgULZbZ9NV31glMv8kdP7ThzOmgcLYZXTe9Dfps1IKPGD0HxMDIrROW5IhrfVoI0jFdbm8Xa6iOBlA91lU6L7KCHP_WhgZ0uufc6PJIpE8J9Pb0486VylxdKy0Aj6Zd1HfgGTN4rUZbEK9_fWn8AXINWueV-9zRpSBzYaHkvZSFfk0T58s_8wqbhtI_FB0BHt_j9aNQsKwIMC_eUYBaT894PhxOcsbxnm_AQOGwHAtyrwZwmluMWbhc0t35SisK8eExsT-n-OAxTN"/>
+<div class="absolute inset-0 hero-overlay"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md rounded-full mb-8 border border-white/20">
+<span class="w-2 h-2 bg-secondary rounded-full animate-pulse"></span>
+<span class="text-white text-xs font-bold tracking-widest uppercase">OUVERT 24/7 • Padel Booking</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-black text-white font-headline leading-[1.1] tracking-tight mb-6">
+                    L'Excellence du Padel <br/>
+<span class="text-secondary-fixed">à Portée de Main</span>
+</h1>
+<p class="text-xl text-slate-200 mb-10 leading-relaxed font-medium">
+                    Réservez les meilleurs terrains, progressez avec nos coachs experts et rejoignez la communauté la plus dynamique du pays.
+                </p>
+</div>
+</div>
+</header>
+<!-- Terrains Section -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div>
+<span class="text-secondary font-bold tracking-widest uppercase text-sm mb-2 block">Nos Infrastructures</span>
+<h2 class="text-4xl md:text-5xl font-black text-primary font-headline tracking-tighter">Nos Terrains d'Exception</h2>
+</div>
+<button class="group flex items-center gap-3 text-primary font-bold hover:gap-5 transition-all text-lg">
+                    Voir tous les terrains
+                    <span class="material-symbols-outlined p-2 bg-primary text-white rounded-full transition-all group-hover:bg-secondary">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Large Card -->
+<div class="lg:col-span-8 group relative overflow-hidden rounded-xl h-[600px] shadow-sm hover:shadow-xl transition-all duration-500">
+<img alt="Pavillon de Verre" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxurious indoor padel court called Pavillon de Verre with panoramic windows and high ceilings, bright morning sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8nAAI8ruPHr8DZFWRMTS5BjkhsKkw2eJA8bvoSTTDZsUPjLvWmfK-pErymgrjgVGaFvgYDV9Rub35cz4WxOecQFaX6HXEY6y97B4ox-RH0FEBPiUL66rNAHT_Bo2xDwY9LYflDoQOw_6Klnl47MO47tHrrDVKYAuBs3W6gpk9NxNC8AGAM-TpRr2gQuy-hGIWgVe1j67zRoNK2v_z1Kci6lzcvQh8YK4eV_wMy_w3NgnpRZCBtb8MDZcZo_K00LG62plauV2CR2KR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 p-10 w-full">
+<div class="flex gap-3 mb-4">
+<span class="px-3 py-1 bg-secondary text-white text-xs font-bold rounded-full">Circuit Pro</span>
+<span class="px-3 py-1 bg-white/20 backdrop-blur text-white text-xs font-bold rounded-full">Indoors</span>
+</div>
+<h3 class="text-3xl font-bold text-white mb-2">Le Pavillon de Verre</h3>
+<p class="text-white/80 max-w-md">Une expérience de jeu panoramique unique sous une architecture de verre ultra-moderne.</p>
+</div>
+</div>
+<!-- Small Cards Stack -->
+<div class="lg:col-span-4 flex flex-col gap-8">
+<div class="group relative overflow-hidden rounded-xl flex-1 shadow-sm hover:shadow-xl transition-all duration-500">
+<img alt="Sunset Terrace" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Outdoor padel court on a rooftop called Sunset Terrace during a golden sunset with warm orange glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDsYQzDJDFn5Rt4SfIR8KG1owwuinqXOc-F8jr0hU0NUTUD5g255RDXIdrILkxZV0wA9gAcP1F_W9lDJwHR59YgXBO1qF6YQIHlxXCtP4-lrnoGCS2KJI5xedkhfGdXKsO98dO7cWoqWm3MhadDVvmpkaITyuDgUNjmSynN_FnN0S6J2fQxIYG3qHB9ycfEzpqr0g57k6UCwDaB8sXSV9Hgcd6KFu4Rrvb8Mg0YAP-tTWwUJfOfF92fyBrQkzOZmtV_ZvnyewPoSIS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<span class="px-3 py-1 bg-white/20 backdrop-blur text-white text-[10px] font-bold rounded-full mb-3 inline-block">Outdoors</span>
+<h3 class="text-xl font-bold text-white">Sunset Terrace</h3>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl flex-1 shadow-sm hover:shadow-xl transition-all duration-500">
+<img alt="Zone Academy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Technological high performance padel court with blue turf and specialized training equipment in a modern sports facility" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkxDCbPchPnohw1aIFAWMjn9bWRqHReopfJtMy5EEtNn-fcZoh5-qD-UJgHZFCgedV7f8Xjf05mDv9dHooIu2NU79MiHbDAAmT4V-1Xe_0hZzhemYnVL-Fs6S46q97mtn7vBByZ7-S9sMQ_B8qSIccAScet9n6QUxUcuHhZnDS8xDv0Kw0CuaQCRbl6iuzZEYvzvkAp77fGVA2_LKv4uXG_ZNAHytPduif1zUltGWMeeMo4tzrwP4Mr3F2xPldTlGQsJ0D4uCyAQig"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<span class="px-3 py-1 bg-white/20 backdrop-blur text-white text-[10px] font-bold rounded-full mb-3 inline-block">Haute Performance</span>
+<h3 class="text-xl font-bold text-white">Zone Academy</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Coachs Section -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<span class="text-secondary font-bold tracking-widest uppercase text-sm mb-2 block">L'Elite à vos côtés</span>
+<h2 class="text-4xl md:text-5xl font-black text-primary font-headline tracking-tighter">Nos Coachs Experts</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Coach 1 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+<div class="h-80 overflow-hidden relative">
+<img alt="Marco Silva" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 scale-105 group-hover:scale-100" data-alt="Portrait of a fit male padel coach with athletic gear, professional sports headshot with focused expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN-szTxJgSV3AY2UMUyJ4VSp2iVHK0Yx0wrrzDDYTEkj2AHBy0nQ3_b0vt0XWLwZJANKjyFj_4U9bQu0efGlAo9iRynygfKhx3a5qQBXd0Z0QLrc8zGmj5ZB7_houMVZkOFC6EsDsZNLY_xeo6D6YpdeObIYA75vo0P5NSGtzYBFzQ45WEWj5L_d9RFDHrMqCDm1ZP3Lly-nBkdPL6iGB6uCNgrahpe9G7enRU-ruDRANhBhrbH69YtogS3jm2E-8DKgxU1-AWujzu"/>
+<div class="absolute top-4 right-4">
+<span class="px-3 py-1 bg-primary text-white text-[10px] font-bold rounded-full">Level 3 Certified</span>
+</div>
+</div>
+<div class="p-6 text-center">
+<h4 class="text-xl font-bold text-primary mb-1">Marco Silva</h4>
+<p class="text-on-surface-variant text-sm font-medium">Tactique &amp; Positionnement</p>
+</div>
+</div>
+<!-- Coach 2 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+<div class="h-80 overflow-hidden relative">
+<img alt="Elena Rodriguez" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 scale-105 group-hover:scale-100" data-alt="Portrait of a confident female athlete padel coach in sportswear, holding a padel racket, professional studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAetTMMs3UHq7dVx1vUjAqkVpH6Q9DkPF3i115rVA2uNowW2--o9yovqO5a1GYvAbDqjTOkzrpJCoaqO0sRzlOJIXqSve6yuyIuA-knJ7fZy2HyMqMDZwKGwAMzyhPeBaVpRiM7qNDgn8og2eJO9u9YZ9In4aACuqrcw1ubwZmaYAgqvRoWGStLyPXgWI-cHzIdgKmC0SObhLy6NYAyrn_pHZ4n4A4R2uE1pl_zH0Qn4UgUNEDxW84jDUDJLziB7PsQTc_plet38iys"/>
+<div class="absolute top-4 right-4">
+<span class="px-3 py-1 bg-secondary text-white text-[10px] font-bold rounded-full">Pro Tour Experience</span>
+</div>
+</div>
+<div class="p-6 text-center">
+<h4 class="text-xl font-bold text-primary mb-1">Elena Rodriguez</h4>
+<p class="text-on-surface-variant text-sm font-medium">Puissance &amp; Volées</p>
+</div>
+</div>
+<!-- Coach 3 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+<div class="h-80 overflow-hidden relative">
+<img alt="Alex Chen" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 scale-105 group-hover:scale-100" data-alt="Close-up portrait of a male sports coach with friendly smile and athletic jersey, natural outdoor soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-xsYxunokulBQb7Y8FrM0WLkxb7YbjLiIRdxkgEeqtRKFzmvQyu-Gg1SbveFgrwJ0PaMrUP0kpQ208gF_5gfLCArxRQKrW6LSxfNpreChnBdE6j9AaRHRJ5FiDtHq2ifgT-9lBnk7vzQHp6p4oX58gE3xDk_EgFX-dYVEBGDEwGXmoeAZcq0JLZVbqVnNSkzidLJ_pmA8rSlbA7jRGl0HpqQYBwA3_c0VS0LPp28dn7y2m9nwtnVXsySAgR8YaFR0gyL2f_3wTorE"/>
+<div class="absolute top-4 right-4">
+<span class="px-3 py-1 bg-primary text-white text-[10px] font-bold rounded-full">Junior Elite</span>
+</div>
+</div>
+<div class="p-6 text-center">
+<h4 class="text-xl font-bold text-primary mb-1">Alex Chen</h4>
+<p class="text-on-surface-variant text-sm font-medium">Préparation Mentale</p>
+</div>
+</div>
+<!-- Coach 4 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500">
+<div class="h-80 overflow-hidden relative">
+<img alt="Sarah Jenkins" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 scale-105 group-hover:scale-100" data-alt="Professional athlete headshot of a woman coach in high performance sports attire, crisp white background, cinematic feel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC93PgMDoC2jxtoe9DyyepqPFpoI3qKd1ryCjvf7D7JjC9UBrVS8moXu6hInSTLw1btobxJXHmgTEqh5tFNQzrCarmMJeyROYfVFv2viDPLe6Lk3VO7RdXXUVHBJqF9OdL5_97dDyimBmSO-jh1H03PFqdD49x1uEqPrSxjLlNCBoKa477ELlik82s2y_wl32BmXwdzZjhKBWYNNrcCBcF2EL8nm46yFcMUlEKwujSnqsFeVIy8WEtRWxJgQQBOcUGwEEj-toDnuITg"/>
+<div class="absolute top-4 right-4">
+<span class="px-3 py-1 bg-secondary text-white text-[10px] font-bold rounded-full">Physio Specialist</span>
+</div>
+</div>
+<div class="p-6 text-center">
+<h4 class="text-xl font-bold text-primary mb-1">Sarah Jenkins</h4>
+<p class="text-on-surface-variant text-sm font-medium">Défense &amp; Endurance</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-5xl font-black text-primary font-headline tracking-tighter">Plus qu'un Club</h2>
+<div class="h-1.5 w-24 kinetic-gradient mx-auto mt-6 rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Service 1 -->
+<div class="p-10 rounded-xl bg-surface-container-low hover:bg-surface-container-lowest transition-colors group">
+<span class="material-symbols-outlined text-5xl text-secondary mb-8 block transition-transform group-hover:scale-110" style="font-variation-settings: 'FILL' 1;">school</span>
+<h3 class="text-2xl font-bold text-primary mb-4">L'Académie</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed">Formez-vous avec notre méthodologie brevetée, adaptée à tous les niveaux de jeu.</p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm font-medium">Cours collectifs et privés</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm font-medium">Analyses vidéo de performance</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm font-medium">Stages intensifs week-end</span>
+</li>
+</ul>
+<a class="inline-flex items-center gap-2 text-secondary font-bold hover:gap-4 transition-all" href="#">
+                        En savoir plus
+                        <span class="material-symbols-outlined text-lg">chevron_right</span>
+</a>
+</div>
+<!-- Service 2 -->
+<div class="p-10 rounded-xl bg-surface-container-low hover:bg-surface-container-lowest transition-colors group">
+<span class="material-symbols-outlined text-5xl text-primary mb-8 block transition-transform group-hover:scale-110" style="font-variation-settings: 'FILL' 1;">trophy</span>
+<h3 class="text-2xl font-bold text-primary mb-4">Tournois</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed">Affrontez les meilleurs joueurs et grimpez dans le classement national.</p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm font-medium">Compétitions homologuées</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm font-medium">Ligues corpo &amp; loisirs</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm font-medium">Cash prize &amp; Dotations</span>
+</li>
+</ul>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all" href="#">
+                        En savoir plus
+                        <span class="material-symbols-outlined text-lg">chevron_right</span>
+</a>
+</div>
+<!-- Service 3 -->
+<div class="p-10 rounded-xl bg-surface-container-low hover:bg-surface-container-lowest transition-colors group">
+<span class="material-symbols-outlined text-5xl text-secondary mb-8 block transition-transform group-hover:scale-110" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+<h3 class="text-2xl font-bold text-primary mb-4">Pro Shop</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed">Équipez-vous comme un pro avec les dernières raquettes et textiles exclusifs.</p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm font-medium">Test de raquettes gratuit</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm font-medium">Marques Premium (Bullpadel, Head)</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm font-medium">Conseils personnalisés</span>
+</li>
+</ul>
+<a class="inline-flex items-center gap-2 text-secondary font-bold hover:gap-4 transition-all" href="#">
+                        En savoir plus
+                        <span class="material-symbols-outlined text-lg">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary pt-24 pb-12 px-12 text-white rounded-t-lg">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+<div class="col-span-1 md:col-span-1">
+<div class="text-2xl font-black text-white mb-6">Padel Booking</div>
+<p class="text-blue-100/60 leading-relaxed text-sm mb-8">
+                        Le leader de la réservation de padel en France. Rejoignez plus de 50,000 passionnés chaque jour.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">camera_alt</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-bold text-lg mb-8">Club</h5>
+<ul class="space-y-4">
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Terrains</a></li>
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Abonnements</a></li>
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Événements</a></li>
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Restauration</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-lg mb-8">Support</h5>
+<ul class="space-y-4">
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Contact</a></li>
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">FAQ</a></li>
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Aide en ligne</a></li>
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Règlement intérieur</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-lg mb-8">Légal</h5>
+<ul class="space-y-4">
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Mentions Légales</a></li>
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Confidentialité</a></li>
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Cookies</a></li>
+<li><a class="text-blue-100/60 hover:text-white transition-colors" href="#">Carrières</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-blue-100/40 text-xs">© 2024 The Kinetic Court. Excellence en Padel.</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 bg-emerald-500 rounded-full"></span>
+<span class="text-[10px] uppercase tracking-widest text-blue-100/40 font-bold">Système Opérationnel</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

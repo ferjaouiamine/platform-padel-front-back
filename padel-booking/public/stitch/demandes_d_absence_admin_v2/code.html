@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f6fafe;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #00236f, #006c49);
+        }
+        .glass-header {
+            backdrop-filter: blur(12px);
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+        /* Custom scrollbar for high-end feel */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #dfe3e7;
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#757682",
+                        "on-tertiary-fixed": "#341100",
+                        "on-primary-fixed": "#00164e",
+                        "surface-dim": "#d6dade",
+                        "surface-container-high": "#e4e9ed",
+                        "inverse-on-surface": "#edf1f5",
+                        "tertiary-fixed": "#ffdbcb",
+                        "tertiary-container": "#6e2c00",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2c3134",
+                        "secondary-fixed-dim": "#4edea3",
+                        "surface-container-highest": "#dfe3e7",
+                        "primary-container": "#1e3a8a",
+                        "error": "#ba1a1a",
+                        "background": "#f6fafe",
+                        "surface-container": "#eaeef2",
+                        "inverse-primary": "#b6c4ff",
+                        "on-secondary-fixed-variant": "#005236",
+                        "primary-fixed": "#dce1ff",
+                        "on-surface": "#171c1f",
+                        "on-secondary-container": "#00714d",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f6fafe",
+                        "outline-variant": "#c5c5d3",
+                        "on-primary": "#ffffff",
+                        "surface": "#f6fafe",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#264191",
+                        "tertiary-fixed-dim": "#ffb691",
+                        "secondary": "#006c49",
+                        "primary": "#00236f",
+                        "on-background": "#171c1f",
+                        "on-surface-variant": "#444651",
+                        "on-primary-container": "#90a8ff",
+                        "surface-variant": "#dfe3e7",
+                        "surface-container-low": "#f0f4f8",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "on-secondary-fixed": "#002113",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#6cf8bb",
+                        "on-tertiary-fixed-variant": "#773205",
+                        "surface-tint": "#4059aa",
+                        "secondary-fixed": "#6ffbbe",
+                        "on-tertiary-container": "#f39461",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#4b1c00",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full flex flex-col p-4 h-screen w-64 border-r-0 bg-slate-50 dark:bg-slate-900 font-inter tracking-tight z-50">
+<div class="mb-8 px-4">
+<h1 class="text-xl font-bold bg-gradient-to-r from-blue-900 to-emerald-600 bg-clip-text text-transparent">The Kinetic Court</h1>
+<p class="text-xs text-slate-500 mt-1 uppercase tracking-widest font-semibold">Admin Portal</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="sports_tennis">sports_tennis</span>
+<span class="font-medium">Terrains</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+<span class="font-medium">Réservations</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-medium">Coachs</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-gradient-to-r from-blue-900 to-emerald-600 text-white rounded-full shadow-lg shadow-blue-900/20 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="event_busy">event_busy</span>
+<span class="font-medium">Demandes d'absence</span>
+</a>
+</nav>
+</aside>
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-64 h-16 flex justify-between items-center px-8 z-40 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md shadow-[0px_20px_40px_rgba(0,35,111,0.06)]">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-100 border-none rounded-full text-sm focus:ring-2 focus:ring-primary/20" placeholder="Rechercher une demande..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-slate-600" data-icon="notifications">notifications</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-slate-600" data-icon="help_outline">help_outline</span>
+</button>
+</div>
+<div class="flex items-center gap-3 pl-6 border-l border-slate-200">
+<div class="text-right">
+<p class="text-xs font-bold text-primary">Admin User</p>
+<p class="text-[10px] text-slate-500">Superviseur</p>
+</div>
+<img alt="Admin User Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-primary/10" data-alt="Professional headshot of a mature administrator with a friendly expression in a modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1Cjl-9NWE0RS1MVxkwkcbHOQ0Y5JpOJM02kPOyD0t15wJYBot29GSf6Ot57HHIsE2ZSleKCZFUuA5bDZzg2qlk7gno3m6g903tabh_t0ZzyxdFniZtc9XItnzf-4bP6hlUua4afn6FfAK_MuPGOAsIMGzFoU1BA1mMVUJCMkVzPqXaxRK7E2vVeMW-Hv-PZaTkjTFs2gGYZXacokqKl91DMne39axwhqbdIt-tKjAQKMIDaAXZYfDQMopFhkAH7eruYBYYzAZ9Eie"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-64 pt-24 px-8 pb-12">
+<!-- Header Section -->
+<div class="mb-10">
+<h2 class="text-3xl font-extrabold text-primary tracking-tight mb-2">Demandes d'absence</h2>
+<p class="text-on-surface-variant max-w-2xl">Gérez les demandes de congés et d'indisponibilité de vos coachs pour assurer la fluidité des sessions de Padel.</p>
+</div>
+<!-- Summary Cards (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm border-none relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-6xl" data-icon="pending_actions">pending_actions</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium mb-1">En attente</p>
+<h3 class="text-4xl font-bold text-primary">12</h3>
+<div class="mt-4 flex items-center gap-2 text-xs font-semibold text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+<span>+2 cette semaine</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm border-none relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:scale-110 transition-transform text-secondary">
+<span class="material-symbols-outlined text-6xl" data-icon="check_circle">check_circle</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium mb-1">Approuvées</p>
+<h3 class="text-4xl font-bold text-on-surface">45</h3>
+<p class="text-xs text-on-surface-variant mt-4 italic">Mois en cours</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm border-none relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:scale-110 transition-transform text-error">
+<span class="material-symbols-outlined text-6xl" data-icon="cancel">cancel</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium mb-1">Refusées</p>
+<h3 class="text-4xl font-bold text-on-surface">3</h3>
+<p class="text-xs text-on-surface-variant mt-4 italic">Mois en cours</p>
+</div>
+<div class="bg-primary text-white p-6 rounded-lg shadow-lg shadow-primary/20 relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-primary-container text-sm font-medium mb-1">Capacité Coachs</p>
+<h3 class="text-4xl font-bold">84%</h3>
+<div class="mt-4 w-full bg-primary-container/30 h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full" style="width: 84%"></div>
+</div>
+</div>
+<div class="absolute -bottom-4 -right-4 opacity-20">
+<span class="material-symbols-outlined text-8xl" data-icon="speed">speed</span>
+</div>
+</div>
+</div>
+<!-- Filters & Table Section -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden">
+<div class="p-6 border-b border-surface-container flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-2 bg-surface-container-low p-1 rounded-full w-fit">
+<button class="px-6 py-2 rounded-full text-sm font-bold bg-white text-primary shadow-sm">Toutes</button>
+<button class="px-6 py-2 rounded-full text-sm font-medium text-on-surface-variant hover:text-primary transition-colors">En attente</button>
+<button class="px-6 py-2 rounded-full text-sm font-medium text-on-surface-variant hover:text-primary transition-colors">Approuvées</button>
+<button class="px-6 py-2 rounded-full text-sm font-medium text-on-surface-variant hover:text-primary transition-colors">Refusées</button>
+</div>
+<button class="flex items-center gap-2 px-6 py-2.5 bg-surface-container-high rounded-full text-sm font-bold text-primary hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="filter_list">filter_list</span>
+                    Plus de filtres
+                </button>
+</div>
+<!-- Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low/50">
+<th class="px-8 py-5 text-xs font-black uppercase tracking-wider text-on-surface-variant">Coach</th>
+<th class="px-6 py-5 text-xs font-black uppercase tracking-wider text-on-surface-variant">Date Début</th>
+<th class="px-6 py-5 text-xs font-black uppercase tracking-wider text-on-surface-variant">Date Fin</th>
+<th class="px-6 py-5 text-xs font-black uppercase tracking-wider text-on-surface-variant">Motif</th>
+<th class="px-6 py-5 text-xs font-black uppercase tracking-wider text-on-surface-variant">Statut</th>
+<th class="px-8 py-5 text-xs font-black uppercase tracking-wider text-on-surface-variant text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<img alt="Coach Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Athletic man in sports gear smiling broadly against a blurred outdoor padel court" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDha15zMat1MrsQ0-JPhmXTJsaqxQfk_NsK72H1lnTfw80ISnRBWCwRfK23wETKVc0FE1RmZUJuhvHQPJ97S50YeCpykojm-WOntiTJaS3Tam5Dz-sVF-oN8zeHohbgiKvaILJEad4XzLED47fjFmb0iDNpz90Y3JcAdm63jO3wtNtFsfXfW0ZdvadmavJ7S_KTrTMTmci--rWXxSYhl7KWPuua3ObxXG-AXjYVZKZnC42PqCvdMob_pTQGi_3w6FWuqli__6jN8CsF"/>
+<div>
+<p class="font-bold text-on-surface">Julien Martin</p>
+<p class="text-xs text-on-surface-variant">Coach Senior</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm font-medium text-on-surface">12 Oct 2023</td>
+<td class="px-6 py-6 text-sm font-medium text-on-surface">15 Oct 2023</td>
+<td class="px-6 py-6">
+<span class="text-sm text-on-surface-variant bg-surface-container-high px-3 py-1 rounded-full">Vacances Annuelles</span>
+</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-1.5 text-amber-600 bg-amber-50 w-fit px-3 py-1 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
+                                    En attente
+                                </div>
+</td>
+<td class="px-8 py-6 text-right">
+<div class="flex items-center justify-end gap-2">
+<button class="w-9 h-9 flex items-center justify-center rounded-full bg-secondary-container text-on-secondary-container hover:shadow-md transition-all active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="check">check</span>
+</button>
+<button class="w-9 h-9 flex items-center justify-center rounded-full bg-error-container text-on-error-container hover:shadow-md transition-all active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="close">close</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<img alt="Coach Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Focused female athlete in performance activewear with ponytail in a sleek modern indoor studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9xfPx3a_ibP1okdaBEKuThuwkqWPxxIkB_-A1u7z3iYpqXnuIupcLmYPeX6M3FHuAajAeQlcfx_T_ypXx52LOWPLJzmKqEV_KYt3ytVBTXwzt2lyYyY0ranlB5RXfWTeUrezjiFpKUmkdDKwOwj0tbgp73H8WD8qmeSFAoK8O6xZGmt5Hh5yYxf9FoC8BCuLxe_rVBzhKMN4G_EDjORoA8lM_SImtDf01V2-dMsKI8LNWnd7vckY_ErMfNB83LI4QD-vwipNFq2kv"/>
+<div>
+<p class="font-bold text-on-surface">Sophie Lefebvre</p>
+<p class="text-xs text-on-surface-variant">Instructrice Padel</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm font-medium text-on-surface">18 Oct 2023</td>
+<td class="px-6 py-6 text-sm font-medium text-on-surface">18 Oct 2023</td>
+<td class="px-6 py-6">
+<span class="text-sm text-on-surface-variant bg-surface-container-high px-3 py-1 rounded-full">Formation Pro</span>
+</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-1.5 text-amber-600 bg-amber-50 w-fit px-3 py-1 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
+                                    En attente
+                                </div>
+</td>
+<td class="px-8 py-6 text-right">
+<div class="flex items-center justify-end gap-2">
+<button class="w-9 h-9 flex items-center justify-center rounded-full bg-secondary-container text-on-secondary-container hover:shadow-md transition-all active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="check">check</span>
+</button>
+<button class="w-9 h-9 flex items-center justify-center rounded-full bg-error-container text-on-error-container hover:shadow-md transition-all active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="close">close</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors opacity-75">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<img alt="Coach Avatar" class="w-10 h-10 rounded-full object-cover grayscale" data-alt="Young professional woman with short hair looking confidently into the camera with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpKbA53xHa8bi0AvBzhOtYH6CJpVkhti-vUeLZvHbdNlKui1IcRGiL7xM-GQ9SvmoKgakp3sAIF63abLvIrFqSEgJ843gtn_4qhsYzkhLdNtzsfd6vBed7Fs0fkvmtecXxO8ImrjQk_fv9OrTSTtd4HfwS-u9-80nbxC2VHYSvKM5iZBAlpEUFuRm2LGbbAOmBM1c8c9j3SE-iJQSTAExeajK9PHfoNnie8CheQj3E4IPZPE_Pq4dB_R5Ny4woj4IQHUDrmZJxcXpK"/>
+<div>
+<p class="font-bold text-on-surface">Léa Dubois</p>
+<p class="text-xs text-on-surface-variant">Coach Junior</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm font-medium text-on-surface">05 Oct 2023</td>
+<td class="px-6 py-6 text-sm font-medium text-on-surface">06 Oct 2023</td>
+<td class="px-6 py-6">
+<span class="text-sm text-on-surface-variant bg-surface-container-high px-3 py-1 rounded-full">Raisons Médicales</span>
+</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-1.5 text-secondary bg-secondary-container/20 w-fit px-3 py-1 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                                    Approuvée
+                                </div>
+</td>
+<td class="px-8 py-6 text-right text-on-surface-variant text-xs italic font-medium">
+                                Traité par Admin
+                            </td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors opacity-75">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<img alt="Coach Avatar" class="w-10 h-10 rounded-full object-cover grayscale" data-alt="Cheerful man with beard wearing a sports headband in an outdoor tennis club setting with bright daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_YYrSp1tLh4UFiy3JLtjxRPFMe16uAEp3ySCX78wBK0m1tjNUko3ZHmuDlGoV38FI02pxxyiMbM0Z6oA5mKvzdKnzMI4eIHDeVX9bivVhDe5O_MOVsli3dVhgbX2A7bShkqLMFQ3EPPaO-HRA-VVLUuEnnH7AoT-EPLvwafa5qKPW8RBOeWEm3dT2h_iRdWIh0gZsFiiSr76C4S6lHRWYSAZ5ENQ2olpa2WFzzefS91lUXd1en8VGHJ935jaixOU2_TOoiCVJtWWw"/>
+<div>
+<p class="font-bold text-on-surface">Marc Dupont</p>
+<p class="text-xs text-on-surface-variant">Préparateur Physique</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm font-medium text-on-surface">01 Oct 2023</td>
+<td class="px-6 py-6 text-sm font-medium text-on-surface">01 Oct 2023</td>
+<td class="px-6 py-6">
+<span class="text-sm text-on-surface-variant bg-surface-container-high px-3 py-1 rounded-full">Événement Perso</span>
+</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-1.5 text-error bg-error-container/20 w-fit px-3 py-1 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                                    Refusée
+                                </div>
+</td>
+<td class="px-8 py-6 text-right text-on-surface-variant text-xs italic font-medium">
+                                Traité par Admin
+                            </td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-6 border-t border-surface-container flex items-center justify-between">
+<p class="text-sm text-on-surface-variant font-medium">Affichage de 1-4 sur 60 demandes</p>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-primary text-white shadow-md">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors">3</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Secondary Layout: Upcoming Absences Calendar View Hint -->
+</main>
+<!-- FAB for New Reservation (Suppressed based on rules but keeping template logic if needed) -->
+<!-- As per instructions: "suppress the FAB on Settings, Profile, Details, and Transactional screens." This is a list/admin screen, so we keep it if it fits the primary action. -->
+<button class="fixed bottom-8 right-8 kinetic-gradient text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center active:scale-90 transition-transform group z-50">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+<span class="absolute right-16 bg-primary text-white text-xs px-3 py-1.5 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-lg">Nouvelle Réserv.</span>
+</button>
+</body></html>
